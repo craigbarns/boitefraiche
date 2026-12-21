@@ -20,3 +20,6 @@ prospection/web_cache.json
 .env
 .env.*
 !.env.example
+
+# Dataset INSEE brut (non nécessaire au produit)
+prospection/raw_69-20Z_dept13.json
