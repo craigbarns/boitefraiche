@@ -8,6 +8,10 @@ __pycache__/
 # Packs générés localement (fichier payant — non versionné, non déployé)
 packs/
 
+# Prospection : données brutes volumineuses + caches (livrables CSV/XLSX conservés)
+prospection/raw_cabinets.json
+prospection/web_cache.json
+
 # Railway / divers
 .railway/
 *.log

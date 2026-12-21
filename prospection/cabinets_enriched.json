@@ -1,0 +1,3776 @@
+[
+ {
+  "cabinet": "CABINET PHOCEEN D'AUDIT",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "LE MARBELLA 2IÈME ÉTAGE - 305 A AVENUE DU PRADO",
+  "phone": "04 91 54 06 00",
+  "experts": [
+   {
+    "display": "Tomer ARDITTI",
+    "search": "Tomer Arditti",
+    "last": "ARDITTI",
+    "first": "TOMER"
+   },
+   {
+    "display": "Michael HERMANT",
+    "search": "Michael Hermant",
+    "last": "HERMANT",
+    "first": "MICHAEL"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10729-cabinet-phoceen-d-audit-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 12.97,
+  "rank": 1,
+  "contact_1": "Tomer ARDITTI",
+  "contact_1_search": "Tomer Arditti",
+  "contact_2": "Michael HERMANT",
+  "all_experts": "Tomer ARDITTI ; Michael HERMANT",
+  "site_web": "https://www.cabinet-arditti.fr",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/tomer-arditti-expert-comptable-conseils-immobilier",
+  "expert_linkedin_nom": "Tomer ARDITTI",
+  "email_public": "secretariat@cabinet-arditti.fr",
+  "email_source": "site",
+  "confiance": 80,
+  "preuve": "checkers.fr indique le site officiel cabinet-arditti.fr et l'email secretariat@cabinet-arditti.fr pour CABINET PHOCEEN D'AUDIT à Marseille ; profil LinkedIn /in/ de Tomer ARDITTI expert-comptable à Marseille confirmé."
+ },
+ {
+  "cabinet": "MOULIERAC",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13011",
+  "street": "11 TRAVERSE DE LA BUZINE",
+  "phone": "04 91 43 04 23",
+  "experts": [
+   {
+    "display": "Thomas CHIRI",
+    "search": "Thomas Chiri",
+    "last": "CHIRI",
+    "first": "THOMAS"
+   },
+   {
+    "display": "Serge DELL'UNTO",
+    "search": "Serge Dell'Unto",
+    "last": "DELL'UNTO",
+    "first": "SERGE"
+   },
+   {
+    "display": "Christophe MOULIERAC",
+    "search": "Christophe Moulierac",
+    "last": "MOULIERAC",
+    "first": "CHRISTOPHE"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/554-moulierac-marseille-13011",
+  "source_city": "Marseille",
+  "fit_score": 12.97,
+  "rank": 2,
+  "contact_1": "Thomas CHIRI",
+  "contact_1_search": "Thomas Chiri",
+  "contact_2": "Serge DELL'UNTO",
+  "all_experts": "Thomas CHIRI ; Serge DELL'UNTO ; Christophe MOULIERAC",
+  "site_web": "https://www.moulierac.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/moulierac-audit-conseils",
+  "linkedin_expert": "https://www.linkedin.com/in/thomaschiri",
+  "expert_linkedin_nom": "Thomas CHIRI",
+  "email_public": "contact@moulierac.com",
+  "email_source": "site",
+  "confiance": 95,
+  "preuve": "moulierac.com est le site officiel du cabinet (adresse 11 traverse de la Buzine, 13011 Marseille, tél. 04 91 43 04 23) ; page LinkedIn entreprise et profil Thomas Chiri confirmés."
+ },
+ {
+  "cabinet": "FIDUVAL MEDITERRANEE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "LE ROCHAMBEAU - 494 RUE PARADIS",
+  "phone": "04 96 20 34 00",
+  "experts": [
+   {
+    "display": "Jean Francois COUTANT",
+    "search": "Jean Francois Coutant",
+    "last": "COUTANT",
+    "first": "JEAN FRANCOIS"
+   },
+   {
+    "display": "Olivier NICOLAI",
+    "search": "Olivier Nicolai",
+    "last": "NICOLAI",
+    "first": "OLIVIER"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10135-fiduval-mediterranee-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 12.91,
+  "rank": 3,
+  "contact_1": "Jean Francois COUTANT",
+  "contact_1_search": "Jean Francois Coutant",
+  "contact_2": "Olivier NICOLAI",
+  "all_experts": "Jean Francois COUTANT ; Olivier NICOLAI",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "info@ollivier-associes.com",
+  "email_source": "ia",
+  "confiance": 55,
+  "preuve": "Le site ollivier-associes.com partage l'adresse (494 rue Paradis, Marseille) et le téléphone 04 96 20 34 00 avec FIDUVAL MEDITERRANEE, mais le nom du cabinet diffère (marque Ollivier & Associés) ; aucun LinkedIn trouvé."
+ },
+ {
+  "cabinet": "PYXIS 360°",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13010",
+  "street": "140 CHEMIN DE L ARMEE D AFRIQUE",
+  "phone": "04 91 53 78 14",
+  "experts": [
+   {
+    "display": "Jean Mathieu DORELLE",
+    "search": "Jean Mathieu Dorelle",
+    "last": "DORELLE",
+    "first": "JEAN MATHIEU"
+   },
+   {
+    "display": "Florent GAROTTA",
+    "search": "Florent Garotta",
+    "last": "GAROTTA",
+    "first": "FLORENT"
+   },
+   {
+    "display": "Olivier Marc HEER",
+    "search": "Olivier Marc Heer",
+    "last": "HEER",
+    "first": "OLIVIER MARC"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/10791-pyxis-3600-marseille-13010",
+  "source_city": "Marseille",
+  "fit_score": 12.91,
+  "rank": 4,
+  "contact_1": "Jean Mathieu DORELLE",
+  "contact_1_search": "Jean Mathieu Dorelle",
+  "contact_2": "Florent GAROTTA",
+  "all_experts": "Jean Mathieu DORELLE ; Florent GAROTTA ; Olivier Marc HEER",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/pyxis360",
+  "linkedin_expert": "https://linkedin.com/in/jean-mathieu-dorelle-26a7a218",
+  "expert_linkedin_nom": "Jean Mathieu DORELLE",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 80,
+  "preuve": "Profil LinkedIn /in/ de Jean-Mathieu DORELLE indique 'Associé fondateur at PYXIS 360°' à Marseille, concordant avec le cabinet ; page entreprise linkedin.com/company/pyxis360 citée dans son profil, mais aucun site offici"
+ },
+ {
+  "cabinet": "DELTA COMPTA",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "RESIDENCE DE L ANTIGNANE - 47 BOULEVARD RABATAU",
+  "phone": "04 91 79 75 96",
+  "experts": [
+   {
+    "display": "Julien MARIN",
+    "search": "Julien Marin",
+    "last": "MARIN",
+    "first": "JULIEN"
+   },
+   {
+    "display": "Didier PRADERE",
+    "search": "Didier Pradere",
+    "last": "PRADERE",
+    "first": "DIDIER"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/9913-delta-compta-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 12.88,
+  "rank": 5,
+  "contact_1": "Julien MARIN",
+  "contact_1_search": "Julien Marin",
+  "contact_2": "Didier PRADERE",
+  "all_experts": "Julien MARIN ; Didier PRADERE",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 20,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés ; les résultats ne proviennent que d'annuaires (pont9.fr, compteo.fr, e-pro.fr) et indiquent même « Site non communiqué »."
+ },
+ {
+  "cabinet": "AUDIT ASSOCIES CONSULTING",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13006",
+  "street": "9 COURS LIEUTAUD",
+  "phone": "04 91 92 91 53",
+  "experts": [
+   {
+    "display": "Faycal BENMAHAMMED",
+    "search": "Faycal Benmahammed",
+    "last": "BENMAHAMMED",
+    "first": "FAYCAL"
+   },
+   {
+    "display": "Jeremy JABBOUR",
+    "search": "Jeremy Jabbour",
+    "last": "JABBOUR",
+    "first": "JEREMY"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/9874-audit-associes-consulting-marseille-13006",
+  "source_city": "Marseille",
+  "fit_score": 12.83,
+  "rank": 6,
+  "contact_1": "Faycal BENMAHAMMED",
+  "contact_1_search": "Faycal Benmahammed",
+  "contact_2": "Jeremy JABBOUR",
+  "all_experts": "Faycal BENMAHAMMED ; Jeremy JABBOUR",
+  "site_web": "https://aac-expert.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/audit-associes-consulting",
+  "linkedin_expert": "https://www.linkedin.com/in/fay%C3%A7al-benmahammed-076689248",
+  "expert_linkedin_nom": "Faycal BENMAHAMMED",
+  "email_public": "contact@aac-expert.com",
+  "email_source": "ia",
+  "confiance": 85,
+  "preuve": "Domaine aac-expert.com concordant avec le cabinet à Marseille (9 Cours Lieutaud), email contact@ et profil LinkedIn du président Faycal Benmahammed confirmés."
+ },
+ {
+  "cabinet": "COCKPIT MARSEILLE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13006",
+  "street": "21 RUE GRIGNAN",
+  "phone": "04 91 54 82 34",
+  "experts": [
+   {
+    "display": "Bruno DI BATTISTA",
+    "search": "Bruno Di Battista",
+    "last": "DI BATTISTA",
+    "first": "BRUNO"
+   },
+   {
+    "display": "Mydas MOUSSOU",
+    "search": "Mydas Moussou",
+    "last": "MOUSSOU",
+    "first": "MYDAS"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/34427-cockpit-marseille-marseille-13006",
+  "source_city": "Marseille",
+  "fit_score": 12.66,
+  "rank": 7,
+  "contact_1": "Bruno DI BATTISTA",
+  "contact_1_search": "Bruno Di Battista",
+  "contact_2": "Mydas MOUSSOU",
+  "all_experts": "Bruno DI BATTISTA ; Mydas MOUSSOU",
+  "site_web": "https://www.cockpit-marseille.com",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "cockpit-marseille.com est le site officiel du cabinet (pages équipes/contact, adresse 21 rue Grignan 13006 Marseille et tél 04 91 54 82 34 concordants) ; aucun profil LinkedIn ni email générique trouvé dans les résultats"
+ },
+ {
+  "cabinet": "PUZZLEE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13011",
+  "street": "58 MONTEE DE SAINT MENET",
+  "phone": "04 91 91 81 81",
+  "experts": [
+   {
+    "display": "Guillaume FAURE-BRAC",
+    "search": "Guillaume Faure-Brac",
+    "last": "FAURE-BRAC",
+    "first": "GUILLAUME"
+   },
+   {
+    "display": "Elisabeth ROUCOLLE",
+    "search": "Elisabeth Roucolle",
+    "last": "ROUCOLLE",
+    "first": "ELISABETH"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/11422-puzzlee-marseille-13011",
+  "source_city": "Marseille",
+  "fit_score": 12.65,
+  "rank": 8,
+  "contact_1": "Guillaume FAURE-BRAC",
+  "contact_1_search": "Guillaume Faure-Brac",
+  "contact_2": "Elisabeth ROUCOLLE",
+  "all_experts": "Guillaume FAURE-BRAC ; Elisabeth ROUCOLLE",
+  "site_web": "https://www.puzzlee.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/puzzlee",
+  "linkedin_expert": "https://linkedin.com/in/guillaume-faure-brac-93a47660",
+  "expert_linkedin_nom": "Guillaume FAURE-BRAC",
+  "email_public": "contact@puzzlee.fr",
+  "email_source": "ia",
+  "confiance": 92,
+  "preuve": "puzzlee.fr est le site officiel (mentions légales SAS PUZZLEE, 58 montée de Saint-Menet 13011 Marseille) ; LinkedIn company/puzzlee et profil /in/guillaume-faure-brac-93a47660 concordent."
+ },
+ {
+  "cabinet": "INFINI EXPERTISE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13011",
+  "street": "BATIMENT B1 PARC DE LA BUZINE - 20 TRAVERSE DE LA BUZINE",
+  "phone": "04 94 65 08 16",
+  "experts": [
+   {
+    "display": "Nicolas BALDO",
+    "search": "Nicolas Baldo",
+    "last": "BALDO",
+    "first": "NICOLAS"
+   },
+   {
+    "display": "Laura PIREDDA",
+    "search": "Laura Piredda",
+    "last": "PIREDDA",
+    "first": "LAURA"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/31674-infini-expertise-marseille-13011",
+  "source_city": "Marseille",
+  "fit_score": 12.65,
+  "rank": 9,
+  "contact_1": "Nicolas BALDO",
+  "contact_1_search": "Nicolas Baldo",
+  "contact_2": "Laura PIREDDA",
+  "all_experts": "Nicolas BALDO ; Laura PIREDDA",
+  "site_web": "https://www.infini-expertise.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/infini-expertise",
+  "linkedin_expert": "https://www.linkedin.com/in/nicolas-baldo-510357157",
+  "expert_linkedin_nom": "Nicolas BALDO",
+  "email_public": "contact@infini-expertise.fr",
+  "email_source": "site",
+  "confiance": 92,
+  "preuve": "Site officiel infini-expertise.fr avec page Marseille (adresse Buzine, experts Baldo/Piredda) ; page LinkedIn company/infini-expertise et profil /in/nicolas-baldo-510357157 confirmés ; email contact@ présent sur la page "
+ },
+ {
+  "cabinet": "MEDITEC PROVENCE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "4 RUE LEON PAULET",
+  "phone": "04 91 09 43 30",
+  "experts": [
+   {
+    "display": "Arnaud FILIPPI",
+    "search": "Arnaud Filippi",
+    "last": "FILIPPI",
+    "first": "ARNAUD"
+   },
+   {
+    "display": "Sylvain LAVAGNA",
+    "search": "Sylvain Lavagna",
+    "last": "LAVAGNA",
+    "first": "SYLVAIN"
+   },
+   {
+    "display": "Emilie MATHIEU",
+    "search": "Emilie Mathieu",
+    "last": "MATHIEU",
+    "first": "EMILIE"
+   },
+   {
+    "display": "David MEYER",
+    "search": "David Meyer",
+    "last": "MEYER",
+    "first": "DAVID"
+   }
+  ],
+  "nb_experts": 4,
+  "fiche_url": "/expert-comptable/10834-meditec-provence-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 12.61,
+  "rank": 10,
+  "contact_1": "Arnaud FILIPPI",
+  "contact_1_search": "Arnaud Filippi",
+  "contact_2": "Sylvain LAVAGNA",
+  "all_experts": "Arnaud FILIPPI ; Sylvain LAVAGNA ; Emilie MATHIEU ; David MEYER",
+  "site_web": "https://www.meditecprovence.com",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@meditecprovence.com",
+  "email_source": "ia",
+  "confiance": 80,
+  "preuve": "Domaine meditecprovence.com confirmé par la page équipe (Arnaud Filippi, Marseille) et l'email contact@meditecprovence.com affiché sur la fiche entreprise."
+ },
+ {
+  "cabinet": "SOCIETE D'ETUDES COMPTABLES ET FISCALES DU SUD EST",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13011",
+  "street": "IMMEUBLE LE WOODSTOCK - 67 MONTEE DE SAINT MENET",
+  "phone": "04 91 79 94 78",
+  "experts": [
+   {
+    "display": "Nathalie EDERY-SIBONY",
+    "search": "Nathalie Edery-Sibony",
+    "last": "EDERY-SIBONY",
+    "first": "NATHALIE"
+   },
+   {
+    "display": "Laura MARIKIAN",
+    "search": "Laura Marikian",
+    "last": "MARIKIAN",
+    "first": "LAURA"
+   },
+   {
+    "display": "David SIBONY",
+    "search": "David Sibony",
+    "last": "SIBONY",
+    "first": "DAVID"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/9658-societe-d-etudes-comptables-et-fiscales-du-sud-est-marseille-13011",
+  "source_city": "Marseille",
+  "fit_score": 12.52,
+  "rank": 11,
+  "contact_1": "Nathalie EDERY-SIBONY",
+  "contact_1_search": "Nathalie Edery-Sibony",
+  "contact_2": "Laura MARIKIAN",
+  "all_experts": "Nathalie EDERY-SIBONY ; Laura MARIKIAN ; David SIBONY",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "bon-compte.fr et myu.fr confirment que la SECFSE (SIRET 07180053600055, 67 Montée de Saint Menet) exerce sous le nom commercial Account For avec le domaine accountfor.fr et une page LinkedIn /company/account-for ; aucun "
+ },
+ {
+  "cabinet": "GROUPE TRIAL MARSEILLE-PROVENCE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13015",
+  "street": "CITE DE LA COSMETIQUE - 2 RUE ODETTE JASSE",
+  "phone": "04 91 03 42 42",
+  "experts": [
+   {
+    "display": "Anais LAUGIER-RAMBION",
+    "search": "Anais Laugier-Rambion",
+    "last": "LAUGIER-RAMBION",
+    "first": "ANAIS"
+   },
+   {
+    "display": "Christophe SAVARESE",
+    "search": "Christophe Savarese",
+    "last": "SAVARESE",
+    "first": "CHRISTOPHE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10554-groupe-trial-marseille-provence-marseille-13015",
+  "source_city": "Marseille",
+  "fit_score": 12.49,
+  "rank": 12,
+  "contact_1": "Anais LAUGIER-RAMBION",
+  "contact_1_search": "Anais Laugier-Rambion",
+  "contact_2": "Christophe SAVARESE",
+  "all_experts": "Anais LAUGIER-RAMBION ; Christophe SAVARESE",
+  "site_web": "https://groupetrial.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/groupe-trial",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "mougins@groupetrial.com",
+  "email_source": "site",
+  "confiance": 80,
+  "preuve": "groupetrial.com est le site officiel du Groupe TRIAL avec page dédiée Marseille (2 Rue Odette Jasse, 04 91 03 42 42) ; LinkedIn entreprise confirmé via profil de Christophe Savarese, mais aucun profil /in/ trouvé pour An"
+ },
+ {
+  "cabinet": "CABINET MILLAN",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13014",
+  "street": "9 AVENUE CLAUDE MONET",
+  "phone": "04 91 11 49 00",
+  "experts": [
+   {
+    "display": "Regis AZOULAY",
+    "search": "Regis Azoulay",
+    "last": "AZOULAY",
+    "first": "REGIS"
+   },
+   {
+    "display": "Nicolas LUSSO",
+    "search": "Nicolas Lusso",
+    "last": "LUSSO",
+    "first": "NICOLAS"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10884-cabinet-millan-marseille-13014",
+  "source_city": "Marseille",
+  "fit_score": 12.48,
+  "rank": 13,
+  "contact_1": "Regis AZOULAY",
+  "contact_1_search": "Regis Azoulay",
+  "contact_2": "Nicolas LUSSO",
+  "all_experts": "Regis AZOULAY ; Nicolas LUSSO",
+  "site_web": "https://www.cabinetmillan.com",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@cabinetmillan.com",
+  "email_source": "site",
+  "confiance": 75,
+  "preuve": "cabinetmillan.com est le site officiel du Cabinet Millan à Marseille 13014, avec email contact@cabinetmillan.com affiché ; aucun profil LinkedIn vérifiable trouvé."
+ },
+ {
+  "cabinet": "AB2CLM",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "132 BOULEVARD MICHELET",
+  "phone": "04 91 32 19 19",
+  "experts": [
+   {
+    "display": "Matthieu CAPUONO",
+    "search": "Matthieu Capuono",
+    "last": "CAPUONO",
+    "first": "MATTHIEU"
+   },
+   {
+    "display": "Caroline COSTA",
+    "search": "Caroline Costa",
+    "last": "COSTA",
+    "first": "CAROLINE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/40561-ab2clm-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 12.43,
+  "rank": 14,
+  "contact_1": "Matthieu CAPUONO",
+  "contact_1_search": "Matthieu Capuono",
+  "contact_2": "Caroline COSTA",
+  "all_experts": "Matthieu CAPUONO ; Caroline COSTA",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/matthieu-capuono-44068a8",
+  "expert_linkedin_nom": "Matthieu CAPUONO",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "Profil LinkedIn personnel de Matthieu Capuono (associé expert-comptable à Marseille) confirmé par [linkedin.com](https://linkedin.com/in/matthieu-capuono-44068a8) ; aucun site propre à AB2CLM trouvé, seulement des annuai"
+ },
+ {
+  "cabinet": "NOVALLIANCE EXPERTISE COMPTABLE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "BATIMENT 1 - 24 B BOULEVARD BARRAL",
+  "phone": "04 91 76 00 12",
+  "experts": [
+   {
+    "display": "Sophie ALARCON ALLOUCHE",
+    "search": "Sophie Alarcon Allouche",
+    "last": "ALARCON ALLOUCHE",
+    "first": "SOPHIE"
+   },
+   {
+    "display": "Yannic ALLOUCHE",
+    "search": "Yannic Allouche",
+    "last": "ALLOUCHE",
+    "first": "YANNIC"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/31686-novalliance-expertise-comptable-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 12.38,
+  "rank": 15,
+  "contact_1": "Sophie ALARCON ALLOUCHE",
+  "contact_1_search": "Sophie Alarcon Allouche",
+  "contact_2": "Yannic ALLOUCHE",
+  "all_experts": "Sophie ALARCON ALLOUCHE ; Yannic ALLOUCHE",
+  "site_web": "https://novalliance.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/novalliance-expertise-comptable",
+  "linkedin_expert": "https://linkedin.com/in/sophieallouche",
+  "expert_linkedin_nom": "Yannic ALLOUCHE",
+  "email_public": "contact@novalliance.fr",
+  "email_source": "site",
+  "confiance": 92,
+  "preuve": "novalliance.fr est le site officiel (mentions légales : NOVALLIANCE EXPERTISE COMPTABLE, 24 bis bd Barral 13008 Marseille, tél 04 91 76 00 12) ; page LinkedIn company et profil /in/sophieallouche concordants."
+ },
+ {
+  "cabinet": "CABINET FERRERO",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13012",
+  "street": "LE VALLON DES SOURCES - 50 AVENUE DES CAILLOLS",
+  "phone": "04 91 34 17 72",
+  "experts": [
+   {
+    "display": "Frank FERRERO",
+    "search": "Frank Ferrero",
+    "last": "FERRERO",
+    "first": "FRANK"
+   },
+   {
+    "display": "Sylvie KIECKEN",
+    "search": "Sylvie Kiecken",
+    "last": "KIECKEN",
+    "first": "SYLVIE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10531-cabinet-ferrero-marseille-13012",
+  "source_city": "Marseille",
+  "fit_score": 12.29,
+  "rank": 16,
+  "contact_1": "Frank FERRERO",
+  "contact_1_search": "Frank Ferrero",
+  "contact_2": "Sylvie KIECKEN",
+  "all_experts": "Frank FERRERO ; Sylvie KIECKEN",
+  "site_web": "https://cabinetferrero.fr/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/frank-ferrero-75420886",
+  "expert_linkedin_nom": "Frank FERRERO",
+  "email_public": "cabinet.ferrero@orange.fr",
+  "email_source": "site",
+  "confiance": 92,
+  "preuve": "cabinetferrero.fr est le site officiel (adresse 50 avenue de Caillols, 13012 Marseille, tél. 04 91 34 17 72) ; profil LinkedIn de Frank Ferrero, président/associé du Cabinet Ferrero, concordant."
+ },
+ {
+  "cabinet": "AMA - MLS EXPERTISES & CONSEILS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13006",
+  "street": "HOTEL DE PAUL - 53 RUE GRIGNAN",
+  "phone": "04 91 04 14 10",
+  "experts": [
+   {
+    "display": "Anthony LIGER",
+    "search": "Anthony Liger",
+    "last": "LIGER",
+    "first": "ANTHONY"
+   },
+   {
+    "display": "Olivier MALLEN",
+    "search": "Olivier Mallen",
+    "last": "MALLEN",
+    "first": "OLIVIER"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/30171-ama-mls-expertises-conseils-marseille-13006",
+  "source_city": "Marseille",
+  "fit_score": 12.23,
+  "rank": 17,
+  "contact_1": "Anthony LIGER",
+  "contact_1_search": "Anthony Liger",
+  "contact_2": "Olivier MALLEN",
+  "all_experts": "Anthony LIGER ; Olivier MALLEN",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/amirault-mallen-et-associes",
+  "linkedin_expert": "https://linkedin.com/in/anthony-liger-ab5878150",
+  "expert_linkedin_nom": "Anthony LIGER",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "ama-expertise.fr correspond au cabinet AM&A/Orgatec à Marseille (même téléphone 04 91 04 14 10) et le profil LinkedIn d'Anthony LIGER mentionne AMIRAULT MALLEN & ASSOCIES à Marseille."
+ },
+ {
+  "cabinet": "CONSEIL ET EXPERTISE COMPTABLE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "315 AVENUE DU PRADO",
+  "phone": "04 91 25 54 00",
+  "experts": [
+   {
+    "display": "Denis CASANOVA",
+    "search": "Denis Casanova",
+    "last": "CASANOVA",
+    "first": "DENIS"
+   },
+   {
+    "display": "Michel OROSCO",
+    "search": "Michel Orosco",
+    "last": "OROSCO",
+    "first": "MICHEL"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10125-conseil-et-expertise-comptable-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 12.13,
+  "rank": 18,
+  "contact_1": "Denis CASANOVA",
+  "contact_1_search": "Denis Casanova",
+  "contact_2": "Michel OROSCO",
+  "all_experts": "Denis CASANOVA ; Michel OROSCO",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/conseil-et-expertise-comptable-cec",
+  "linkedin_expert": "https://www.linkedin.com/in/denis-casanova-134b2277",
+  "expert_linkedin_nom": "Denis CASANOVA",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 82,
+  "preuve": "cabinet-cec.fr est le site officiel (adresse 315 av. du Prado, Marseille, tél. 04 91 25 54 00) ; profil LinkedIn /in/denis-casanova-134b2277 mentionne expert-comptable à Marseille ; page entreprise linkedin/conseil-et-ex"
+ },
+ {
+  "cabinet": "VIGICE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "2 AVENUE ELSA TRIOLET",
+  "phone": "04 91 32 39 39",
+  "experts": [
+   {
+    "display": "David ANGLO",
+    "search": "David Anglo",
+    "last": "ANGLO",
+    "first": "DAVID"
+   },
+   {
+    "display": "Gilles BELLAICHE",
+    "search": "Gilles Bellaiche",
+    "last": "BELLAICHE",
+    "first": "GILLES"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/11555-vigice-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 12.07,
+  "rank": 19,
+  "contact_1": "David ANGLO",
+  "contact_1_search": "David Anglo",
+  "contact_2": "Gilles BELLAICHE",
+  "all_experts": "David ANGLO ; Gilles BELLAICHE",
+  "site_web": "https://vigice.fr/",
+  "linkedin_cabinet": "https://www.linkedin.com/company/vigice",
+  "linkedin_expert": "https://www.linkedin.com/in/david-anglo-58210156",
+  "expert_linkedin_nom": "David ANGLO",
+  "email_public": "contact@vigice.fr",
+  "email_source": "ia",
+  "confiance": 88,
+  "preuve": "vigice.fr est le site officiel (siège 2 av. Elsa Triolet 13008 Marseille, tél. 04 91 32 39 39) ; page LinkedIn company/vigice et profil David Anglo concordants."
+ },
+ {
+  "cabinet": "JOSEPH LO RE & ASSOCIES",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13011",
+  "street": "PARC DE LA VERRERIE BAT A2 - 148 TRAVERSE DE LA MARTINE",
+  "phone": "04 91 70 47 29",
+  "experts": [
+   {
+    "display": "Joseph LO RÉ",
+    "search": "Joseph Lo Ré",
+    "last": "LO RÉ",
+    "first": "JOSEPH"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10711-joseph-lo-re-associes-marseille-13011",
+  "source_city": "Marseille",
+  "fit_score": 11.98,
+  "rank": 20,
+  "contact_1": "Joseph LO RÉ",
+  "contact_1_search": "Joseph Lo Ré",
+  "contact_2": "",
+  "all_experts": "Joseph LO RÉ",
+  "site_web": "https://www.lore-expert.com/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@lore-expert.com",
+  "email_source": "site",
+  "confiance": 85,
+  "preuve": "lore-expert.com est le site officiel du cabinet Joseph LO RÉ & Associés à Marseille (mentions légales, adresse 148 traverse de la Martine) ; email contact@lore-expert.com affiché ; aucun profil LinkedIn vérifié trouvé."
+ },
+ {
+  "cabinet": "SUD EXPERTS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "305 AVENUE DU PRADO",
+  "phone": "04 96 17 66 66",
+  "experts": [
+   {
+    "display": "Fabien LOMBARDI",
+    "search": "Fabien Lombardi",
+    "last": "LOMBARDI",
+    "first": "FABIEN"
+   },
+   {
+    "display": "Cedric MATOS",
+    "search": "Cedric Matos",
+    "last": "MATOS",
+    "first": "CEDRIC"
+   },
+   {
+    "display": "Thierry PARREL",
+    "search": "Thierry Parrel",
+    "last": "PARREL",
+    "first": "THIERRY"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/10577-sud-experts-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.96,
+  "rank": 21,
+  "contact_1": "Fabien LOMBARDI",
+  "contact_1_search": "Fabien Lombardi",
+  "contact_2": "Cedric MATOS",
+  "all_experts": "Fabien LOMBARDI ; Cedric MATOS ; Thierry PARREL",
+  "site_web": "https://sudexperts.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/sud-experts",
+  "linkedin_expert": "https://linkedin.com/in/fabien-lombardi-16624168",
+  "expert_linkedin_nom": "Fabien LOMBARDI",
+  "email_public": "contact@sudexperts.com",
+  "email_source": "site",
+  "confiance": 92,
+  "preuve": "sudexperts.com est le site officiel (adresse 305 A avenue du Prado, Marseille, contact@sudexperts.com) ; page LinkedIn company/sud-experts et profil /in/fabien-lombardi-16624168 concordants."
+ },
+ {
+  "cabinet": "M.A. CONSEIL",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "8 RUE WULFRAM PUGET",
+  "phone": "04 91 29 97 30",
+  "experts": [
+   {
+    "display": "Emma SAGHROUN",
+    "search": "Emma Saghroun",
+    "last": "SAGHROUN",
+    "first": "EMMA"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10079-m-a-conseil-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.95,
+  "rank": 22,
+  "contact_1": "Emma SAGHROUN",
+  "contact_1_search": "Emma Saghroun",
+  "contact_2": "",
+  "all_experts": "Emma SAGHROUN",
+  "site_web": "https://www.maexpertise.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/ma-expertise",
+  "linkedin_expert": "https://linkedin.com/in/emma-s-a293aa104",
+  "expert_linkedin_nom": "Emma SAGHROUN",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 85,
+  "preuve": "maexpertise.com correspond au cabinet MA Expertise, 8 rue Wulfram Puget 13008 Marseille, dirigé par Emma Saghroun, expert-comptable."
+ },
+ {
+  "cabinet": "COMPTALIS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "434 AVENUE DU PRADO",
+  "phone": "04 91 23 02 66",
+  "experts": [
+   {
+    "display": "Thierry TABARDEL",
+    "search": "Thierry Tabardel",
+    "last": "TABARDEL",
+    "first": "THIERRY"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/37933-comptalis-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.93,
+  "rank": 23,
+  "contact_1": "Thierry TABARDEL",
+  "contact_1_search": "Thierry Tabardel",
+  "contact_2": "",
+  "all_experts": "Thierry TABARDEL",
+  "site_web": "http://comptalis.fr",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@comptalis.fr",
+  "email_source": "site",
+  "confiance": 75,
+  "preuve": "comptalis.fr est le site officiel du cabinet COMPTALIS à Marseille (434 Avenue du Prado), avec email contact@comptalis.fr affiché ; aucun profil LinkedIn trouvé dans les résultats."
+ },
+ {
+  "cabinet": "ZARIFI AUDIT ET CONSEILS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "25 AVENUE GUY DE MAUPASSANT",
+  "phone": "04 96 10 05 80",
+  "experts": [
+   {
+    "display": "Stephane ZARIFI",
+    "search": "Stephane Zarifi",
+    "last": "ZARIFI",
+    "first": "STEPHANE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11868-zarifi-audit-et-conseils-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.92,
+  "rank": 24,
+  "contact_1": "Stephane ZARIFI",
+  "contact_1_search": "Stephane Zarifi",
+  "contact_2": "",
+  "all_experts": "Stephane ZARIFI",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/st%C3%A9phane-zarifi-5130996b",
+  "expert_linkedin_nom": "Stephane ZARIFI",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "Profil LinkedIn /in/ de Stéphane Zarifi, expert-comptable à Marseille (abak.ec puis Zarifi Audit et Conseils) ; aucun site officiel propre trouvé pour Zarifi Audit et Conseils."
+ },
+ {
+  "cabinet": "CABINET YAPOUTZIAN",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "166 AVENUE DE HAMBOURG",
+  "phone": "04 96 12 14 00",
+  "experts": [
+   {
+    "display": "Edgar YAPOUTZIAN",
+    "search": "Edgar Yapoutzian",
+    "last": "YAPOUTZIAN",
+    "first": "EDGAR"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10625-cabinet-yapoutzian-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.91,
+  "rank": 25,
+  "contact_1": "Edgar YAPOUTZIAN",
+  "contact_1_search": "Edgar Yapoutzian",
+  "contact_2": "",
+  "all_experts": "Edgar YAPOUTZIAN",
+  "site_web": "http://cabinet.yapoutzian.free.fr/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "cabinet.yapoutzian.free.fr est le site officiel du Cabinet Yapoutzian à Marseille (166 av. de Hambourg, Edgar Yapoutzian), mais aucun profil LinkedIn ni email générique n'apparaît dans les résultats."
+ },
+ {
+  "cabinet": "SAUDEC FRANCE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13016",
+  "street": "99 BOULEVARD JEAN LABRO",
+  "phone": "04 91 09 70 70",
+  "experts": [
+   {
+    "display": "Roxanne DEJASMIN",
+    "search": "Roxanne Dejasmin",
+    "last": "DEJASMIN",
+    "first": "ROXANNE"
+   },
+   {
+    "display": "Thibault MEIRONE",
+    "search": "Thibault Meirone",
+    "last": "MEIRONE",
+    "first": "THIBAULT"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/12128-saudec-france-marseille-13016",
+  "source_city": "Marseille",
+  "fit_score": 11.91,
+  "rank": 26,
+  "contact_1": "Roxanne DEJASMIN",
+  "contact_1_search": "Roxanne Dejasmin",
+  "contact_2": "Thibault MEIRONE",
+  "all_experts": "Roxanne DEJASMIN ; Thibault MEIRONE",
+  "site_web": "https://expert-comptable-saudec.fr",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@saudec.fr",
+  "email_source": "ia",
+  "confiance": 75,
+  "preuve": "Domaine expert-comptable-saudec.fr confirmé par les mentions légales (SAUDEC France, 99 bd Jean Labro, Marseille) et email contact@saudec.fr affiché ; aucun profil LinkedIn vérifié dans les résultats."
+ },
+ {
+  "cabinet": "SAS 2E2J",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "IMMEUBLE LE VIRAGE BAT D - 5 ALLEE MARCEL LECLERC - 6EME ETAGE",
+  "phone": "04 91 52 22 11",
+  "experts": [
+   {
+    "display": "Jean Luc BERTHON",
+    "search": "Jean Luc Berthon",
+    "last": "BERTHON",
+    "first": "JEAN LUC"
+   },
+   {
+    "display": "Eric BOURDAUD'HUI",
+    "search": "Eric Bourdaud'Hui",
+    "last": "BOURDAUD'HUI",
+    "first": "ERIC"
+   },
+   {
+    "display": "Jean Philippe RIGAUD",
+    "search": "Jean Philippe Rigaud",
+    "last": "RIGAUD",
+    "first": "JEAN PHILIPPE"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/11762-sas-2e2j-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.9,
+  "rank": 27,
+  "contact_1": "Jean Luc BERTHON",
+  "contact_1_search": "Jean Luc Berthon",
+  "contact_2": "Eric BOURDAUD'HUI",
+  "all_experts": "Jean Luc BERTHON ; Eric BOURDAUD'HUI ; Jean Philippe RIGAUD",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/jean-luc-berthon-9b5875a7",
+  "expert_linkedin_nom": "Jean Luc BERTHON",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "bbr-conseils.com est le site officiel du cabinet (même adresse à Marseille, experts BERTHON/RIGAUD) ; LinkedIn entreprise BBR ENTREPRISES et profil /in/ de Jean Luc Berthon concordants."
+ },
+ {
+  "cabinet": "CABINET ALEXANDRE BENABED",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13006",
+  "street": "57 RUE PARADIS",
+  "phone": "04 91 55 54 30",
+  "experts": [
+   {
+    "display": "Alexandre BENABED",
+    "search": "Alexandre Benabed",
+    "last": "BENABED",
+    "first": "ALEXANDRE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11394-cabinet-alexandre-benabed-marseille-13006",
+  "source_city": "Marseille",
+  "fit_score": 11.86,
+  "rank": 28,
+  "contact_1": "Alexandre BENABED",
+  "contact_1_search": "Alexandre Benabed",
+  "contact_2": "",
+  "all_experts": "Alexandre BENABED",
+  "site_web": "https://www.benabed-expert-comptable.com",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@benabed-expert-comptable.com",
+  "email_source": "site",
+  "confiance": 85,
+  "preuve": "Site officiel benabed-expert-comptable.com confirmé par la page contact (57 rue Paradis, 13006 Marseille, 04 91 55 54 30) et l'équipe citant Alexandre Benabed ; aucun profil LinkedIn trouvé dans les résultats."
+ },
+ {
+  "cabinet": "CERES AUDIT",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13011",
+  "street": "BATIMENT A2 - 148 TRAVERSE DE LA MARTINE",
+  "phone": "04 91 71 69 01",
+  "experts": [
+   {
+    "display": "Jean-patrick TRANCHAND",
+    "search": "Jean-Patrick Tranchand",
+    "last": "TRANCHAND",
+    "first": "JEAN-PATRICK"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11575-ceres-audit-marseille-13011",
+  "source_city": "Marseille",
+  "fit_score": 11.85,
+  "rank": 29,
+  "contact_1": "Jean-patrick TRANCHAND",
+  "contact_1_search": "Jean-Patrick Tranchand",
+  "contact_2": "",
+  "all_experts": "Jean-patrick TRANCHAND",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 15,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés ; seuls des annuaires (myu.fr, prescriptio.fr, abosociete.fr, cncc.fr) mentionnent CERES AUDIT à Marseille."
+ },
+ {
+  "cabinet": "C2C HEALTH",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13016",
+  "street": "IMMEUBLE LE PAUL CEZANNE - 15 RUE DU DOCTEUR ZAMENHOF",
+  "phone": "04 91 11 00 00",
+  "experts": [
+   {
+    "display": "Ryan AGATHE",
+    "search": "Ryan Agathe",
+    "last": "AGATHE",
+    "first": "RYAN"
+   },
+   {
+    "display": "Nicolas TRIKIAN",
+    "search": "Nicolas Trikian",
+    "last": "TRIKIAN",
+    "first": "NICOLAS"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10601-c2c-health-marseille-13016",
+  "source_city": "Marseille",
+  "fit_score": 11.84,
+  "rank": 30,
+  "contact_1": "Ryan AGATHE",
+  "contact_1_search": "Ryan Agathe",
+  "contact_2": "Nicolas TRIKIAN",
+  "all_experts": "Ryan AGATHE ; Nicolas TRIKIAN",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/ryan-agathe-853459230",
+  "expert_linkedin_nom": "Ryan AGATHE",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "Profil LinkedIn /in/ryan-agathe-853459230 mentionne 'Expert-comptable associé Cabinet Wizziou - C2C Pharma' ; site web non confirmé (c2cpharma.com semble lié à une autre activité) et email contact@c2cpharma.com non fiabl"
+ },
+ {
+  "cabinet": "JAFFE ASSOCIES - PROVENCE GASCOGNE CONSEILS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13001",
+  "street": "BATIMENT 7 RESIDENCE MASSILIA - 5 BOULEVARD CAMILLE FLAMMARION",
+  "phone": "04 91 64 33 81",
+  "experts": [
+   {
+    "display": "Jean-louis JAFFÉ",
+    "search": "Jean-Louis Jaffé",
+    "last": "JAFFÉ",
+    "first": "JEAN-LOUIS"
+   },
+   {
+    "display": "Michele JAFFÉ",
+    "search": "Michele Jaffé",
+    "last": "JAFFÉ",
+    "first": "MICHELE"
+   },
+   {
+    "display": "Denis JAFFÉ",
+    "search": "Denis Jaffé",
+    "last": "JAFFÉ",
+    "first": "DENIS"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/23353-jaffe-associes-provence-gascogne-conseils-marseille-13001",
+  "source_city": "Marseille",
+  "fit_score": 11.83,
+  "rank": 31,
+  "contact_1": "Jean-louis JAFFÉ",
+  "contact_1_search": "Jean-Louis Jaffé",
+  "contact_2": "Michele JAFFÉ",
+  "all_experts": "Jean-louis JAFFÉ ; Michele JAFFÉ ; Denis JAFFÉ",
+  "site_web": "https://jaffe.eu/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "jaffe.eu est le site officiel du cabinet (bureaux Marseille/Aix/Castelnau, créé en 1970) ; aucun profil LinkedIn de Jean-Louis Jaffé ni page entreprise ni email générique trouvés."
+ },
+ {
+  "cabinet": "A.M.O.FINANCE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "107 BOULEVARD PERIER",
+  "phone": "04 91 71 27 24",
+  "experts": [
+   {
+    "display": "Alain AMOYAL",
+    "search": "Alain Amoyal",
+    "last": "AMOYAL",
+    "first": "ALAIN"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11080-a-m-o-finance-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.81,
+  "rank": 32,
+  "contact_1": "Alain AMOYAL",
+  "contact_1_search": "Alain Amoyal",
+  "contact_2": "",
+  "all_experts": "Alain AMOYAL",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/a-m-o-finance-a-m-o-finance",
+  "linkedin_expert": "https://www.linkedin.com/in/alain-amoyal-babb721a",
+  "expert_linkedin_nom": "Alain AMOYAL",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 85,
+  "preuve": "amo-finance.com est le site officiel du cabinet (mentions légales, adresse 107 bd Perier Marseille) et le profil LinkedIn d'Alain Amoyal confirme son rôle d'expert-comptable associé fondateur."
+ },
+ {
+  "cabinet": "MADE EXPERTISES",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13012",
+  "street": "BATIMENT 8 RESIDENCE LES NYMPHEAS - 23 AVENUE DES CAILLOLS",
+  "phone": "04 91 49 17 57",
+  "experts": [
+   {
+    "display": "Dominique CARMIGNANI",
+    "search": "Dominique Carmignani",
+    "last": "CARMIGNANI",
+    "first": "DOMINIQUE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/12050-made-expertises-marseille-13012",
+  "source_city": "Marseille",
+  "fit_score": 11.8,
+  "rank": 33,
+  "contact_1": "Dominique CARMIGNANI",
+  "contact_1_search": "Dominique Carmignani",
+  "contact_2": "",
+  "all_experts": "Dominique CARMIGNANI",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 55,
+  "preuve": "Profil LinkedIn de Dominique Carmignani confirme son rôle d'expert-comptable, mais le cabinet lié est AMCE (Marseille 13008) et non MADE EXPERTISES (13012) ; aucun site propre à MADE EXPERTISES trouvé."
+ },
+ {
+  "cabinet": "AUDIT - MOSSELMANS - ASSOCIES",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13009",
+  "street": "13 AVENUE DE LA MAGALONE",
+  "phone": "04 96 20 36 70",
+  "experts": [
+   {
+    "display": "Jean-marc MOSSELMANS",
+    "search": "Jean-Marc Mosselmans",
+    "last": "MOSSELMANS",
+    "first": "JEAN-MARC"
+   },
+   {
+    "display": "Boris MOSSELMANS",
+    "search": "Boris Mosselmans",
+    "last": "MOSSELMANS",
+    "first": "BORIS"
+   },
+   {
+    "display": "Omar SOBHI",
+    "search": "Omar Sobhi",
+    "last": "SOBHI",
+    "first": "OMAR"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/11303-audit-mosselmans-associes-marseille-13009",
+  "source_city": "Marseille",
+  "fit_score": 11.79,
+  "rank": 34,
+  "contact_1": "Jean-marc MOSSELMANS",
+  "contact_1_search": "Jean-Marc Mosselmans",
+  "contact_2": "Boris MOSSELMANS",
+  "all_experts": "Jean-marc MOSSELMANS ; Boris MOSSELMANS ; Omar SOBHI",
+  "site_web": "https://www.cabinet-mosselmans.com",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "cabinet-mosselmans.com est le site officiel du cabinet, avec adresse 13 avenue de la Magalone 13009 Marseille et téléphone concordants ; aucun profil LinkedIn vérifié trouvé."
+ },
+ {
+  "cabinet": "TRIAIRE EXPERTIS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13013",
+  "street": "7B RUE RAYMONDE MARTIN",
+  "phone": "04 42 80 28 16",
+  "experts": [
+   {
+    "display": "Frederic HANOYAN",
+    "search": "Frederic Hanoyan",
+    "last": "HANOYAN",
+    "first": "FREDERIC"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11427-triaire-expertis-marseille-13013",
+  "source_city": "Marseille",
+  "fit_score": 11.78,
+  "rank": 35,
+  "contact_1": "Frederic HANOYAN",
+  "contact_1_search": "Frederic Hanoyan",
+  "contact_2": "",
+  "all_experts": "Frederic HANOYAN",
+  "site_web": "http://www.expertise-comptable-martigues.fr/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/frederic-hanoyan-86485b158",
+  "expert_linkedin_nom": "Frederic HANOYAN",
+  "email_public": "info.triaire@free.fr",
+  "email_source": "site",
+  "confiance": 80,
+  "preuve": "Site officiel expertise-comptable-martigues.fr mentionnant TRIAIRE EXPERTIS, 7 quai Paul Doumer Martigues et Frédéric HANOYAN ; profil LinkedIn /in/ de Frederic HANOYAN expert-comptable chez TRIAIRE EXPERTIS."
+ },
+ {
+  "cabinet": "2L AUDIT",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13016",
+  "street": "CHATEAU SAINT-HENRI - 123 RUE RABELAIS",
+  "phone": "04 91 09 17 40",
+  "experts": [
+   {
+    "display": "Ludovic CREBIER",
+    "search": "Ludovic Crebier",
+    "last": "CREBIER",
+    "first": "LUDOVIC"
+   },
+   {
+    "display": "Laura LIEVREMONT",
+    "search": "Laura Lievremont",
+    "last": "LIEVREMONT",
+    "first": "LAURA"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/41900-2l-audit-marseille-13016",
+  "source_city": "Marseille",
+  "fit_score": 11.78,
+  "rank": 36,
+  "contact_1": "Ludovic CREBIER",
+  "contact_1_search": "Ludovic Crebier",
+  "contact_2": "Laura LIEVREMONT",
+  "all_experts": "Ludovic CREBIER ; Laura LIEVREMONT",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 20,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés dans les résultats ; seuls des annuaires (CNCC, PetitesAffiches, H2A, MyUScope) mentionnent 2L AUDIT à Marseille, sans domaine propre ni profil LinkedIn vérifiable."
+ },
+ {
+  "cabinet": "YA CONSEILS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "63 BOULEVARD PERIER",
+  "phone": "04 91 76 30 18",
+  "experts": [
+   {
+    "display": "Yann AÏM",
+    "search": "Yann Aïm",
+    "last": "AÏM",
+    "first": "YANN"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/36561-ya-conseils-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.73,
+  "rank": 37,
+  "contact_1": "Yann AÏM",
+  "contact_1_search": "Yann Aïm",
+  "contact_2": "",
+  "all_experts": "Yann AÏM",
+  "site_web": "https://www.e2aexpert.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/e2a-expertise-and-advice",
+  "linkedin_expert": "https://linkedin.com/in/yann-a%C3%AFm-05334014",
+  "expert_linkedin_nom": "Yann AÏM",
+  "email_public": "cabinet@e2aexpert.fr",
+  "email_source": "ia",
+  "confiance": 85,
+  "preuve": "e2aexpert.fr est le site officiel du cabinet (même adresse 63 bd Périer, Marseille, tél. 04 91 76 30 18) dirigé par Yann Aïm, dont le profil LinkedIn /in/ et la page /company/ sont confirmés."
+ },
+ {
+  "cabinet": "GBR2P ASSOCIES",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13010",
+  "street": "LES ATELIERS LAZER - 68 BOULEVARD LAZER",
+  "phone": "04 91 79 60 38",
+  "experts": [
+   {
+    "display": "Philippe PECOUL",
+    "search": "Philippe Pecoul",
+    "last": "PECOUL",
+    "first": "PHILIPPE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11909-gbr2p-associes-marseille-13010",
+  "source_city": "Marseille",
+  "fit_score": 11.73,
+  "rank": 38,
+  "contact_1": "Philippe PECOUL",
+  "contact_1_search": "Philippe Pecoul",
+  "contact_2": "",
+  "all_experts": "Philippe PECOUL",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 30,
+  "preuve": "Les résultats (Pont9, Ilicompta, Figaro, MyUScope) sont des annuaires ; aucun site officiel, page LinkedIn entreprise ou profil LinkedIn de Philippe PECOUL n'apparaît."
+ },
+ {
+  "cabinet": "AUDIT CONSEIL GESTION PROVENCE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13013",
+  "street": "19 RUE RAYMONDE MARTIN",
+  "phone": "04 96 15 16 17",
+  "experts": [
+   {
+    "display": "Laurent BERRUYER",
+    "search": "Laurent Berruyer",
+    "last": "BERRUYER",
+    "first": "LAURENT"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10205-audit-conseil-gestion-provence-marseille-13013",
+  "source_city": "Marseille",
+  "fit_score": 11.7,
+  "rank": 39,
+  "contact_1": "Laurent BERRUYER",
+  "contact_1_search": "Laurent Berruyer",
+  "contact_2": "",
+  "all_experts": "Laurent BERRUYER",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/laurent-berruyer-7a1145239",
+  "expert_linkedin_nom": "Laurent BERRUYER",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "Profil LinkedIn /in/ de Laurent BERRUYER mentionnant le cabinet EXPERIENCE/ACGP à Marseille ; pas de site propre confirmé pour ACGP (harpe.biz concerne une autre entité)."
+ },
+ {
+  "cabinet": "EX AEQUO",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13006",
+  "street": "LE NOILLY PRAT - 167 RUE PARADIS",
+  "phone": "04 96 10 11 75",
+  "experts": [
+   {
+    "display": "Philippe MOUMAS",
+    "search": "Philippe Moumas",
+    "last": "MOUMAS",
+    "first": "PHILIPPE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10642-ex-aequo-marseille-13006",
+  "source_city": "Marseille",
+  "fit_score": 11.69,
+  "rank": 40,
+  "contact_1": "Philippe MOUMAS",
+  "contact_1_search": "Philippe Moumas",
+  "contact_2": "",
+  "all_experts": "Philippe MOUMAS",
+  "site_web": "https://www.mgm-exaequo.com",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "expert@mgm-exaequo.com",
+  "email_source": "site",
+  "confiance": 80,
+  "preuve": "mgm-exaequo.com est le site officiel du cabinet (nom MGM-Ex Aequo, adresse 167 rue Paradis Marseille concordante) et affiche expert@mgm-exaequo.com ; aucun profil LinkedIn vérifié trouvé."
+ },
+ {
+  "cabinet": "A.G.I. EXPERTISE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13016",
+  "street": "23 BOULEVARD D ANNAM",
+  "phone": "04 91 08 37 77",
+  "experts": [
+   {
+    "display": "Michaël ATTAS",
+    "search": "Michaël Attas",
+    "last": "ATTAS",
+    "first": "MICHAËL"
+   },
+   {
+    "display": "Sebastien FRIAS",
+    "search": "Sebastien Frias",
+    "last": "FRIAS",
+    "first": "SEBASTIEN"
+   },
+   {
+    "display": "Simon LOBELSON",
+    "search": "Simon Lobelson",
+    "last": "LOBELSON",
+    "first": "SIMON"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/10877-a-g-i-expertise-marseille-13016",
+  "source_city": "Marseille",
+  "fit_score": 11.65,
+  "rank": 41,
+  "contact_1": "Michaël ATTAS",
+  "contact_1_search": "Michaël Attas",
+  "contact_2": "Sebastien FRIAS",
+  "all_experts": "Michaël ATTAS ; Sebastien FRIAS ; Simon LOBELSON",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/micha%C3%ABl-attas-b0481b1b6",
+  "expert_linkedin_nom": "Michaël ATTAS",
+  "email_public": "contact@fiduciairedulacydon.fr",
+  "email_source": "ia",
+  "confiance": 72,
+  "preuve": "infonet.fr indique site fiduciairedulacydon.fr et email contact@ pour A.G.I. EXPERTISE (Fiduciaire du Lacydon) au 23 bd d'Annam, et le profil LinkedIn de Michaël Attas mentionne Fiduciaire du Lacydon à Marseille."
+ },
+ {
+  "cabinet": "@COM. AGRION EXPERTISE COMPTABLE SOCIETE D'EXPERTISE COMPTABLE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13011",
+  "street": "BATIMENT A PARC DE LA BUZINE - 67 MONTEE DE SAINT MENET",
+  "phone": "04 91 48 27 54",
+  "experts": [
+   {
+    "display": "Marie-claire POGGI- PASTOUREAU",
+    "search": "Marie-Claire Poggi- Pastoureau",
+    "last": "POGGI- PASTOUREAU",
+    "first": "MARIE-CLAIRE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11250-atcom-agrion-expertise-comptable-societe-d-expertise-comptable-marseille-13011",
+  "source_city": "Marseille",
+  "fit_score": 11.65,
+  "rank": 42,
+  "contact_1": "Marie-claire POGGI- PASTOUREAU",
+  "contact_1_search": "Marie-Claire Poggi- Pastoureau",
+  "contact_2": "",
+  "all_experts": "Marie-claire POGGI- PASTOUREAU",
+  "site_web": "https://acomexpertise.com",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "acomexpertise.com présente une page agence '@COM Agrion' à l'adresse exacte du cabinet à Marseille 13011, avec les experts-comptables Cuntreri et Ughetto."
+ },
+ {
+  "cabinet": "A3A MANAGERS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13006",
+  "street": "TOUR MEDITERRANEE - 65 AVENUE JULES CANTINI",
+  "phone": "04 91 33 02 83",
+  "experts": [
+   {
+    "display": "Vincent DUBUC",
+    "search": "Vincent Dubuc",
+    "last": "DUBUC",
+    "first": "VINCENT"
+   },
+   {
+    "display": "Alix VEDEL",
+    "search": "Alix Vedel",
+    "last": "VEDEL",
+    "first": "ALIX"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/40225-a3a-managers-marseille-13006",
+  "source_city": "Marseille",
+  "fit_score": 11.57,
+  "rank": 43,
+  "contact_1": "Vincent DUBUC",
+  "contact_1_search": "Vincent Dubuc",
+  "contact_2": "Alix VEDEL",
+  "all_experts": "Vincent DUBUC ; Alix VEDEL",
+  "site_web": "https://www.cabineta3a.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/cabineta3a",
+  "linkedin_expert": "https://linkedin.com/in/vincent-dubuc-014050183",
+  "expert_linkedin_nom": "Vincent DUBUC",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 85,
+  "preuve": "cabineta3a.com correspond au Cabinet A3A à Marseille (Tour Méditerranée, 65 av. Jules Cantini, tél. 04 91 33 02 83) ; profil LinkedIn de Vincent Dubuc, expert-comptable associé, mentionne le Cabinet A3A."
+ },
+ {
+  "cabinet": "ANSEMBLE MARSEILLE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "8 AVENUE FREDERIC MISTRAL",
+  "phone": "04 86 76 02 90",
+  "experts": [
+   {
+    "display": "Michel BERTIN",
+    "search": "Michel Bertin",
+    "last": "BERTIN",
+    "first": "MICHEL"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10687-ansemble-marseille-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.52,
+  "rank": 44,
+  "contact_1": "Michel BERTIN",
+  "contact_1_search": "Michel Bertin",
+  "contact_2": "",
+  "all_experts": "Michel BERTIN",
+  "site_web": "https://ansemble.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/ansemble-marseille",
+  "linkedin_expert": "https://www.linkedin.com/in/michel-bertin-68399844",
+  "expert_linkedin_nom": "Michel BERTIN",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 92,
+  "preuve": "ansemble.fr est le site officiel (page contact/cabinet avec adresse 8 av. Frédéric Mistral, Marseille) ; LinkedIn company ansemble-marseille et profil Michel Bertin concordent."
+ },
+ {
+  "cabinet": "FICOM",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13006",
+  "street": "45 COURS GOUFFE",
+  "phone": "04 91 13 70 00",
+  "experts": [
+   {
+    "display": "Frederic DUCHEMIN",
+    "search": "Frederic Duchemin",
+    "last": "DUCHEMIN",
+    "first": "FREDERIC"
+   },
+   {
+    "display": "Brice VERGEZ",
+    "search": "Brice Vergez",
+    "last": "VERGEZ",
+    "first": "BRICE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/11339-ficom-marseille-13006",
+  "source_city": "Marseille",
+  "fit_score": 11.47,
+  "rank": 45,
+  "contact_1": "Frederic DUCHEMIN",
+  "contact_1_search": "Frederic Duchemin",
+  "contact_2": "Brice VERGEZ",
+  "all_experts": "Frederic DUCHEMIN ; Brice VERGEZ",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/fr%C3%A9d%C3%A9ric-duchemin-1502b741",
+  "expert_linkedin_nom": "Frederic DUCHEMIN",
+  "email_public": "contact@origa-group.com",
+  "email_source": "ia",
+  "confiance": 72,
+  "preuve": "origa-group.com affiche l'adresse 45 cours Gouffé 13006 Marseille et le tél. 04 91 13 70 00, identiques à la fiche FICOM (même entité/ORIGA GROUP) ; profil LinkedIn /in/ de Frédéric Duchemin expert-comptable chez Origa G"
+ },
+ {
+  "cabinet": "BORREL CONSEILS",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "10 RUE FARGES",
+  "phone": "04 96 10 07 80",
+  "experts": [
+   {
+    "display": "Pierre-yves BORREL",
+    "search": "Pierre-Yves Borrel",
+    "last": "BORREL",
+    "first": "PIERRE-YVES"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10523-borrel-conseils-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.46,
+  "rank": 46,
+  "contact_1": "Pierre-yves BORREL",
+  "contact_1_search": "Pierre-Yves Borrel",
+  "contact_2": "",
+  "all_experts": "Pierre-yves BORREL",
+  "site_web": "https://borrelconseils.fr/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "borrelconseils.fr est le site officiel du cabinet (adresse 10 rue Fargès 13008 Marseille concordante), mais aucun profil LinkedIn ni email générique trouvé."
+ },
+ {
+  "cabinet": "CAIRN CORPORATE SERVICES",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13008",
+  "street": "10 BOULEVARD JACQUES RALLI",
+  "phone": "04 91 81 23 63",
+  "experts": [
+   {
+    "display": "Charles BOISNEAULT",
+    "search": "Charles Boisneault",
+    "last": "BOISNEAULT",
+    "first": "CHARLES"
+   },
+   {
+    "display": "Marie Pierre BUREAU",
+    "search": "Marie Pierre Bureau",
+    "last": "BUREAU",
+    "first": "MARIE PIERRE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/11325-cairn-corporate-services-marseille-13008",
+  "source_city": "Marseille",
+  "fit_score": 11.43,
+  "rank": 47,
+  "contact_1": "Charles BOISNEAULT",
+  "contact_1_search": "Charles Boisneault",
+  "contact_2": "Marie Pierre BUREAU",
+  "all_experts": "Charles BOISNEAULT ; Marie Pierre BUREAU",
+  "site_web": "https://cairn-cs.com/",
+  "linkedin_cabinet": "https://www.linkedin.com/company/cairn-corporate-services",
+  "linkedin_expert": "https://linkedin.com/in/charles-boisneault-915ba7146",
+  "expert_linkedin_nom": "Charles BOISNEAULT",
+  "email_public": "mpbureau@cairn-cs.com",
+  "email_source": "site",
+  "confiance": 88,
+  "preuve": "cairn-cs.com est le site officiel du cabinet (adresse 10 bd Ralli, Marseille) et la page LinkedIn company/cairn-corporate-services correspond au cabinet."
+ },
+ {
+  "cabinet": "SECOB EXPERTISE",
+  "type": "Société d'expertise comptable",
+  "city": "Marseille",
+  "postal_code": "13005",
+  "street": "35 RUE D ALGER",
+  "phone": "04 42 08 02 89",
+  "experts": [
+   {
+    "display": "Jean Rene OLIVERO",
+    "search": "Jean Rene Olivero",
+    "last": "OLIVERO",
+    "first": "JEAN RENE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10753-secob-expertise-marseille-13005",
+  "source_city": "Marseille",
+  "fit_score": 11.41,
+  "rank": 48,
+  "contact_1": "Jean Rene OLIVERO",
+  "contact_1_search": "Jean Rene Olivero",
+  "contact_2": "",
+  "all_experts": "Jean Rene OLIVERO",
+  "site_web": "http://www.secob-expertise.fr/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "secob-expertise.fr est le site officiel du cabinet SECOB (nom concordant, adresse La Destrousse/Marseille, tél 04 42 08 02 89) ; email secob13@orange.fr affiché sur le site ; aucun profil LinkedIn trouvé."
+ },
+ {
+  "cabinet": "FIDENS DEVELOPPEMENT",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13090",
+  "street": "70 RUE DE LA TRAMONTANE",
+  "phone": "04 42 52 26 50",
+  "experts": [
+   {
+    "display": "Boris CZORNY",
+    "search": "Boris Czorny",
+    "last": "CZORNY",
+    "first": "BORIS"
+   },
+   {
+    "display": "Audrey GUAZZINI",
+    "search": "Audrey Guazzini",
+    "last": "GUAZZINI",
+    "first": "AUDREY"
+   },
+   {
+    "display": "Julien JOUVE",
+    "search": "Julien Jouve",
+    "last": "JOUVE",
+    "first": "JULIEN"
+   },
+   {
+    "display": "Veronique OGEE",
+    "search": "Veronique Ogee",
+    "last": "OGEE",
+    "first": "VERONIQUE"
+   }
+  ],
+  "nb_experts": 4,
+  "fiche_url": "/expert-comptable/29469-fidens-developpement-aix-en-provence-13090",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 12.86,
+  "rank": 49,
+  "contact_1": "Boris CZORNY",
+  "contact_1_search": "Boris Czorny",
+  "contact_2": "Audrey GUAZZINI",
+  "all_experts": "Boris CZORNY ; Audrey GUAZZINI ; Julien JOUVE ; Veronique OGEE",
+  "site_web": "https://www.fidens.group",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@fidens.group",
+  "email_source": "site",
+  "confiance": 75,
+  "preuve": "Domaine fidens.group confirmé par la page 'Qui sommes-nous' (siège 300 chemin de la croix verte, Aix-en-Provence, tél. 04 42 52 26 50) et email contact@fidens.group affiché ; aucun profil LinkedIn /in/ ou /company/ vérif"
+ },
+ {
+  "cabinet": "A.B. COMPTABILITE",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "RESIDENCE HEMILYTHE - 150 AVENUE GEORGES POMPIDOU",
+  "phone": "04 42 93 19 28",
+  "experts": [
+   {
+    "display": "Jean Luc ARMINGOL",
+    "search": "Jean Luc Armingol",
+    "last": "ARMINGOL",
+    "first": "JEAN LUC"
+   },
+   {
+    "display": "Charlotte MARTINI",
+    "search": "Charlotte Martini",
+    "last": "MARTINI",
+    "first": "CHARLOTTE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10643-a-b-comptabilite-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 12.77,
+  "rank": 50,
+  "contact_1": "Jean Luc ARMINGOL",
+  "contact_1_search": "Jean Luc Armingol",
+  "contact_2": "Charlotte MARTINI",
+  "all_experts": "Jean Luc ARMINGOL ; Charlotte MARTINI",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/groupearmingolfiduciaire",
+  "linkedin_expert": "https://linkedin.com/in/jean-luc-armingol",
+  "expert_linkedin_nom": "Jean Luc ARMINGOL",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 80,
+  "preuve": "ma-compta-connectee.fr présente le Cabinet Armingol au 150 av. Georges Pompidou, Aix-en-Provence, avec Jean-Luc Armingol comme expert-comptable fondateur ; page LinkedIn entreprise Groupe Armingol Fiduciaire et profil /i"
+ },
+ {
+  "cabinet": "AP CONSULTANTS",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "425 RUE RENE DESCARTES - LA DURANNE",
+  "phone": "04 42 20 52 05",
+  "experts": [
+   {
+    "display": "Alain GIRAUDO",
+    "search": "Alain Giraudo",
+    "last": "GIRAUDO",
+    "first": "ALAIN"
+   },
+   {
+    "display": "Florent SEIMANDI",
+    "search": "Florent Seimandi",
+    "last": "SEIMANDI",
+    "first": "FLORENT"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/39501-ap-consultants-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 12.4,
+  "rank": 51,
+  "contact_1": "Alain GIRAUDO",
+  "contact_1_search": "Alain Giraudo",
+  "contact_2": "Florent SEIMANDI",
+  "all_experts": "Alain GIRAUDO ; Florent SEIMANDI",
+  "site_web": "http://apconsultants.fr",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@apconsultants.fr",
+  "email_source": "ia",
+  "confiance": 80,
+  "preuve": "Domaine apconsultants.fr concordant avec le nom du cabinet à Aix-en-Provence, email contact@ et profil LinkedIn d'Alain Giraudo (expert-comptable associé AP CONSULTANTS)."
+ },
+ {
+  "cabinet": "MCR",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13852",
+  "street": "PORTE E - 355 RUE ALBERT EINSTEIN - LES MILLES",
+  "phone": "04 42 26 27 28",
+  "experts": [
+   {
+    "display": "Cedric GOUYET",
+    "search": "Cedric Gouyet",
+    "last": "GOUYET",
+    "first": "CEDRIC"
+   },
+   {
+    "display": "Jean Louis MATHIEU",
+    "search": "Jean Louis Mathieu",
+    "last": "MATHIEU",
+    "first": "JEAN LOUIS"
+   },
+   {
+    "display": "Laurent RAYNOUARD",
+    "search": "Laurent Raynouard",
+    "last": "RAYNOUARD",
+    "first": "LAURENT"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/9910-mcr-aix-en-provence-13852",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 12.27,
+  "rank": 52,
+  "contact_1": "Cedric GOUYET",
+  "contact_1_search": "Cedric Gouyet",
+  "contact_2": "Jean Louis MATHIEU",
+  "all_experts": "Cedric GOUYET ; Jean Louis MATHIEU ; Laurent RAYNOUARD",
+  "site_web": "https://www.mcr-conseil.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/mcrconseil",
+  "linkedin_expert": "https://linkedin.com/in/c%C3%A9dric-gouyet-a58664a8",
+  "expert_linkedin_nom": "Cedric GOUYET",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 85,
+  "preuve": "mcr-conseil.com est le site officiel du cabinet MCR (adresse Aix-en-Provence concordante) ; page LinkedIn entreprise mcrconseil et profil /in/ de Cédric Gouyet, expert-comptable MCR, confirmés."
+ },
+ {
+  "cabinet": "SEXTANT EXPERTISE",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13290",
+  "street": "CROSSROAD B - 230 RUE PIERRE DUHEM - LES MILLES",
+  "phone": "04 84 43 22 78",
+  "experts": [
+   {
+    "display": "Benoit NONNON",
+    "search": "Benoit Nonnon",
+    "last": "NONNON",
+    "first": "BENOIT"
+   },
+   {
+    "display": "Christian PELLET",
+    "search": "Christian Pellet",
+    "last": "PELLET",
+    "first": "CHRISTIAN"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/16621-sextant-expertise-aix-en-provence-13290",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 12.13,
+  "rank": 53,
+  "contact_1": "Benoit NONNON",
+  "contact_1_search": "Benoit Nonnon",
+  "contact_2": "Christian PELLET",
+  "all_experts": "Benoit NONNON ; Christian PELLET",
+  "site_web": "https://www.sextant-expertise.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/sextant-expertise",
+  "linkedin_expert": "https://linkedin.com/in/benoitnonnon",
+  "expert_linkedin_nom": "Benoit NONNON",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 85,
+  "preuve": "sextant-expertise.fr est le site officiel du cabinet avec adresse Aix-en-Provence concordante et email contactaix@ ; LinkedIn entreprise et profil Benoit Nonnon (Responsable Grand-Sud) confirmés."
+ },
+ {
+  "cabinet": "FAYETTE ET ASSOCIES",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "ALLEE DES LILAS - RÉSIDENCE BEAUMANOIR BAT 1",
+  "phone": "04 42 91 28 40",
+  "experts": [
+   {
+    "display": "Mark ANDREANI",
+    "search": "Mark Andreani",
+    "last": "ANDREANI",
+    "first": "MARK"
+   },
+   {
+    "display": "Fabrice FAYETTE",
+    "search": "Fabrice Fayette",
+    "last": "FAYETTE",
+    "first": "FABRICE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/11351-fayette-et-associes-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 12.12,
+  "rank": 54,
+  "contact_1": "Mark ANDREANI",
+  "contact_1_search": "Mark Andreani",
+  "contact_2": "Fabrice FAYETTE",
+  "all_experts": "Mark ANDREANI ; Fabrice FAYETTE",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/fayette-associes",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@fayette-associes.fr",
+  "email_source": "ia",
+  "confiance": 72,
+  "preuve": "Domaine fayette-associes.fr et email contact@ concordent avec le cabinet FAYETTE & ASSOCIES à Aix-en-Provence (même adresse/téléphone), mais LinkedIn non vérifié directement."
+ },
+ {
+  "cabinet": "IMMOKIP COMPTA-OPTION REEL",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "IMMEUBLE LES PATIOS DE FORBIN - 9 B PLACE JOHN REWALD",
+  "phone": "04 84 47 48 49",
+  "experts": [
+   {
+    "display": "Guillaume CAZORLA",
+    "search": "Guillaume Cazorla",
+    "last": "CAZORLA",
+    "first": "GUILLAUME"
+   },
+   {
+    "display": "Xavier MARSALA",
+    "search": "Xavier Marsala",
+    "last": "MARSALA",
+    "first": "XAVIER"
+   },
+   {
+    "display": "Claire ROCHAS",
+    "search": "Claire Rochas",
+    "last": "ROCHAS",
+    "first": "CLAIRE"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/16122-immokip-compta-option-reel-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 12.0,
+  "rank": 55,
+  "contact_1": "Guillaume CAZORLA",
+  "contact_1_search": "Guillaume Cazorla",
+  "contact_2": "Xavier MARSALA",
+  "all_experts": "Guillaume CAZORLA ; Xavier MARSALA ; Claire ROCHAS",
+  "site_web": "https://www.immokip.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/immokip-compta",
+  "linkedin_expert": "https://linkedin.com/in/guillaume-cazorla-576638142",
+  "expert_linkedin_nom": "Guillaume CAZORLA",
+  "email_public": "info@immokip.com",
+  "email_source": "ia",
+  "confiance": 85,
+  "preuve": "immokip.com est le site officiel du cabinet (adresse 9 Bis place John Rewald, Aix-en-Provence concordante) ; page LinkedIn company/immokip-compta et profil /in/guillaume-cazorla-576638142 confirmés."
+ },
+ {
+  "cabinet": "M.H. EXPERTISE",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "34 RUE CARDINALE",
+  "phone": "04 42 61 85 44",
+  "experts": [
+   {
+    "display": "Anne MENU FORTIER",
+    "search": "Anne Menu Fortier",
+    "last": "MENU FORTIER",
+    "first": "ANNE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/12021-m-h-expertise-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.99,
+  "rank": 56,
+  "contact_1": "Anne MENU FORTIER",
+  "contact_1_search": "Anne Menu Fortier",
+  "contact_2": "",
+  "all_experts": "Anne MENU FORTIER",
+  "site_web": "https://mhexpertise.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/mh-expertise",
+  "linkedin_expert": "https://www.linkedin.com/in/anne-menu-84883138a",
+  "expert_linkedin_nom": "Anne MENU",
+  "email_public": "contact@mhexpertise.fr",
+  "email_source": "site",
+  "confiance": 85,
+  "preuve": "mhexpertise.fr est le site officiel du cabinet (adresse 34 rue Cardinale, Aix-en-Provence, contact@mhexpertise.fr) ; page LinkedIn company/mh-expertise et profil /in/anne-menu-84883138a concordent avec Anne MENU, expert-"
+ },
+ {
+  "cabinet": "ENOVA PARTENAIRES",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13290",
+  "street": "BP 70004 - 250 RUE VICTOR BALTARD - LES MILLES",
+  "phone": "04 42 90 41 80",
+  "experts": [
+   {
+    "display": "Renaud BOYER",
+    "search": "Renaud Boyer",
+    "last": "BOYER",
+    "first": "RENAUD"
+   },
+   {
+    "display": "Marie Noelle FAZI",
+    "search": "Marie Noelle Fazi",
+    "last": "FAZI",
+    "first": "MARIE NOELLE"
+   },
+   {
+    "display": "Marc PINERO",
+    "search": "Marc Pinero",
+    "last": "PINERO",
+    "first": "MARC"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/9912-enova-partenaires-aix-en-provence-13290",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.84,
+  "rank": 57,
+  "contact_1": "Renaud BOYER",
+  "contact_1_search": "Renaud Boyer",
+  "contact_2": "Marie Noelle FAZI",
+  "all_experts": "Renaud BOYER ; Marie Noelle FAZI ; Marc PINERO",
+  "site_web": "http://www.enova-partenaires.com/",
+  "linkedin_cabinet": "https://fr.linkedin.com/company/enova-partenaires",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "Domaine enova-partenaires.com cité par DataLegal avec nom et adresse concordants à Aix-en-Provence ; page LinkedIn entreprise confirmée ; profil LinkedIn de Renaud Boyer non trouvé (seul Marc Pinero identifié)."
+ },
+ {
+  "cabinet": "DILIGENCE",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13290",
+  "street": "BAT E RESIDENCE LES CARRES DE L ENFANT - 140 AVENUE DU 12 JUILLET 1998 - LES MILLES",
+  "phone": "04 42 61 13 86",
+  "experts": [
+   {
+    "display": "Nicolas FÉRAND",
+    "search": "Nicolas Férand",
+    "last": "FÉRAND",
+    "first": "NICOLAS"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/12028-diligence-aix-en-provence-13290",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.79,
+  "rank": 58,
+  "contact_1": "Nicolas FÉRAND",
+  "contact_1_search": "Nicolas Férand",
+  "contact_2": "",
+  "all_experts": "Nicolas FÉRAND",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/acpex-cabinet-ferand",
+  "linkedin_expert": "https://linkedin.com/in/nicolas-f%C3%A9rand-11881953",
+  "expert_linkedin_nom": "Nicolas FÉRAND",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "Domaine expertise-ferand-diligence.com cité par Comptaliz pour le cabinet à Aix-en-Provence ; profil LinkedIn /in/ de Nicolas FÉRAND fondateur, page entreprise ACPEX Cabinet FERAND."
+ },
+ {
+  "cabinet": "BLANCHARD TISSANDIER AUDIT EXPERTISE CONSEIL",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "IMMEUBLE GRAND ANGLE - 4 PLACE BARTHELEMY NIOLLON",
+  "phone": "04 42 91 33 50",
+  "experts": [
+   {
+    "display": "Desislava MIHAYLOVA",
+    "search": "Desislava Mihaylova",
+    "last": "MIHAYLOVA",
+    "first": "DESISLAVA"
+   },
+   {
+    "display": "Alix TISSANDIER",
+    "search": "Alix Tissandier",
+    "last": "TISSANDIER",
+    "first": "ALIX"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10373-blanchard-tissandier-audit-expertise-conseil-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.76,
+  "rank": 59,
+  "contact_1": "Desislava MIHAYLOVA",
+  "contact_1_search": "Desislava Mihaylova",
+  "contact_2": "Alix TISSANDIER",
+  "all_experts": "Desislava MIHAYLOVA ; Alix TISSANDIER",
+  "site_web": "https://www.cbt-finance.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/cbtfinance",
+  "linkedin_expert": "https://www.linkedin.com/in/desislava-mihaylova-duchamp-b7511925",
+  "expert_linkedin_nom": "Desislava MIHAYLOVA",
+  "email_public": "contact@cbt-finance.com",
+  "email_source": "site",
+  "confiance": 85,
+  "preuve": "cbt-finance.com affiche l'équipe (Alix Tissandier, Julie Blanchard, Desislava Mihaylova) et l'adresse 4 Place Barthélémy Niollon à Aix-en-Provence, concordant avec l'annuaire CNCC."
+ },
+ {
+  "cabinet": "AZUR CONSEILS ET SERVICES",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "LE METROPOLE E - 30 AVENUE HENRI MALACRIDA",
+  "phone": "04 42 51 04 91",
+  "experts": [
+   {
+    "display": "Laurent VROMET",
+    "search": "Laurent Vromet",
+    "last": "VROMET",
+    "first": "LAURENT"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11615-azur-conseils-et-services-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.75,
+  "rank": 60,
+  "contact_1": "Laurent VROMET",
+  "contact_1_search": "Laurent Vromet",
+  "contact_2": "",
+  "all_experts": "Laurent VROMET",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 20,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés dans les résultats ; seules des fiches annuaires (mon.expert, compteo, leguichetdesformalites) mentionnent le cabinet et Laurent Vromet."
+ },
+ {
+  "cabinet": "SAS ANDRE COFFRE",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "16 RUE IRMA MOREAU - VILLA MOREAU",
+  "phone": "04 90 90 00 09",
+  "experts": [
+   {
+    "display": "Andre COFFRE",
+    "search": "Andre Coffre",
+    "last": "COFFRE",
+    "first": "ANDRE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10783-sas-andre-coffre-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.62,
+  "rank": 61,
+  "contact_1": "Andre COFFRE",
+  "contact_1_search": "Andre Coffre",
+  "contact_2": "",
+  "all_experts": "Andre COFFRE",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 15,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés ; seules des fiches annuaires (petitesaffiches.fr, myu.fr, rubypayeur.com) mentionnent SAS ANDRE COFFRE à Aix-en-Provence."
+ },
+ {
+  "cabinet": "CABINET TEBOUL & ASSOCIES",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13857",
+  "street": "ESPACE DESCARTES BAT B - 425 RUE RENE DESCARTES",
+  "phone": "04 42 60 76 80",
+  "experts": [
+   {
+    "display": "Elie Jean-marc TEBOUL",
+    "search": "Elie Jean-Marc Teboul",
+    "last": "TEBOUL",
+    "first": "ELIE JEAN-MARC"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11185-cabinet-teboul-associes-aix-en-provence-13857",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.62,
+  "rank": 62,
+  "contact_1": "Elie Jean-marc TEBOUL",
+  "contact_1_search": "Elie Jean-Marc Teboul",
+  "contact_2": "",
+  "all_experts": "Elie Jean-marc TEBOUL",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/cabinet-teboul-%26-associes",
+  "linkedin_expert": "https://linkedin.com/in/jean-marc-teboul",
+  "expert_linkedin_nom": "Elie Jean-marc TEBOUL",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "Page LinkedIn entreprise 'cabinet-teboul-&-associes' confirmée par weillavocat.fr et profil /in/jean-marc-teboul mentionnant Expert-comptable au Cabinet Teboul & Associés à Aix-en-Provence ; aucun site officiel ni email "
+ },
+ {
+  "cabinet": "COMPAGNIE PHOCEENNE D'EXPERTISE COMPTABLE ET FISCALE",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13290",
+  "street": "100 RUE VICTOR BALTARD - LES MILLES",
+  "phone": "04 84 25 30 00",
+  "experts": [
+   {
+    "display": "Jean-claude CALEGARI",
+    "search": "Jean-Claude Calegari",
+    "last": "CALEGARI",
+    "first": "JEAN-CLAUDE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/40526-compagnie-phoceenne-d-expertise-comptable-et-fiscale-aix-en-provence-13290",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.58,
+  "rank": 63,
+  "contact_1": "Jean-claude CALEGARI",
+  "contact_1_search": "Jean-Claude Calegari",
+  "contact_2": "",
+  "all_experts": "Jean-claude CALEGARI",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/jean-claude-calegari",
+  "expert_linkedin_nom": "Jean-claude CALEGARI",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "cpecf.com correspond à CPECF (Compagnie Phocéenne d'Expertise Comptable et Fiscale), même adresse 100 rue Victor Baltard Les Milles et même téléphone 04 84 25 30 00 ; profil LinkedIn /in/jean-claude-calegari trouvé."
+ },
+ {
+  "cabinet": "ORDO",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13290",
+  "street": "BATIMENT A RESIDENCE LE MERCURE - 565 RUE MARCELLIN BERTHELOT - LES MILLES",
+  "phone": "04 42 39 42 05",
+  "experts": [
+   {
+    "display": "Jean-christophe BRES",
+    "search": "Jean-Christophe Bres",
+    "last": "BRES",
+    "first": "JEAN-CHRISTOPHE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10606-ordo-aix-en-provence-13290",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.55,
+  "rank": 64,
+  "contact_1": "Jean-christophe BRES",
+  "contact_1_search": "Jean-Christophe Bres",
+  "contact_2": "",
+  "all_experts": "Jean-christophe BRES",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/jean-christophe-bres-41811658",
+  "expert_linkedin_nom": "Jean-christophe BRES",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "Domaine cabinet-ordo.fr déduit de l'email jc.bres@cabinet-ordo.fr (CNCEJ) concordant avec le nom ORDO et l'adresse 565 rue Marcellin Berthelot à Aix-en-Provence ; profil LinkedIn /in/jean-christophe-bres-41811658 mention"
+ },
+ {
+  "cabinet": "MS EXPERTISE",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13290",
+  "street": "BATIMENT E IMMEUBLE ANTHELIOS - 75 RUE MARCELLIN BERTHELOT - LES MILLES",
+  "phone": "04 92 52 37 53",
+  "experts": [
+   {
+    "display": "Murielle SICARD",
+    "search": "Murielle Sicard",
+    "last": "SICARD",
+    "first": "MURIELLE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10763-ms-expertise-aix-en-provence-13290",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.43,
+  "rank": 65,
+  "contact_1": "Murielle SICARD",
+  "contact_1_search": "Murielle Sicard",
+  "contact_2": "",
+  "all_experts": "Murielle SICARD",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/murielle-sicard-46466a120",
+  "expert_linkedin_nom": "Murielle SICARD",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "Profil LinkedIn personnel de Murielle SICARD, expert-comptable à Gap, correspondant au nom de l'experte du cabinet ; aucun site officiel ni page entreprise trouvés, et l'établissement d'Aix-en-Provence est fermé depuis 2"
+ },
+ {
+  "cabinet": "FIDUCIAIRE METROPOLE",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "470 AVENUE AUGUSTIN FRESNEL",
+  "phone": "04 42 24 38 34",
+  "experts": [
+   {
+    "display": "Christian PAUL",
+    "search": "Christian Paul",
+    "last": "PAUL",
+    "first": "CHRISTIAN"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10018-fiduciaire-metropole-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.41,
+  "rank": 66,
+  "contact_1": "Christian PAUL",
+  "contact_1_search": "Christian Paul",
+  "contact_2": "",
+  "all_experts": "Christian PAUL",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 20,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés ; seules des fiches annuaires (compteo.fr, mon.expert, pont9.fr, registrius.com) mentionnent le cabinet, sans domaine propre ni email public."
+ },
+ {
+  "cabinet": "GROUPE NF",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13290",
+  "street": "10 RUE EUGENE FREYSSINET - LES MILLES",
+  "phone": "04 84 25 55 80",
+  "experts": [
+   {
+    "display": "Elie NARDONE",
+    "search": "Elie Nardone",
+    "last": "NARDONE",
+    "first": "ELIE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/33975-groupe-nf-aix-en-provence-13290",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.41,
+  "rank": 67,
+  "contact_1": "Elie NARDONE",
+  "contact_1_search": "Elie Nardone",
+  "contact_2": "",
+  "all_experts": "Elie NARDONE",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 25,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés dans les résultats ; seuls des annuaires (Pont9, CNCC, MyUScope) mentionnent GROUPE NF à Aix-en-Provence."
+ },
+ {
+  "cabinet": "PERSEUS CONSEIL",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13090",
+  "street": "BÂTIMENT B RÉSIDENCE ESPACE BEAUVALLE - 4 RUE MAHATMA GANDHI",
+  "phone": "09 72 56 79 85",
+  "experts": [
+   {
+    "display": "Pascal BOURY",
+    "search": "Pascal Boury",
+    "last": "BOURY",
+    "first": "PASCAL"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/9961-perseus-conseil-aix-en-provence-13090",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.37,
+  "rank": 68,
+  "contact_1": "Pascal BOURY",
+  "contact_1_search": "Pascal Boury",
+  "contact_2": "",
+  "all_experts": "Pascal BOURY",
+  "site_web": "https://perseus-conseil.com",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/pascal-boury-615010109",
+  "expert_linkedin_nom": "Pascal BOURY",
+  "email_public": "contact@perseus-conseil.com",
+  "email_source": "ia",
+  "confiance": 85,
+  "preuve": "perseus-conseil.com est le site officiel du cabinet (nom + Aix-en-Provence concordants), email contact affiché sur la page contact, profil LinkedIn /in/ de Pascal Boury expert-comptable Perseus Conseil."
+ },
+ {
+  "cabinet": "ABCIS",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "RESIDENCE LE MAGNOLIA - 7 B AVENUE HENRI MALACRIDA",
+  "phone": "04 42 38 71 10",
+  "experts": [
+   {
+    "display": "Noelle TRIPOLI",
+    "search": "Noelle Tripoli",
+    "last": "TRIPOLI",
+    "first": "NOELLE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/9734-abcis-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.37,
+  "rank": 69,
+  "contact_1": "Noelle TRIPOLI",
+  "contact_1_search": "Noelle Tripoli",
+  "contact_2": "",
+  "all_experts": "Noelle TRIPOLI",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 20,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés ; seules des fiches annuaires (pont9.fr, compteo.fr, registrius.com) mentionnent ABCIS à Aix-en-Provence."
+ },
+ {
+  "cabinet": "GROUPE TRIAL PROVENCE LUBERON",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13090",
+  "street": "7 AV MAL DE LATTRE DE TASSIGNY",
+  "phone": "04 42 96 26 95",
+  "experts": [
+   {
+    "display": "Karim BOUMEZREG",
+    "search": "Karim Boumezreg",
+    "last": "BOUMEZREG",
+    "first": "KARIM"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/33965-groupe-trial-provence-luberon-aix-en-provence-13090",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.32,
+  "rank": 70,
+  "contact_1": "Karim BOUMEZREG",
+  "contact_1_search": "Karim Boumezreg",
+  "contact_2": "",
+  "all_experts": "Karim BOUMEZREG",
+  "site_web": "https://groupetrial.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/groupe-trial",
+  "linkedin_expert": "https://linkedin.com/in/karim-boumezreg-84192bb8",
+  "expert_linkedin_nom": "Karim BOUMEZREG",
+  "email_public": "mougins@groupetrial.com",
+  "email_source": "site",
+  "confiance": 88,
+  "preuve": "groupetrial.com/cabinets/aix-en-provence/ affiche Karim Boumezreg, l'adresse 7 av. de Lattre de Tassigny et l'email aix@groupetrial.com ; profil LinkedIn /in/karim-boumezreg-84192bb8 confirme Expert-Comptable chez Groupe"
+ },
+ {
+  "cabinet": "KGDS",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "36 BOULEVARD DU ROI RENE",
+  "phone": "04 65 84 20 45",
+  "experts": [
+   {
+    "display": "Kevin GONNET DA SILVA",
+    "search": "Kevin Gonnet Da Silva",
+    "last": "GONNET DA SILVA",
+    "first": "KEVIN"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/38818-kgds-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.31,
+  "rank": 71,
+  "contact_1": "Kevin GONNET DA SILVA",
+  "contact_1_search": "Kevin Gonnet Da Silva",
+  "contact_2": "",
+  "all_experts": "Kevin GONNET DA SILVA",
+  "site_web": "https://www.kgds.fr/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/kevin-gonnet",
+  "expert_linkedin_nom": "Kevin GONNET DA SILVA",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 85,
+  "preuve": "kgds.fr est le site officiel du cabinet (mentions légales : KGDS, 36 bd du Roi René, Aix-en-Provence) ; profil LinkedIn /in/kevin-gonnet correspondant à l'expert-comptable du cabinet."
+ },
+ {
+  "cabinet": "FYMAIX",
+  "type": "Société d'expertise comptable",
+  "city": "Aix-en-Provence",
+  "postal_code": "13100",
+  "street": "18 RUE BEDARRIDES",
+  "phone": "04 95 34 99 00",
+  "experts": [
+   {
+    "display": "Robert BATTISTI",
+    "search": "Robert Battisti",
+    "last": "BATTISTI",
+    "first": "ROBERT"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11941-fymaix-aix-en-provence-13100",
+  "source_city": "Aix-en-Provence",
+  "fit_score": 11.31,
+  "rank": 72,
+  "contact_1": "Robert BATTISTI",
+  "contact_1_search": "Robert Battisti",
+  "contact_2": "",
+  "all_experts": "Robert BATTISTI",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 20,
+  "preuve": "Aucun site officiel ni page LinkedIn trouvés ; seules des fiches annuaires (compteo.fr, comptaliz.fr, pont9.fr, deedz.fr) mentionnent FYMAIX à Aix-en-Provence."
+ },
+ {
+  "cabinet": "ADLINK",
+  "type": "Société d'expertise comptable",
+  "city": "Aubagne",
+  "postal_code": "13400",
+  "street": "BATIMENT G - 1120 ROUTE DE GEMENOS - CENTRE D'AFFAIRES ALTA ROCCA",
+  "phone": "04 42 82 20 21",
+  "experts": [
+   {
+    "display": "Laurence CHAMPEREUX",
+    "search": "Laurence Champereux",
+    "last": "CHAMPEREUX",
+    "first": "LAURENCE"
+   },
+   {
+    "display": "Guillaume DEBUYCK",
+    "search": "Guillaume Debuyck",
+    "last": "DEBUYCK",
+    "first": "GUILLAUME"
+   },
+   {
+    "display": "Joy NUGIER",
+    "search": "Joy Nugier",
+    "last": "NUGIER",
+    "first": "JOY"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/10855-adlink-aubagne-13400",
+  "source_city": "Aubagne",
+  "fit_score": 12.43,
+  "rank": 73,
+  "contact_1": "Laurence CHAMPEREUX",
+  "contact_1_search": "Laurence Champereux",
+  "contact_2": "Guillaume DEBUYCK",
+  "all_experts": "Laurence CHAMPEREUX ; Guillaume DEBUYCK ; Joy NUGIER",
+  "site_web": "https://ad-link.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/adlink-associ-s",
+  "linkedin_expert": "https://www.linkedin.com/in/laurence-champereux-0a76267b",
+  "expert_linkedin_nom": "Laurence CHAMPEREUX",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 92,
+  "preuve": "ad-link.fr est le site officiel (page contact avec l'adresse Alta Rocca à Aubagne et le 04 42 82 20 21) ; page LinkedIn entreprise adlink-associ-s et profil de Laurence CHAMPEREUX, co-fondatrice, concordants."
+ },
+ {
+  "cabinet": "CABINET GERALD HERNANDEZ ET ASSOCIES",
+  "type": "Société d'expertise comptable",
+  "city": "Aubagne",
+  "postal_code": "13400",
+  "street": "PARC D ACTIVITE DE NAPOLLON - 380 AVENUE DES TEMPLIERS",
+  "phone": "04 42 36 92 00",
+  "experts": [
+   {
+    "display": "Gerald HERNANDEZ",
+    "search": "Gerald Hernandez",
+    "last": "HERNANDEZ",
+    "first": "GERALD"
+   },
+   {
+    "display": "Cedric PORTA",
+    "search": "Cedric Porta",
+    "last": "PORTA",
+    "first": "CEDRIC"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10602-cabinet-gerald-hernandez-et-associes-aubagne-13400",
+  "source_city": "Aubagne",
+  "fit_score": 12.19,
+  "rank": 74,
+  "contact_1": "Gerald HERNANDEZ",
+  "contact_1_search": "Gerald Hernandez",
+  "contact_2": "Cedric PORTA",
+  "all_experts": "Gerald HERNANDEZ ; Cedric PORTA",
+  "site_web": "https://www.cabinetgeraldhernandez.com/",
+  "linkedin_cabinet": "https://www.linkedin.com/company/cabinet-gerald-hernandez-&-associes",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "cabinet@hernandez-gerald.fr",
+  "email_source": "ia",
+  "confiance": 85,
+  "preuve": "Site officiel cabinetgeraldhernandez.com avec adresse 380 avenue des Templiers à Aubagne et email cabinet@hernandez-gerald.fr concordants ; page LinkedIn entreprise référencée sur le même domaine."
+ },
+ {
+  "cabinet": "ALLIANCE MOZAIK",
+  "type": "Société d'expertise comptable",
+  "city": "Aubagne",
+  "postal_code": "13400",
+  "street": "553 AVENUE DES PALUDS",
+  "phone": "04 86 18 10 60",
+  "experts": [
+   {
+    "display": "Cyrille BARTHELEMY",
+    "search": "Cyrille Barthelemy",
+    "last": "BARTHELEMY",
+    "first": "CYRILLE"
+   },
+   {
+    "display": "Anthony BIGLIONE",
+    "search": "Anthony Biglione",
+    "last": "BIGLIONE",
+    "first": "ANTHONY"
+   },
+   {
+    "display": "Joel DUCROUX",
+    "search": "Joel Ducroux",
+    "last": "DUCROUX",
+    "first": "JOEL"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/10938-alliance-mozaik-aubagne-13400",
+  "source_city": "Aubagne",
+  "fit_score": 12.12,
+  "rank": 75,
+  "contact_1": "Cyrille BARTHELEMY",
+  "contact_1_search": "Cyrille Barthelemy",
+  "contact_2": "Anthony BIGLIONE",
+  "all_experts": "Cyrille BARTHELEMY ; Anthony BIGLIONE ; Joel DUCROUX",
+  "site_web": "https://www.alliancemozaik.com/",
+  "linkedin_cabinet": "https://www.linkedin.com/company/alliancemozaik",
+  "linkedin_expert": "https://fr.linkedin.com/in/cyrille-barthelemy",
+  "expert_linkedin_nom": "Cyrille BARTHELEMY",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 88,
+  "preuve": "alliancemozaik.com est le site officiel du cabinet (nom + Aubagne/La Ciotat concordants), page LinkedIn company/alliancemozaik et profil /in/cyrille-barthelemy confirmés par la fiche équipe."
+ },
+ {
+  "cabinet": "DUO CONSEILS",
+  "type": "Société d'expertise comptable",
+  "city": "Aubagne",
+  "postal_code": "13400",
+  "street": "CENTRE D'AFFAIRES ALTA ROCCA BAT F - 1120 ROUTE DE GEMENOS",
+  "phone": "04 84 35 07 00",
+  "experts": [
+   {
+    "display": "Isabelle CHAMPEREUX",
+    "search": "Isabelle Champereux",
+    "last": "CHAMPEREUX",
+    "first": "ISABELLE"
+   },
+   {
+    "display": "Laurent SEYSSIECQ",
+    "search": "Laurent Seyssiecq",
+    "last": "SEYSSIECQ",
+    "first": "LAURENT"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/11375-duo-conseils-aubagne-13400",
+  "source_city": "Aubagne",
+  "fit_score": 12.11,
+  "rank": 76,
+  "contact_1": "Isabelle CHAMPEREUX",
+  "contact_1_search": "Isabelle Champereux",
+  "contact_2": "Laurent SEYSSIECQ",
+  "all_experts": "Isabelle CHAMPEREUX ; Laurent SEYSSIECQ",
+  "site_web": "http://www.duoconseils.com/",
+  "linkedin_cabinet": "https://www.linkedin.com/company/duo-conseils",
+  "linkedin_expert": "https://www.linkedin.com/in/isabelle-champereux-43785a15b",
+  "expert_linkedin_nom": "Isabelle CHAMPEREUX",
+  "email_public": "contact@duoconseils.com",
+  "email_source": "ia",
+  "confiance": 88,
+  "preuve": "duoconseils.com et contact@duoconseils.com concordent avec DUO CONSEILS à Aubagne (1120 route de Gémenos) ; page LinkedIn company/duo-conseils et profil in/isabelle-champereux-43785a15b confirment l'experte-comptable ass"
+ },
+ {
+  "cabinet": "IODA EXPERTISE COMPTABLE",
+  "type": "Société d'expertise comptable",
+  "city": "Aubagne",
+  "postal_code": "13783",
+  "street": "ENTREE C IMMEUBLE OPTIMUM - 165 AVENUE DU MARIN BLANC - BP 1234",
+  "phone": "04 42 62 40 00",
+  "experts": [
+   {
+    "display": "Christian BEAUSSANT",
+    "search": "Christian Beaussant",
+    "last": "BEAUSSANT",
+    "first": "CHRISTIAN"
+   },
+   {
+    "display": "Marie Laure GUIDI",
+    "search": "Marie Laure Guidi",
+    "last": "GUIDI",
+    "first": "MARIE LAURE"
+   },
+   {
+    "display": "Guillaume MAURIN",
+    "search": "Guillaume Maurin",
+    "last": "MAURIN",
+    "first": "GUILLAUME"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/10829-ioda-expertise-comptable-aubagne-13783",
+  "source_city": "Aubagne",
+  "fit_score": 12.11,
+  "rank": 77,
+  "contact_1": "Christian BEAUSSANT",
+  "contact_1_search": "Christian Beaussant",
+  "contact_2": "Marie Laure GUIDI",
+  "all_experts": "Christian BEAUSSANT ; Marie Laure GUIDI ; Guillaume MAURIN",
+  "site_web": "https://www.iodaconsulting.fr",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/christian-beaussant-56065b154",
+  "expert_linkedin_nom": "Christian BEAUSSANT",
+  "email_public": "contact@iodaconsulting.fr",
+  "email_source": "ia",
+  "confiance": 80,
+  "preuve": "iodaconsulting.fr présente l'équipe IODA (Guidi, Beaussant, Maurin) à Aubagne avec le même téléphone 04 42 62 40 00 ; profil LinkedIn /in/ de Christian Beaussant localisé à Aubagne."
+ },
+ {
+  "cabinet": "CHARLES AUDIT ET CONSEILS",
+  "type": "Société d'expertise comptable",
+  "city": "Salon-de-Provence",
+  "postal_code": "13300",
+  "street": "243 PLACE DU GENERAL DE GAULLE",
+  "phone": "04 28 70 08 33",
+  "experts": [
+   {
+    "display": "Gerald RECH",
+    "search": "Gerald Rech",
+    "last": "RECH",
+    "first": "GERALD"
+   },
+   {
+    "display": "Frederic SAOUCHI",
+    "search": "Frederic Saouchi",
+    "last": "SAOUCHI",
+    "first": "FREDERIC"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/33503-charles-audit-et-conseils-salon-de-provence-13300",
+  "source_city": "Salon-de-Provence",
+  "fit_score": 12.77,
+  "rank": 78,
+  "contact_1": "Gerald RECH",
+  "contact_1_search": "Gerald Rech",
+  "contact_2": "Frederic SAOUCHI",
+  "all_experts": "Gerald RECH ; Frederic SAOUCHI",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/charle's-working",
+  "linkedin_expert": "https://linkedin.com/in/gerald-rech",
+  "expert_linkedin_nom": "Gerald RECH",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 72,
+  "preuve": "Profil LinkedIn /in/gerald-rech confirme expert-comptable à Salon-de-Provence chez Charles Conseils/Charles Audit ; page entreprise 'Charles Working' liée au cabinet (243 place du Général de Gaulle) ; aucun site officiel"
+ },
+ {
+  "cabinet": "CABINET D'EXPERTISE COMPTABLE PHILIPPE LEANDRI",
+  "type": "Société d'expertise comptable",
+  "city": "Salon-de-Provence",
+  "postal_code": "13300",
+  "street": "25 BOULEVARD GEORGES CLEMENCEAU - BP",
+  "phone": "04 90 56 64 14",
+  "experts": [
+   {
+    "display": "Philippe LEANDRI",
+    "search": "Philippe Leandri",
+    "last": "LEANDRI",
+    "first": "PHILIPPE"
+   },
+   {
+    "display": "Carla LEANDRI",
+    "search": "Carla Leandri",
+    "last": "LEANDRI",
+    "first": "CARLA"
+   },
+   {
+    "display": "Stanislas OMS",
+    "search": "Stanislas Oms",
+    "last": "OMS",
+    "first": "STANISLAS"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/10672-cabinet-d-expertise-comptable-philippe-leandri-salon-de-provence-13300",
+  "source_city": "Salon-de-Provence",
+  "fit_score": 11.96,
+  "rank": 79,
+  "contact_1": "Philippe LEANDRI",
+  "contact_1_search": "Philippe Leandri",
+  "contact_2": "Carla LEANDRI",
+  "all_experts": "Philippe LEANDRI ; Carla LEANDRI ; Stanislas OMS",
+  "site_web": "https://www.leandri-conseils.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/leandri-conseils",
+  "linkedin_expert": "https://www.linkedin.com/in/philippe-leandri-expert-comptable",
+  "expert_linkedin_nom": "Philippe LEANDRI",
+  "email_public": "contact@leandri-conseils.fr",
+  "email_source": "site",
+  "confiance": 92,
+  "preuve": "leandri-conseils.fr est le site officiel du cabinet (nom + Salon-de-Provence, 25 bd Georges Clemenceau) ; page LinkedIn company/leandri-conseils et profil /in/philippe-leandri-expert-comptable concordants."
+ },
+ {
+  "cabinet": "MOZAIK CONSEIL ET EXPERTISE",
+  "type": "Société d'expertise comptable",
+  "city": "Salon-de-Provence",
+  "postal_code": "13300",
+  "street": "455 BOULEVARD DE LA REPUBLIQUE",
+  "phone": "04 90 44 72 50",
+  "experts": [
+   {
+    "display": "Thierry BERGER",
+    "search": "Thierry Berger",
+    "last": "BERGER",
+    "first": "THIERRY"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/31989-mozaik-conseil-et-expertise-salon-de-provence-13300",
+  "source_city": "Salon-de-Provence",
+  "fit_score": 11.9,
+  "rank": 80,
+  "contact_1": "Thierry BERGER",
+  "contact_1_search": "Thierry Berger",
+  "contact_2": "",
+  "all_experts": "Thierry BERGER",
+  "site_web": "https://www.mozaik-expert.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/mozaik-conseil-expertise",
+  "linkedin_expert": "https://www.linkedin.com/in/thierry-berger-4a3256b4",
+  "expert_linkedin_nom": "Thierry BERGER",
+  "email_public": "n.martin@mozaik-expert.com",
+  "email_source": "site",
+  "confiance": 92,
+  "preuve": "mozaik-expert.com est le site officiel du cabinet (adresse 455 bd de la République, Salon-de-Provence, tél concordant) ; page LinkedIn entreprise et profil de Thierry Berger confirmés."
+ },
+ {
+  "cabinet": "JULIEN MASSE CONSEILS & EXPERTISE COMPTABLE",
+  "type": "Société d'expertise comptable",
+  "city": "Salon-de-Provence",
+  "postal_code": "13300",
+  "street": "538 BOULEVARD DE LA REPUBLIQUE",
+  "phone": "04 90 44 27 90",
+  "experts": [
+   {
+    "display": "Julien MASSE",
+    "search": "Julien Masse",
+    "last": "MASSE",
+    "first": "JULIEN"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11525-julien-masse-conseils-expertise-comptable-salon-de-provence-13300",
+  "source_city": "Salon-de-Provence",
+  "fit_score": 11.85,
+  "rank": 81,
+  "contact_1": "Julien MASSE",
+  "contact_1_search": "Julien Masse",
+  "contact_2": "",
+  "all_experts": "Julien MASSE",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 25,
+  "preuve": "Aucun site officiel ni page LinkedIn vérifiable trouvés ; seuls des annuaires (compteo.fr, infonet.fr, pont9.fr, 118000.fr) mentionnent le cabinet à Salon-de-Provence."
+ },
+ {
+  "cabinet": "C2C PROVENCE",
+  "type": "Société d'expertise comptable",
+  "city": "La Ciotat",
+  "postal_code": "13600",
+  "street": "ENT B BAT FORUM ZI ATHELIA 4 - 515 AVENUE DE LA TRAMONTANE",
+  "phone": "04 42 83 02 48",
+  "experts": [
+   {
+    "display": "Julien BAHON",
+    "search": "Julien Bahon",
+    "last": "BAHON",
+    "first": "JULIEN"
+   },
+   {
+    "display": "Olivier CONGIO",
+    "search": "Olivier Congio",
+    "last": "CONGIO",
+    "first": "OLIVIER"
+   },
+   {
+    "display": "Eric RUNFOLA",
+    "search": "Eric Runfola",
+    "last": "RUNFOLA",
+    "first": "ERIC"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/34315-c2c-provence-la-ciotat-13600",
+  "source_city": "La Ciotat",
+  "fit_score": 12.82,
+  "rank": 82,
+  "contact_1": "Julien BAHON",
+  "contact_1_search": "Julien Bahon",
+  "contact_2": "Olivier CONGIO",
+  "all_experts": "Julien BAHON ; Olivier CONGIO ; Eric RUNFOLA",
+  "site_web": "https://www.c2c-conseils.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/c2c-conseils",
+  "linkedin_expert": "https://linkedin.com/in/julien-bahon-36093584",
+  "expert_linkedin_nom": "Julien BAHON",
+  "email_public": "contact@c2ccorse.com",
+  "email_source": "site",
+  "confiance": 88,
+  "preuve": "Domaine c2c-conseils.com confirmé par la page équipe et l'annuaire Bon Compte ; LinkedIn entreprise /company/c2c-conseils et profil /in/julien-bahon-36093584 concordent avec La Ciotat."
+ },
+ {
+  "cabinet": "SUD EXPERTISE CONSEIL LA CIOTAT",
+  "type": "Société d'expertise comptable",
+  "city": "La Ciotat",
+  "postal_code": "13600",
+  "street": "ENT B BAT FORUM ZI ATHELIA 4 - 515 AVENUE DE LA TRAMONTANE",
+  "phone": "04 42 77 42 00",
+  "experts": [
+   {
+    "display": "Sarah PHILIP SANTUCCI",
+    "search": "Sarah Philip Santucci",
+    "last": "PHILIP SANTUCCI",
+    "first": "SARAH"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/33948-sud-expertise-conseil-la-ciotat-la-ciotat-13600",
+  "source_city": "La Ciotat",
+  "fit_score": 11.66,
+  "rank": 83,
+  "contact_1": "Sarah PHILIP SANTUCCI",
+  "contact_1_search": "Sarah Philip Santucci",
+  "contact_2": "",
+  "all_experts": "Sarah PHILIP SANTUCCI",
+  "site_web": "https://sudexpertiseconseil.fr/",
+  "linkedin_cabinet": "https://www.linkedin.com/company/sud-expertise-conseil",
+  "linkedin_expert": "https://linkedin.com/in/sarah-philip-santucci-76b9395a",
+  "expert_linkedin_nom": "Sarah PHILIP SANTUCCI",
+  "email_public": "contact@sudexpertiseconseil.fr",
+  "email_source": "site",
+  "confiance": 85,
+  "preuve": "Domaine sudexpertiseconseil.fr avec adresse Vitrolles/Marseille et email contact@ concordant au nom du cabinet ; LinkedIn entreprise et profil de Sarah Philip Santucci confirmés."
+ },
+ {
+  "cabinet": "EXACT SOCIETE D'EXPERTISE COMPTABLE D'AUDIT DE CONSEIL ET DE TRAITEMENT",
+  "type": "Société d'expertise comptable",
+  "city": "La Ciotat",
+  "postal_code": "13600",
+  "street": "IMMEUBLE LES TERRASSES DU PORT - 43 RUE PARMENTIER",
+  "phone": "04 42 08 46 42",
+  "experts": [
+   {
+    "display": "Christophe BANCHINI",
+    "search": "Christophe Banchini",
+    "last": "BANCHINI",
+    "first": "CHRISTOPHE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10155-exact-societe-d-expertise-comptable-d-audit-de-conseil-et-de-traitement-la-ciotat-13600",
+  "source_city": "La Ciotat",
+  "fit_score": 11.41,
+  "rank": 84,
+  "contact_1": "Christophe BANCHINI",
+  "contact_1_search": "Christophe Banchini",
+  "contact_2": "",
+  "all_experts": "Christophe BANCHINI",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/exact-societe-d-expertise-comptable-d-audit-de-conseil-et-de-traitement",
+  "linkedin_expert": "https://linkedin.com/in/christophe-banchini-676762344",
+  "expert_linkedin_nom": "Christophe BANCHINI",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "Profil LinkedIn /in/ de Christophe Banchini mentionnant 'Expert-comptable chez EXACT' à La Ciotat ; page /company/ EXACT correspondante ; email exact@free.fr issu d'un annuaire (site officiel non trouvé)."
+ },
+ {
+  "cabinet": "CIOTAT COMPTA",
+  "type": "Société d'expertise comptable",
+  "city": "La Ciotat",
+  "postal_code": "13600",
+  "street": "BATIMENT B ESPACE MISTRAL - 375 AVENUE DU MISTRAL",
+  "phone": "04 42 32 30 95",
+  "experts": [
+   {
+    "display": "Eric CURABEC",
+    "search": "Eric Curabec",
+    "last": "CURABEC",
+    "first": "ERIC"
+   },
+   {
+    "display": "Frederic SUAREZ",
+    "search": "Frederic Suarez",
+    "last": "SUAREZ",
+    "first": "FREDERIC"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/11528-ciotat-compta-la-ciotat-13600",
+  "source_city": "La Ciotat",
+  "fit_score": 11.09,
+  "rank": 85,
+  "contact_1": "Eric CURABEC",
+  "contact_1_search": "Eric Curabec",
+  "contact_2": "Frederic SUAREZ",
+  "all_experts": "Eric CURABEC ; Frederic SUAREZ",
+  "site_web": "https://ciotatcompta.fr/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@ciotatcompta.fr",
+  "email_source": "ia",
+  "confiance": 75,
+  "preuve": "Le domaine ciotatcompta.fr correspond au nom du cabinet et à La Ciotat, avec email contact@ciotatcompta.fr affiché ; aucun profil LinkedIn vérifiable trouvé."
+ },
+ {
+  "cabinet": "EXAUDIS",
+  "type": "Société d'expertise comptable",
+  "city": "Gardanne",
+  "postal_code": "13120",
+  "street": "66 AVENUE DES ALUMINES - ATRIUM AVON",
+  "phone": "04 42 64 36 43",
+  "experts": [
+   {
+    "display": "Maxime AUBERT",
+    "search": "Maxime Aubert",
+    "last": "AUBERT",
+    "first": "MAXIME"
+   },
+   {
+    "display": "Aurelie GARCIA",
+    "search": "Aurelie Garcia",
+    "last": "GARCIA",
+    "first": "AURELIE"
+   },
+   {
+    "display": "Cyril PARISI",
+    "search": "Cyril Parisi",
+    "last": "PARISI",
+    "first": "CYRIL"
+   },
+   {
+    "display": "Bakir SIROUKANE",
+    "search": "Bakir Siroukane",
+    "last": "SIROUKANE",
+    "first": "BAKIR"
+   }
+  ],
+  "nb_experts": 4,
+  "fiche_url": "/expert-comptable/11202-exaudis-gardanne-13120",
+  "source_city": "Gardanne",
+  "fit_score": 12.48,
+  "rank": 86,
+  "contact_1": "Maxime AUBERT",
+  "contact_1_search": "Maxime Aubert",
+  "contact_2": "Aurelie GARCIA",
+  "all_experts": "Maxime AUBERT ; Aurelie GARCIA ; Cyril PARISI ; Bakir SIROUKANE",
+  "site_web": "https://www.exaudis.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/exaudis",
+  "linkedin_expert": "https://linkedin.com/in/maxime-aubert-4597a7a1",
+  "expert_linkedin_nom": "Maxime AUBERT",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 85,
+  "preuve": "exaudis.com est le site officiel (mentions légales EXAUDIS, 66 av. des Alumines, Gardanne) ; page LinkedIn company/exaudis et profil /in/maxime-aubert-4597a7a1 confirmés par les résultats."
+ },
+ {
+  "cabinet": "ALPECC MEDITERRANEE",
+  "type": "Société d'expertise comptable",
+  "city": "Gardanne",
+  "postal_code": "13120",
+  "street": "BATIMENT A - 80 AVENUE DE LA GALERIE A LA MER",
+  "phone": "04 42 57 92 50",
+  "experts": [
+   {
+    "display": "Lionel PIACENTINI",
+    "search": "Lionel Piacentini",
+    "last": "PIACENTINI",
+    "first": "LIONEL"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/34221-alpecc-mediterranee-gardanne-13120",
+  "source_city": "Gardanne",
+  "fit_score": 11.98,
+  "rank": 87,
+  "contact_1": "Lionel PIACENTINI",
+  "contact_1_search": "Lionel Piacentini",
+  "contact_2": "",
+  "all_experts": "Lionel PIACENTINI",
+  "site_web": "https://www.alpecc.pro",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/lionel-piacentini-4b1415b6",
+  "expert_linkedin_nom": "Lionel PIACENTINI",
+  "email_public": "contact@alpecc.pro",
+  "email_source": "site",
+  "confiance": 82,
+  "preuve": "alpecc.pro est le site officiel du réseau ALPECC avec page dédiée Gardanne (adresse et tél concordants) ; profil LinkedIn /in/ de Lionel Piacentini expert-comptable ALPECC Méditerranée à Gardanne."
+ },
+ {
+  "cabinet": "EC3 PAYES & CONSEILS",
+  "type": "Société d'expertise comptable",
+  "city": "Gardanne",
+  "postal_code": "13120",
+  "street": "ZONE AVON - 532 AVENUE DES CHASSEENS",
+  "phone": "04 42 57 34 45",
+  "experts": [
+   {
+    "display": "Emmanuel CANAVURI",
+    "search": "Emmanuel Canavuri",
+    "last": "CANAVURI",
+    "first": "EMMANUEL"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11271-ec3-payes-conseils-gardanne-13120",
+  "source_city": "Gardanne",
+  "fit_score": 11.63,
+  "rank": 88,
+  "contact_1": "Emmanuel CANAVURI",
+  "contact_1_search": "Emmanuel Canavuri",
+  "contact_2": "",
+  "all_experts": "Emmanuel CANAVURI",
+  "site_web": "https://www.ec3.fr",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://www.linkedin.com/in/emmanuel-canavuri-659aa51b",
+  "expert_linkedin_nom": "Emmanuel CANAVURI",
+  "email_public": "accueil@ec3.fr",
+  "email_source": "site",
+  "confiance": 85,
+  "preuve": "Le domaine ec3.fr correspond au cabinet EC3 à Gardanne (532 avenue des Chasséens, tél. 04 42 57 34 45) et affiche accueil@ec3.fr ; le profil LinkedIn /in/emmanuel-canavuri-659aa51b mentionne Expert-comptable chez EC3."
+ },
+ {
+  "cabinet": "NAUTILIA EXPERTISE",
+  "type": "Société d'expertise comptable",
+  "city": "Arles",
+  "postal_code": "13200",
+  "street": "14 B RUE MIREILLE",
+  "phone": "04 90 49 81 56",
+  "experts": [
+   {
+    "display": "Philippe MAS",
+    "search": "Philippe Mas",
+    "last": "MAS",
+    "first": "PHILIPPE"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10016-nautilia-expertise-arles-13200",
+  "source_city": "Arles",
+  "fit_score": 11.56,
+  "rank": 89,
+  "contact_1": "Philippe MAS",
+  "contact_1_search": "Philippe Mas",
+  "contact_2": "",
+  "all_experts": "Philippe MAS",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 30,
+  "preuve": "Les annuaires (ecopole-arles-nord.com, lesentreprises.com) mentionnent un site axiomeassocies.fr mais sans concordance directe avec NAUTILIA EXPERTISE ; email orange.fr non professionnel générique, aucun LinkedIn vérifié"
+ },
+ {
+  "cabinet": "SOCIETE FIDUCIAIRE DU DELTA D'EXPERTISE COMPTABLE",
+  "type": "Société d'expertise comptable",
+  "city": "Arles",
+  "postal_code": "13200",
+  "street": "FOURCHON TERTIAIRE - 7-8 RUE CHARLIE CHAPLIN",
+  "phone": "04 90 18 50 30",
+  "experts": [
+   {
+    "display": "Christophe MATHIEU",
+    "search": "Christophe Mathieu",
+    "last": "MATHIEU",
+    "first": "CHRISTOPHE"
+   },
+   {
+    "display": "Christian PARRILLA",
+    "search": "Christian Parrilla",
+    "last": "PARRILLA",
+    "first": "CHRISTIAN"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/9713-societe-fiduciaire-du-delta-d-expertise-comptable-arles-13200",
+  "source_city": "Arles",
+  "fit_score": 11.46,
+  "rank": 90,
+  "contact_1": "Christophe MATHIEU",
+  "contact_1_search": "Christophe Mathieu",
+  "contact_2": "Christian PARRILLA",
+  "all_experts": "Christophe MATHIEU ; Christian PARRILLA",
+  "site_web": "https://comptable-arles.fr/",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/christophe-mathieu-55405b114",
+  "expert_linkedin_nom": "Christophe MATHIEU",
+  "email_public": "contact@comptable-arles.fr",
+  "email_source": "site",
+  "confiance": 82,
+  "preuve": "comptable-arles.fr est le site officiel de Sofidelec (nom commercial du cabinet, même adresse/téléphone à Arles) et affiche contact@comptable-arles.fr ; profil LinkedIn /in/ de Christophe Mathieu expert-comptable chez So"
+ },
+ {
+  "cabinet": "SYNANTO EXPERTISE COMPTABLE",
+  "type": "Société d'expertise comptable",
+  "city": "Arles",
+  "postal_code": "13200",
+  "street": "4 CHEMIN DE BALILLA",
+  "phone": "04 90 93 12 48",
+  "experts": [
+   {
+    "display": "Tifany PALMER",
+    "search": "Tifany Palmer",
+    "last": "PALMER",
+    "first": "TIFANY"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10652-synanto-expertise-comptable-arles-13200",
+  "source_city": "Arles",
+  "fit_score": 11.45,
+  "rank": 91,
+  "contact_1": "Tifany PALMER",
+  "contact_1_search": "Tifany Palmer",
+  "contact_2": "",
+  "all_experts": "Tifany PALMER",
+  "site_web": "https://synanto-ec.fr/",
+  "linkedin_cabinet": "https://fr.linkedin.com/company/synanto-expertise",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@synanto-ec.fr",
+  "email_source": "site",
+  "confiance": 75,
+  "preuve": "synanto-ec.fr est le site officiel (nom concordant, adresse 4 chemin du Balilla à Arles et email contact@synanto-ec.fr) ; page LinkedIn entreprise 'synanto-expertise' identifiée mais profil personnel de Tifany Palmer non"
+ },
+ {
+  "cabinet": "ISE2C",
+  "type": "Société d'expertise comptable",
+  "city": "Meyreuil",
+  "postal_code": "13590",
+  "street": "EUROPARC SAINTE VICTOIRE BAT 4 - 1 ROUTE DE VALBRILLANT",
+  "phone": "04 42 58 30 39",
+  "experts": [
+   {
+    "display": "Jean-marc ISKANDAR MASSIHA",
+    "search": "Jean-Marc Iskandar Massiha",
+    "last": "ISKANDAR MASSIHA",
+    "first": "JEAN-MARC"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10822-ise2c-meyreuil-13590",
+  "source_city": "Meyreuil",
+  "fit_score": 11.95,
+  "rank": 92,
+  "contact_1": "Jean-marc ISKANDAR MASSIHA",
+  "contact_1_search": "Jean-Marc Iskandar Massiha",
+  "contact_2": "",
+  "all_experts": "Jean-marc ISKANDAR MASSIHA",
+  "site_web": "https://ise2c.fr",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "e.contact@ise2c.fr",
+  "email_source": "site",
+  "confiance": 80,
+  "preuve": "comptaliz.fr confirme le domaine ise2c.fr pour Ise2C à Meyreuil, et le profil LinkedIn /in/jean-marc-iskandar-8523826a correspond à l'expert-comptable du cabinet."
+ },
+ {
+  "cabinet": "ASSISTANCE CE SAS",
+  "type": "Société d'expertise comptable",
+  "city": "Meyreuil",
+  "postal_code": "13590",
+  "street": "LA PETITE MAISON - 2850 CHEMIN DE LA PLAINE",
+  "phone": "09 62 02 90 61",
+  "experts": [
+   {
+    "display": "Valentin CALMELS",
+    "search": "Valentin Calmels",
+    "last": "CALMELS",
+    "first": "VALENTIN"
+   },
+   {
+    "display": "Philippe GUERIN",
+    "search": "Philippe Guerin",
+    "last": "GUERIN",
+    "first": "PHILIPPE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/11113-assistance-ce-sas-meyreuil-13590",
+  "source_city": "Meyreuil",
+  "fit_score": 11.88,
+  "rank": 93,
+  "contact_1": "Valentin CALMELS",
+  "contact_1_search": "Valentin Calmels",
+  "contact_2": "Philippe GUERIN",
+  "all_experts": "Valentin CALMELS ; Philippe GUERIN",
+  "site_web": "https://www.assistance-ce.fr",
+  "linkedin_cabinet": "https://www.linkedin.com/company/assistance-ce-sas",
+  "linkedin_expert": "https://www.linkedin.com/in/valentin-calmels-219b7340",
+  "expert_linkedin_nom": "Valentin CALMELS",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 90,
+  "preuve": "assistance-ce.fr est le site officiel du cabinet (page 'Le cabinet' mentionnant ACE, Meyreuil/Aix/Paris et l'email ace@assistance-ce.fr) ; LinkedIn entreprise assistance-ce-sas et profil /in/valentin-calmels concordants."
+ },
+ {
+  "cabinet": "TL EXPERTS & ASSOCIES",
+  "type": "Société d'expertise comptable",
+  "city": "Vitrolles",
+  "postal_code": "13127",
+  "street": "IMMEUBLE LE CRYSTAL - 83 BOULEVARD DE L EUROPE",
+  "phone": "04 42 10 18 58",
+  "experts": [
+   {
+    "display": "David LEVY",
+    "search": "David Levy",
+    "last": "LEVY",
+    "first": "DAVID"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/11337-tl-experts-associes-vitrolles-13127",
+  "source_city": "Vitrolles",
+  "fit_score": 11.95,
+  "rank": 94,
+  "contact_1": "David LEVY",
+  "contact_1_search": "David Levy",
+  "contact_2": "",
+  "all_experts": "David LEVY",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "https://linkedin.com/in/david-levy-58b827151",
+  "expert_linkedin_nom": "David LEVY",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "Profil LinkedIn /in/david-levy-58b827151 indique 'Expert-comptable chez TL experts' à Vitrolles, concordant avec la fiche ; email davidlevy@tlexperts.fr cité dans un post BNI, mais aucun site officiel tlexperts.fr confir"
+ },
+ {
+  "cabinet": "ADM EXPERTS",
+  "type": "Société d'expertise comptable",
+  "city": "Vitrolles",
+  "postal_code": "13127",
+  "street": "15 AVENUE DE LONDRES",
+  "phone": "04 42 75 01 84",
+  "experts": [
+   {
+    "display": "Sebastien LANGA",
+    "search": "Sebastien Langa",
+    "last": "LANGA",
+    "first": "SEBASTIEN"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/10681-adm-experts-vitrolles-13127",
+  "source_city": "Vitrolles",
+  "fit_score": 11.78,
+  "rank": 95,
+  "contact_1": "Sebastien LANGA",
+  "contact_1_search": "Sebastien Langa",
+  "contact_2": "",
+  "all_experts": "Sebastien LANGA",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "contact@admexperts.fr",
+  "email_source": "ia",
+  "confiance": 80,
+  "preuve": "Le domaine admexperts.fr correspond au cabinet ADM Experts à Vitrolles (15 avenue de Londres), avec email contact@admexperts.fr affiché dans les mentions légales ; aucun profil LinkedIn vérifié trouvé."
+ },
+ {
+  "cabinet": "SASU FREDERIC BERARD",
+  "type": "Société d'expertise comptable",
+  "city": "Martigues",
+  "postal_code": "13500",
+  "street": "3 RUE FREDERIC SAUVAGE",
+  "phone": "04 42 42 30 90",
+  "experts": [
+   {
+    "display": "Frederic BERARD",
+    "search": "Frederic Berard",
+    "last": "BERARD",
+    "first": "FREDERIC"
+   }
+  ],
+  "nb_experts": 1,
+  "fiche_url": "/expert-comptable/36754-sasu-frederic-berard-martigues-13500",
+  "source_city": "Martigues",
+  "fit_score": 11.66,
+  "rank": 96,
+  "contact_1": "Frederic BERARD",
+  "contact_1_search": "Frederic Berard",
+  "contact_2": "",
+  "all_experts": "Frederic BERARD",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "secretariat@secogefi.fr",
+  "email_source": "ia",
+  "confiance": 75,
+  "preuve": "secogefi.fr affiche l'adresse 3 Rue Frédéric Sauvage 13500 Martigues, le téléphone 04 42 42 30 90 et l'email secretariat@secogefi.fr, concordant avec le cabinet BERARD."
+ },
+ {
+  "cabinet": "SOCIETE FIDUCIAIRE D'EXPERTISE COMPTABLE ET DE GESTION 13",
+  "type": "Société d'expertise comptable",
+  "city": "Martigues",
+  "postal_code": "13500",
+  "street": "28 AVENUE JOSE NOBRE",
+  "phone": "04 42 07 36 93",
+  "experts": [
+   {
+    "display": "Henri PAULAIME",
+    "search": "Henri Paulaime",
+    "last": "PAULAIME",
+    "first": "HENRI"
+   },
+   {
+    "display": "Pierre-andré PAULAIME",
+    "search": "Pierre-André Paulaime",
+    "last": "PAULAIME",
+    "first": "PIERRE-ANDRÉ"
+   },
+   {
+    "display": "Laetitia THIBAUD",
+    "search": "Laetitia Thibaud",
+    "last": "THIBAUD",
+    "first": "LAETITIA"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/10149-societe-fiduciaire-d-expertise-comptable-et-de-gestion-13-martigues-13500",
+  "source_city": "Martigues",
+  "fit_score": 11.4,
+  "rank": 97,
+  "contact_1": "Henri PAULAIME",
+  "contact_1_search": "Henri Paulaime",
+  "contact_2": "Pierre-andré PAULAIME",
+  "all_experts": "Henri PAULAIME ; Pierre-andré PAULAIME ; Laetitia THIBAUD",
+  "site_web": "",
+  "linkedin_cabinet": "",
+  "linkedin_expert": "",
+  "expert_linkedin_nom": "",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "Le site sofigec13.com correspond au cabinet SOFIGEC 13 à Martigues (28 av. José Nobre, 04 42 07 36 93, sofigec@sofigec13.com), mais aucun profil LinkedIn vérifiable n'est fourni."
+ },
+ {
+  "cabinet": "AFC - BRM",
+  "type": "Société d'expertise comptable",
+  "city": "Istres",
+  "postal_code": "13800",
+  "street": "ZONE INDUSTRIELLE LE TUBE - 3 ALLEE DE MONTGOLFIER",
+  "phone": "04 42 55 21 11",
+  "experts": [
+   {
+    "display": "Amelie FALCO",
+    "search": "Amelie Falco",
+    "last": "FALCO",
+    "first": "AMELIE"
+   },
+   {
+    "display": "Vivien REBOUL",
+    "search": "Vivien Reboul",
+    "last": "REBOUL",
+    "first": "VIVIEN"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10445-afc-brm-istres-13800",
+  "source_city": "Istres",
+  "fit_score": 11.89,
+  "rank": 98,
+  "contact_1": "Amelie FALCO",
+  "contact_1_search": "Amelie Falco",
+  "contact_2": "Vivien REBOUL",
+  "all_experts": "Amelie FALCO ; Vivien REBOUL",
+  "site_web": "https://www.ormeo-experts.com",
+  "linkedin_cabinet": "https://www.linkedin.com/company/ormeo-experts-comptables",
+  "linkedin_expert": "https://linkedin.com/in/amelie-falco-1158b412a",
+  "expert_linkedin_nom": "Amelie FALCO",
+  "email_public": "contact@ormeo-experts.com",
+  "email_source": "site",
+  "confiance": 78,
+  "preuve": "AFC-BRM est l'autre dénomination d'Ormeo Experts Comptables (Ilicompta), site ormeo-experts.com avec email contact et page associés citant Amélie Falco et Vivien Reboul à Istres."
+ },
+ {
+  "cabinet": "AUDIT EXPERTISE & SOLUTIONS",
+  "type": "Société d'expertise comptable",
+  "city": "Saint-Rémy-de-Provence",
+  "postal_code": "13210",
+  "street": "234 AVENUE THEODORE AUBANEL",
+  "phone": "04 90 94 16 85",
+  "experts": [
+   {
+    "display": "Romain SALAÜN",
+    "search": "Romain Salaün",
+    "last": "SALAÜN",
+    "first": "ROMAIN"
+   },
+   {
+    "display": "Thierry SANTONJA",
+    "search": "Thierry Santonja",
+    "last": "SANTONJA",
+    "first": "THIERRY"
+   },
+   {
+    "display": "Stephane TAILLAND",
+    "search": "Stephane Tailland",
+    "last": "TAILLAND",
+    "first": "STEPHANE"
+   }
+  ],
+  "nb_experts": 3,
+  "fiche_url": "/expert-comptable/11658-audit-expertise-solutions-saint-remy-de-provence-13210",
+  "source_city": "Saint-Rémy-de-Provence",
+  "fit_score": 12.85,
+  "rank": 99,
+  "contact_1": "Romain SALAÜN",
+  "contact_1_search": "Romain Salaün",
+  "contact_2": "Thierry SANTONJA",
+  "all_experts": "Romain SALAÜN ; Thierry SANTONJA ; Stephane TAILLAND",
+  "site_web": "https://www.cabinet-aes.fr/",
+  "linkedin_cabinet": "https://www.linkedin.com/company/audit-expertise-solutions",
+  "linkedin_expert": "https://www.linkedin.com/in/romain-salaun-98b58061",
+  "expert_linkedin_nom": "Romain SALAÜN",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 92,
+  "preuve": "cabinet-aes.fr est le site officiel (contact, adresse 234 av. Théodore Aubanel, Saint-Rémy-de-Provence) ; page LinkedIn entreprise audit-expertise-solutions et profil Romain Salaun associé fondateur concordants."
+ },
+ {
+  "cabinet": "GRISONI GENOT LOISEL EXPERTS COMPTABLES ASSOCIEES",
+  "type": "Société d'expertise comptable",
+  "city": "Bouc-Bel-Air",
+  "postal_code": "13320",
+  "street": "450 AVENUE DE VIOLESI",
+  "phone": "04 42 91 06 55",
+  "experts": [
+   {
+    "display": "Nicole GENOT LOISEL",
+    "search": "Nicole Genot Loisel",
+    "last": "GENOT LOISEL",
+    "first": "NICOLE"
+   },
+   {
+    "display": "Helene GRISONI",
+    "search": "Helene Grisoni",
+    "last": "GRISONI",
+    "first": "HELENE"
+   }
+  ],
+  "nb_experts": 2,
+  "fiche_url": "/expert-comptable/10067-grisoni-genot-loisel-experts-comptables-associees-bouc-bel-air-13320",
+  "source_city": "Bouc-Bel-Air",
+  "fit_score": 12.64,
+  "rank": 100,
+  "contact_1": "Nicole GENOT LOISEL",
+  "contact_1_search": "Nicole Genot Loisel",
+  "contact_2": "Helene GRISONI",
+  "all_experts": "Nicole GENOT LOISEL ; Helene GRISONI",
+  "site_web": "",
+  "linkedin_cabinet": "https://www.linkedin.com/company/grisoni-genot-loisel-experts-comptables-associees",
+  "linkedin_expert": "https://linkedin.com/in/nicole-genot-loisel-ab7627193",
+  "expert_linkedin_nom": "Nicole GENOT LOISEL",
+  "email_public": "",
+  "email_source": "",
+  "confiance": 75,
+  "preuve": "Page LinkedIn entreprise du cabinet confirmée par le profil de Nicole Genot Loisel mentionnant GGL Experts Comptables Associées à Bouc-Bel-Air ; aucun site officiel propre ni email public trouvé (seul un lien PagesJaunes"
+ }
+]

@@ -32,6 +32,11 @@ BOITEFRAICHE/
 │   └── pack_13_2026-W51.csv               ← pack complet (316 lignes, à livrer au client)
 ├── scripts/
 │   └── generate_pack.py                   ← générateur hebdomadaire + enrichissement IA (stdlib Python)
+├── prospection/                           ← liste de 100 cabinets du 13 + plan de prospection
+│   ├── cabinets_13.xlsx                   (livrable : suivi, tableau de bord, scripts)
+│   ├── cabinets_13.csv                    (livrable : import CRM)
+│   ├── PLAN.md                            (séquence 14 jours, objectifs, argumentaire)
+│   └── *.py                               (scraping annuaire Ordre + enrichissement web)
 ├── .env                                   ← 🔑 clés API (ignoré par git — jamais commité)
 ├── .env.example                           ← modèle de .env
 ├── Dockerfile                             ← image nginx pour Railway
@@ -148,7 +153,28 @@ Autres options possibles : Vercel (`cd site && vercel --prod`), Netlify Drop (gl
 
 - Domaine à réserver : **boitefraiche.fr** (disponible au moment de la création — vérifier avant d'acheter ; alternatives libres : `nouvellesboites.fr`, `radarcomptable.fr`, `nouvellefournee.fr`). Une fois le domaine acheté : `railway domain boitefraiche.fr` puis ajouter les DNS indiqués chez le registrar.
 
-## 5. Points légaux / données
+## 5. Prospection : 100 cabinets du 13
+
+Le dossier `prospection/` contient la liste de lancement commerciale, construite automatiquement :
+
+1. `scrape_annuaire.py` — récupère **912 cabinets** du département 13 depuis l'annuaire officiel de l'Ordre des experts-comptables (nom, adresse, téléphone, experts-comptables du cabinet).
+2. `select_cabinets.py` — sélectionne **100 cabinets** : grands réseaux exclus, un seul cabinet par marque, un seul expert par personne, quotas par ville (Marseille 48, Aix 24, reste du 13), téléphone fixe privilégié.
+3. `enrich_cabinets.py` — recherche web (OpenRouter → Exa) du **site officiel**, de la **page LinkedIn du cabinet**, du **profil LinkedIn de l'expert-comptable** et de l'**email public** ; ~0,73 $ pour 100 cabinets.
+4. `build_deliverables.py` — génère les livrables :
+   - `cabinets_13.xlsx` : onglet **Cabinets** (26 colonnes, statuts, relances, liens cliquables, filtre, volets figés), **Tableau de bord** (KPI et formules automatiques), **Messages** (scripts LinkedIn/email/téléphone) ;
+   - `cabinets_13.csv` : même liste pour import CRM.
+
+Résultat de l'édition : **60 sites web**, **59 profils LinkedIn d'experts**, **44 pages LinkedIn cabinet**, **47 emails publics** — 85 cabinets avec au moins un canal direct. Voir `prospection/PLAN.md` pour la séquence de contact sur 14 jours.
+
+Reproduire pour un autre département :
+
+```bash
+cd prospection
+# adapter l'URL du département dans scrape_annuaire.py (Bouches-du-Rhône → autre)
+python3 scrape_annuaire.py && python3 select_cabinets.py && python3 enrich_cabinets.py && python3 build_deliverables.py
+```
+
+## 6. Points légaux / données
 
 - Source : BODACC, publié en open data par la DILA (licence Etalab) — https://www.data.gouv.fr/fr/datasets/bodacc/
 - Les noms des dirigeants et adresses de siège sont des données publiées officiellement au BODACC.
@@ -157,11 +183,12 @@ Autres options possibles : Vercel (`cd site && vercel --prod`), Netlify Drop (gl
 - **Clés** : `OPENROUTER_API_KEY` reste dans `.env` (ignoré par git, chmod 600) ou dans les variables d'environnement de la machine qui lance le script. Ne jamais la mettre dans `site/`.
 - La page mentionne la source, l'absence d'affiliation et le cadre RGPD (droit d'opposition, origine des données).
 
-## 6. À faire ensuite (ordre suggéré)
+## 7. À faire ensuite (ordre suggéré)
 
 1. Réserver `boitefraiche.fr` + créer `bonjour@boitefraiche.fr`.
 2. Créer le Payment Link Stripe (49 €/mois HT — un seul plan) et le coller dans `config.js`.
 3. Créer un formulaire Formspree et coller l'endpoint.
 4. Mettre le lien live (https://boitefraiche-production.up.railway.app puis le domaine) dans une bio LinkedIn / un post / 200–300 € de Google Ads.
-5. Brancher l'envoi automatique du pack du lundi (email + CSV) une fois les 3–5 premiers précommandeurs arrivés.
+5. **Lancer la prospection** avec `prospection/cabinets_13.xlsx` : 20 invitations LinkedIn/jour (script dans l'onglet Messages), suivi des statuts et relances J+3 / J+7. Objectif : 5 clients payants en 14 jours.
+6. Brancher l'envoi automatique du pack du lundi (email + CSV) une fois les 3–5 premiers clients arrivés.
 6. Option vague 2 : enrichissement email/téléphone complet (FullEnrich, Prospeo, Hunter — ajouter la clé dans `.env`), puis ouverture des départements 83, 84, 06, 04, 30. La recherche de site web est déjà branchée via OpenRouter (Exa), sans clé Exa séparée.
