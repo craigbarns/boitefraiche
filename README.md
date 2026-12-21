@@ -55,14 +55,13 @@ Tout se passe dans `site/assets/config.js` :
 
 ```js
 window.BF_CONFIG = {
-  paymentLinkSolo: "",     // Payment Link Stripe — Le pack du 13 (49 €/mois)
-  paymentLinkCabinet: "",  // Payment Link Stripe — Cabinet PACA (99 €/mois)
+  paymentLink: "",         // Payment Link Stripe — Le pack du 13 (49 €/mois HT)
   formEndpoint: "",        // Formspree / Brevo / Tally — reçoit les emails
   contactEmail: "bonjour@boitefraiche.fr"
 };
 ```
 
-- **Stripe** : Dashboard → Produits → créez un abonnement mensuel 49 € HT puis « Créer un lien de paiement », et collez l'URL dans `paymentLinkSolo` (idem 99 € pour `paymentLinkCabinet`).
+- **Stripe** : Dashboard → Produits → créez **un seul** abonnement mensuel 49 € HT (« Le pack du 13 ») puis « Créer un lien de paiement », et collez l'URL dans `paymentLink`. Offre à un seul plan, sans engagement.
   Tant que le champ est vide, les boutons « Précommander » ouvrent un formulaire de liste d'attente (email) — pratique pour tester avant même d'avoir Stripe.
 - **Formspree** (ou Brevo/Tally) : créez un formulaire, collez l'endpoint dans `formEndpoint`. Les emails des deux formulaires (échantillon + précommande) y arrivent avec la source et le plan.
 - **Email de contact** : remplacez `bonjour@boitefraiche.fr` (et créez l'adresse).
@@ -161,7 +160,7 @@ Autres options possibles : Vercel (`cd site && vercel --prod`), Netlify Drop (gl
 ## 6. À faire ensuite (ordre suggéré)
 
 1. Réserver `boitefraiche.fr` + créer `bonjour@boitefraiche.fr`.
-2. Créer les 2 Payment Links Stripe et les coller dans `config.js`.
+2. Créer le Payment Link Stripe (49 €/mois HT — un seul plan) et le coller dans `config.js`.
 3. Créer un formulaire Formspree et coller l'endpoint.
 4. Mettre le lien live (https://boitefraiche-production.up.railway.app puis le domaine) dans une bio LinkedIn / un post / 200–300 € de Google Ads.
 5. Brancher l'envoi automatique du pack du lundi (email + CSV) une fois les 3–5 premiers précommandeurs arrivés.

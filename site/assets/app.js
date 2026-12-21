@@ -381,8 +381,7 @@
   var dialogNote = $(".dialog-note", dialog);
 
   var PLANS = {
-    solo: { label: "Le pack du 13", price: "49 €/mois HT", link: CONFIG.paymentLinkSolo },
-    cabinet: { label: "Cabinet PACA", price: "99 €/mois HT", link: CONFIG.paymentLinkCabinet }
+    solo: { label: "Le pack du 13", price: "49 €/mois HT", link: CONFIG.paymentLink }
   };
 
   function openDialog(planKey) {

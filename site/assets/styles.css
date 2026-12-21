@@ -975,6 +975,28 @@ mark.hl {
   gap: 26px;
   align-items: stretch;
 }
+.plans-single {
+  grid-template-columns: minmax(0, 980px);
+  justify-content: center;
+}
+.plan-wide { padding: 36px 38px 34px; }
+.plan-wide .plan-head { margin-bottom: 22px; }
+.plan-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+}
+.plan-body .plan-list { margin: 0; gap: 12px; }
+.plan-buy {
+  background: var(--paper-2);
+  border: 1.5px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 24px 24px 18px;
+}
+.plan-buy .plan-price { margin-bottom: 18px; padding-bottom: 18px; }
+.plan-buy .plan-small { text-align: center; }
 .plan {
   display: flex;
   flex-direction: column;
@@ -1325,6 +1347,8 @@ mark.hl {
   .step p { max-width: 48ch; }
   .plans { grid-template-columns: 1fr; }
   .plan { padding: 28px 24px 26px; }
+  .plan-body { grid-template-columns: 1fr; gap: 24px; }
+  .plan-buy { padding: 20px 18px 16px; }
   .sample-capture { grid-template-columns: 1fr; }
   .sample-note { grid-column: 1; margin-top: -10px; }
   .scroll-hint { display: block; }
