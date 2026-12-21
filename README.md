@@ -11,6 +11,7 @@ Les données de la page (chiffres, tableau, ticker, secteurs) sont **réelles** 
 - **71** en priorité B (SCI, holdings, indépendants prometteurs) et **202** en priorité C
 - **195** indépendants / micro-entrepreneurs
 - **316/316** entreprises analysées par IA pour ~**0,02 $** (DeepSeek V4.1 Flash via OpenRouter)
+- **Recherche web (Exa via OpenRouter, ~1,59 $)** sur 224 sociétés/marques : **9 sites web officiels**, **2 pages sociales**, **3 emails** et **5 téléphones** professionnels publics identifiés (les entreprises de la semaine sont très récentes, donc peu ont déjà un site)
 
 ## Structure
 
@@ -39,7 +40,7 @@ BOITEFRAICHE/
 └── README.md
 ```
 
-> ⚠️ `packs/` n'est **pas** déployé ni versionné : c'est le fichier payant (et son cache IA `packs/ai_cache.json`). Seul `site/` va en ligne.
+> ⚠️ `packs/` n'est **pas** déployé ni versionné : c'est le fichier payant (et ses caches `packs/ai_cache.json` + `packs/web_cache.json`). Seul `site/` va en ligne.
 > ⚠️ La clé OpenRouter reste dans `.env` en local : le site est statique et public, aucune clé ne doit être mise dans `site/`.
 
 ## 1. Voir la page maintenant
@@ -83,6 +84,12 @@ python3 scripts/generate_pack.py --dept 13 --ai-limit 10    # tester l'IA sur 10
 python3 scripts/generate_pack.py --dept 13 --force-ai       # ignorer le cache IA
 python3 scripts/generate_pack.py --dept 13 --ai-workers 12  # parallélisme (défaut 8)
 python3 scripts/generate_pack.py --dept 13 --model google/gemini-2.5-flash-lite
+
+# recherche web du site officiel (activée par défaut avec la clé OpenRouter)
+python3 scripts/generate_pack.py --dept 13 --no-web         # désactiver la recherche web
+python3 scripts/generate_pack.py --dept 13 --web-limit 10   # tester sur 10 entreprises
+python3 scripts/generate_pack.py --dept 13 --force-web      # ignorer le cache web
+python3 scripts/generate_pack.py --dept 13 --web-workers 8  # recherches en parallèle (défaut 6)
 ```
 
 Le script :
@@ -94,16 +101,22 @@ Le script :
    - `resume_ia` : l'activité en une phrase claire (≤ 100 caractères) ;
    - `accroche_ia` : une phrase prête à être dite au téléphone par l'expert-comptable ;
    - `score_ia` : pertinence 0–100 pour un cabinet (les cabinets comptables concurrents sont plafonnés à 20) ;
-4. calcule la **priorité** à partir du score IA (si IA indisponible : règles de repli) :
+4. **recherche web du site officiel** via le plugin `web` d'OpenRouter (moteur **Exa**, pas de clé Exa séparée) sur les **sociétés (121) et les indépendants avec nom commercial (103)** = 224 cibles, cache dans `packs/web_cache.json` :
+   - `site_web` : site officiel (nom de domaine propre), vérifié accessible (HTTP 200–399), domaine contenant un mot significatif de la dénomination ;
+   - `page_sociale` : page Instagram / Facebook / LinkedIn officielle (pas un post ni un profil personnel non concordant) ;
+   - `email_public` + `telephone_public` : email/téléphone professionnels extraits de la page d'accueil du site officiel (emails `contact@`, `bonjour@`… ou du domaine ; faux numéros type `06 00 00 00 00` filtrés) ;
+   - annuaires et registres exclus (Pappers, Societe.com, annonces légales, LinkedIn posts, etc.) ;
+   - coût : **0,007 $ par recherche Exa** (+ tokens) → ~1,59 $ pour 224 cibles ;
+5. calcule la **priorité** à partir du score IA (si IA indisponible : règles de repli) :
    - `A` = score ≥ 78 (vraies sociétés actives) → à appeler en premier
    - `B` = score 55–77 (SCI, holdings, indépendants prometteurs)
    - `C` = score < 55 (micro-entrepreneurs, entités sans activité)
-5. écrit :
-   - `packs/pack_<dept>_<annee>-W<semaine>.csv` : le pack complet à livrer (colonnes `priorite, score_ia, nom, …, secteur, resume_ia, activite, accroche_ia, …`) ;
+6. écrit :
+   - `packs/pack_<dept>_<annee>-W<semaine>.csv` : le pack complet à livrer (colonnes `priorite, score_ia, nom, …, secteur, resume_ia, activite, accroche_ia, …, site_web, page_sociale, email_public, telephone_public, web_confiance, url_bodacc`) ;
    - `site/data/echantillon_boitefraiche_<dept>.csv` : échantillon public de 30 lignes (20 prioritaires + 10 indépendants) ;
-   - `site/data/pack<dept>.js` + `stats<dept>.json` : données de la landing page (résumés, accroches, scores, stats IA).
+   - `site/data/pack<dept>.js` + `stats<dept>.json` : données de la landing page (résumés, accroches, scores, sites web, stats IA & web).
 
-Coût constaté : **~0,021 $ pour 316 entreprises** (édition n° 51), 0 échec après 2 essais. En cas d'échec définitif d'une ligne, elle retombe automatiquement sur la classification par mots-clés.
+Coûts constatés (édition n° 51) : **~0,021 $ pour l'IA texte** (316 entreprises, 0 échec) + **~1,59 $ pour la recherche web** (224 cibles, 9 sites, 2 pages sociales, 3 emails, 5 téléphones). En cas d'échec définitif d'une ligne, elle retombe automatiquement sur la classification par mots-clés et reste sans site web.
 
 Automatisation possible (cron du lundi 6h30) :
 
@@ -141,8 +154,8 @@ Autres options possibles : Vercel (`cd site && vercel --prod`), Netlify Drop (gl
 - Source : BODACC, publié en open data par la DILA (licence Etalab) — https://www.data.gouv.fr/fr/datasets/bodacc/
 - Les noms des dirigeants et adresses de siège sont des données publiées officiellement au BODACC.
 - **IA** : les résumés, secteurs, accroches et scores sont générés par un modèle (`deepseek/deepseek-v4.1-flash-1017` via OpenRouter) à partir de la seule donnée BODACC ; aucune entreprise n'est inventée. La page l'indique en FAQ et sous le tableau.
+- **Recherche web** : le site officiel et la page sociale sont trouvés via le plugin `web` d'OpenRouter (moteur Exa), sans clé Exa supplémentaire. Les emails/téléphones du pack sont uniquement ceux **publiés par l'entreprise sur son propre site officiel** (contacts professionnels). La page l'explique en FAQ.
 - **Clés** : `OPENROUTER_API_KEY` reste dans `.env` (ignoré par git, chmod 600) ou dans les variables d'environnement de la machine qui lance le script. Ne jamais la mettre dans `site/`.
-- Le pack ne contient **aucun email ni téléphone** : ne pas promettre l'inverse tant que l'enrichissement n'est pas branché.
 - La page mentionne la source, l'absence d'affiliation et le cadre RGPD (droit d'opposition, origine des données).
 
 ## 6. À faire ensuite (ordre suggéré)
@@ -152,4 +165,4 @@ Autres options possibles : Vercel (`cd site && vercel --prod`), Netlify Drop (gl
 3. Créer un formulaire Formspree et coller l'endpoint.
 4. Mettre le lien live (https://boitefraiche-production.up.railway.app puis le domaine) dans une bio LinkedIn / un post / 200–300 € de Google Ads.
 5. Brancher l'envoi automatique du pack du lundi (email + CSV) une fois les 3–5 premiers précommandeurs arrivés.
-6. Option vague 2 : enrichissement email/téléphone (FullEnrich, Prospeo, Hunter) + site web via Exa (ajouter `EXA_API_KEY` et `HUNTER_API_KEY` dans `.env`), puis ouverture des départements 83, 84, 06, 04, 30.
+6. Option vague 2 : enrichissement email/téléphone complet (FullEnrich, Prospeo, Hunter — ajouter la clé dans `.env`), puis ouverture des départements 83, 84, 06, 04, 30. La recherche de site web est déjà branchée via OpenRouter (Exa), sans clé Exa séparée.

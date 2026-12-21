@@ -133,6 +133,13 @@
   var edition = String(DATA.edition);
   var total = DATA.stats.total;
   var fileName = "boitefraiche_pack_" + DATA.dept + "_" + DATA.annee + "-W" + String(DATA.edition).padStart(2, "0") + ".csv";
+  var webEnabled = !!(DATA.web && DATA.web.enabled);
+  var webSites = webEnabled && DATA.web.withSite ? DATA.web.withSite : 0;
+  var webNote = "";
+  if (webEnabled) {
+    webNote = fmtInt(webSites) + " site" + (webSites > 1 ? "s" : "") + " web officiel" + (webSites > 1 ? "s" : "") +
+      " identifi" + (webSites > 1 ? "és" : "é") + " via Exa (OpenRouter)";
+  }
 
   var tokens = {
     edition: edition,
@@ -149,7 +156,8 @@
     displayCount: fmtInt(DATA.display.length),
     fileName: fileName,
     generatedLine: mondayDate(DATA.weekEnd, { day: "numeric", month: "long", year: "numeric" }),
-    aiNote: (DATA.ai && DATA.ai.enriched ? fmtInt(DATA.ai.enriched) + " entreprises analysées par IA" : "Enrichissement IA en cours")
+    aiNote: (DATA.ai && DATA.ai.enriched ? fmtInt(DATA.ai.enriched) + " entreprises analysées par IA" : "Enrichissement IA en cours"),
+    webNote: webNote
   };
 
   $$("[data-bf]").forEach(function (node) {
@@ -229,12 +237,32 @@
     DATA.display.forEach(function (r) {
       var tr = el("tr");
 
-      // Entreprise
+      // Entreprise (+ site web / page sociale si trouvés par la recherche Exa)
       var tdCo = el("td", "cell-co");
       tdCo.appendChild(el("strong", "", r.nom));
       var sub = shortForm(r.forme);
       if (r.capital) sub += " · " + fmtInt(Math.round(r.capital)) + " € de capital";
       tdCo.appendChild(el("span", "cell-sub", sub));
+      if (r.site || r.social) {
+        var href = r.site || r.social;
+        var label = "";
+        if (r.site) {
+          try { label = new URL(r.site).hostname.replace(/^www\./, ""); } catch (e) { label = "site web"; }
+        } else if (window.URL && /linkedin\./i.test(r.social)) {
+          label = "Page LinkedIn";
+        } else if (/instagram\./i.test(r.social)) {
+          label = "Page Instagram";
+        } else {
+          label = "Page Facebook";
+        }
+        if (/^https?:\/\//i.test(href)) {
+          var link = el("a", "cell-site", label);
+          link.setAttribute("href", href);
+          link.setAttribute("target", "_blank");
+          link.setAttribute("rel", "noopener noreferrer");
+          tdCo.appendChild(link);
+        }
+      }
       tr.appendChild(tdCo);
 
       // Activité (résumé IA, sinon activité officielle)

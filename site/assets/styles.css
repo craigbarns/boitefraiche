@@ -754,6 +754,19 @@ mark.hl {
   letter-spacing: 0.01em;
   color: var(--ink-soft);
 }
+.cell-site {
+  display: inline-block;
+  margin-top: 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--royal);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+.cell-site::after { content: " ↗"; text-decoration: none; }
+.cell-site:hover { color: var(--royal-dark); }
 .cell-activity { min-width: 205px; max-width: 270px; }
 .cell-hook { min-width: 245px; max-width: 320px; }
 .cell-dir { min-width: 138px; }

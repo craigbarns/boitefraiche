@@ -13,7 +13,7 @@ window.BOITE_FRAICHE_DATA = {
     "2026-12-18",
     "2026-12-20"
   ],
-  "generatedAt": "2026-12-21T10:33:25",
+  "generatedAt": "2026-12-21T10:45:42",
   "source": "BODACC (DILA) — API Opendatasoft annonces-commerciales",
   "sourceUrl": "https://www.data.gouv.fr/fr/datasets/bodacc/",
   "ai": {
@@ -22,7 +22,16 @@ window.BOITE_FRAICHE_DATA = {
     "enriched": 316,
     "total": 316,
     "scoreMoyen": 51.1,
-    "costUsd": 0.0209
+    "costUsd": 0.0
+  },
+  "web": {
+    "enabled": true,
+    "targets": 224,
+    "withSite": 9,
+    "withSocial": 2,
+    "withEmail": 3,
+    "withPhone": 5,
+    "costUsd": 0.0
   },
   "stats": {
     "total": 316,
@@ -80,7 +89,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-20",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244197",
-      "siren": "134198001"
+      "siren": "134198001",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     },
     {
       "nom": "ALMA TRANS",
@@ -100,7 +113,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-17",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242189",
-      "siren": "133955021"
+      "siren": "133955021",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     },
     {
       "nom": "STUDIO MICALIA",
@@ -120,7 +137,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-17",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242205",
-      "siren": "134093285"
+      "siren": "134093285",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     },
     {
       "nom": "M&T DEVELOPPEMENT IMMOBILIER",
@@ -140,7 +161,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-17",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242197",
-      "siren": "134067032"
+      "siren": "134067032",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     },
     {
       "nom": "FERRARA PLOMBERIE RENOVATION",
@@ -160,7 +185,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-20",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244186",
-      "siren": "134060722"
+      "siren": "134060722",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     },
     {
       "nom": "SAS MKM",
@@ -180,7 +209,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-18",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260243197",
-      "siren": "133245555"
+      "siren": "133245555",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     },
     {
       "nom": "SRA AUTOMOTIVE",
@@ -200,7 +233,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-20",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244226",
-      "siren": "133890483"
+      "siren": "133890483",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     },
     {
       "nom": "EASYCAT",
@@ -220,7 +257,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-20",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244221",
-      "siren": "134204023"
+      "siren": "134204023",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     },
     {
       "nom": "X'Up",
@@ -240,7 +281,11 @@ window.BOITE_FRAICHE_DATA = {
       "date_parution": "2026-12-17",
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242233",
-      "siren": "134043439"
+      "siren": "134043439",
+      "site": "",
+      "social": "",
+      "email": "",
+      "phone": ""
     }
   ],
   "ticker": [
