@@ -2,6 +2,8 @@
 .gitignore
 .DS_Store
 .railway
+.env
+.env.*
 packs
 scripts
 README.md

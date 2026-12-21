@@ -13,95 +13,74 @@ window.BOITE_FRAICHE_DATA = {
     "2026-12-18",
     "2026-12-20"
   ],
-  "generatedAt": "2026-12-21T09:56:22",
+  "generatedAt": "2026-12-21T10:33:25",
   "source": "BODACC (DILA) — API Opendatasoft annonces-commerciales",
   "sourceUrl": "https://www.data.gouv.fr/fr/datasets/bodacc/",
+  "ai": {
+    "enabled": true,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "enriched": 316,
+    "total": 316,
+    "scoreMoyen": 51.1,
+    "costUsd": 0.0209
+  },
   "stats": {
     "total": 316,
     "societes": 121,
     "societesActives": 101,
     "independants": 195,
-    "prioriteA": 57,
+    "prioriteA": 43,
+    "prioriteB": 71,
+    "prioriteC": 202,
     "joursParution": 5,
     "topSecteurs": [
       {
         "secteur": "Immobilier",
-        "n": 24
-      },
-      {
-        "secteur": "Industrie & artisanat",
-        "n": 12
-      },
-      {
-        "secteur": "BTP & travaux",
-        "n": 11
+        "n": 48
       },
       {
         "secteur": "Holding & participations",
-        "n": 9
+        "n": 15
       },
       {
-        "secteur": "Finance & assurances",
-        "n": 9
+        "secteur": "BTP & travaux",
+        "n": 7
       },
       {
         "secteur": "Restauration & hôtellerie",
-        "n": 7
+        "n": 6
+      },
+      {
+        "secteur": "Conseil & digital",
+        "n": 6
+      },
+      {
+        "secteur": "Événementiel & loisirs",
+        "n": 5
       }
     ]
   },
   "sampleCount": 30,
   "display": [
     {
-      "nom": "STRATIS",
+      "nom": "SELAS PHARMACIE SAINTE ANNE",
       "type": "Société",
-      "forme": "Société par actions simplifiée",
-      "secteur": "Holding & participations",
-      "activite": "la prise de participation dans toutes sociétés commerciales ou civiles, la gestion financière de ses biens et disponibilités. l'animation de ces sociétés à travers la participation active à la conduite de la politique du groupe. toute mission de direction générale opérationnelle et technique. le management administratif, commercial, comptable, financier et informatique au profit des sociétés du groupe.",
-      "dirigeants": "Président : IMBERT Romain, Fortune ; Directeur général : AZELMAD Jaouad ; Directeur général : IMBERT Stéphanie, Babette, Laurence",
-      "capital": 1425920.0,
-      "ville": "Marseille 11e Arrondissement",
-      "cp": "13011",
-      "rue": "6 Impasse Val Pre",
-      "date_immat": "2026-12-11",
-      "date_parution": "2026-12-16",
-      "priorite": "A",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260241137",
-      "siren": "133946558"
-    },
-    {
-      "nom": "BMD INVEST",
-      "type": "Société",
-      "forme": "Société à responsabilité limitée",
-      "secteur": "Finance & assurances",
-      "activite": "la prise de participations ou d’intérêts, par tous moyens (apport, souscription ou achat de titres ou droits sociaux, fusion, alliance, société en participation ou autrement), dans toutes sociétés ou entreprises, existantes ou à créer, quels qu’en soient la forme et l’objet, ainsi que l’acquisition, la détention, l’administration, la gestion et la cession de ces participations ; la participation active à la conduite de la politique de ses filiales et participations et au contrôle de celles-ci, ainsi que leur animation et leur direction ; la fourniture, au profit de ses filiales et participations, de toutes prestations de services, notamment de direction générale, de stratégie, de management, d’assistance administrative, comptable, financière, juridique, commerciale, technique, informatique et en ressources humaines; toutes opérations de trésorerie avec les sociétés avec lesquelles elle a, directement ou indirectement, des liens de capital lui conférant un pouvoir de contrôle effectif, dans les conditions de l’article l. 511-7, i, 3° du code monétaire et financier ; le recours à tous emprunts et moyens de financement nécessaires à ses acquisitions, et la constitution de toutes garanties et sûretés (nantissement de titres, cautionnement ou autres) au profit de ses prêteurs ; l’acquisition, la détention et la gestion de tous biens et droits mobiliers et immobiliers.",
-      "dirigeants": "Gérant : DOMINGUES Baptiste",
-      "capital": 40000.0,
-      "ville": "Marseille 7e Arrondissement",
-      "cp": "13007",
-      "rue": "2 Rue du Coteau",
-      "date_immat": "2026-12-15",
-      "date_parution": "2026-12-18",
-      "priorite": "A",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260243187",
-      "siren": "133946483"
-    },
-    {
-      "nom": "SRA AUTOMOTIVE",
-      "type": "Société",
-      "forme": "Société par actions simplifiée",
-      "secteur": "Commerce",
-      "activite": "achat-vente de pièces détachées pour tous types de véhicules - achat-vente de tous matériels, véhicules neufs et d'occasion - nettoyage et entretien de tous types de véhicules",
-      "dirigeants": "Président : COETTO Dayna, Akila, Aziza",
+      "forme": "Société d'exercice libéral par actions simplifiée",
+      "secteur": "Santé & bien-être",
+      "activite": "",
+      "resume": "Pharmacie d'officine située à Marseille 8e, SELAS récemment immatriculée.",
+      "accroche": "Vous venez de créer votre pharmacie : mettons en place votre suivi comptable dès maintenant.",
+      "score": 88,
+      "dirigeants": "Président : CHAILLOU Gérald, François, James ; Directeur général : LACHKAR Pierre, Elie",
       "capital": 10000.0,
-      "ville": "Gignac-la-Nerthe",
-      "cp": "13180",
-      "rue": "41 Allée de Laure",
+      "ville": "Marseille 8e Arrondissement",
+      "cp": "13008",
+      "rue": "424-426 Avenue de Mazargues",
       "date_immat": "2026-12-16",
       "date_parution": "2026-12-20",
       "priorite": "A",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244226",
-      "siren": "133890483"
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244197",
+      "siren": "134198001"
     },
     {
       "nom": "ALMA TRANS",
@@ -109,6 +88,9 @@ window.BOITE_FRAICHE_DATA = {
       "forme": "Société par actions simplifiée",
       "secteur": "Transport & logistique",
       "activite": "le transport routier de marchandises pour le compte d'autrui ou son propre compte. l'activité de commissionnaire de transport, le convoyage, la logistique et l'entreposage ; la fabrication, la transformation, la réparation , l'entretien et la location de tous véhicules roulants et matériel industriel avec ou sans conducteur ;la gestion de transport, le conseil et l'assistance aux entreprises ; l'achat, la vente, le négoce de tous produits manufacturés ou non manufacturés, l'importation et l'exportation de toutes marchandises, véhicules et biens meubles ; - la fabrication, la transformation, la réparation , l'entretien et la location de tous véhicules roulants et matériel industriel avec ou sans conducteur.",
+      "resume": "Transport routier de marchandises, logistique, entreposage et convoyage.",
+      "accroche": "Vous lancez votre activité de transport : structurons ensemble votre comptabilité dès le départ.",
+      "score": 88,
       "dirigeants": "Président : KHOUALED Sofiane",
       "capital": 9000.0,
       "ville": "Marseille 9e Arrondissement",
@@ -121,45 +103,14 @@ window.BOITE_FRAICHE_DATA = {
       "siren": "133955021"
     },
     {
-      "nom": "LUCIDOM",
-      "type": "Société",
-      "forme": "Société à responsabilité limitée",
-      "secteur": "Immobilier",
-      "activite": "acquisition, administration, l'entretien et l'exploitation de tout bien immobilier propre tant en france qu'à l'étranger",
-      "dirigeants": "Gérant : LAFOSSE Doris",
-      "capital": 8000.0,
-      "ville": "La Ciotat",
-      "cp": "13600",
-      "rue": "1 Rue Fougasse",
-      "date_immat": "2026-12-11",
-      "date_parution": "2026-12-16",
-      "priorite": "A",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260241133",
-      "siren": "133819391"
-    },
-    {
-      "nom": "ARCANA",
-      "type": "Société",
-      "forme": "Exploitation agricole à responsabilité limitée",
-      "secteur": "Agriculture",
-      "activite": "mycologie - agroforesterie - culture de plantes et herbes destinées à l'herboristerie - apiculture",
-      "dirigeants": "Gérant : FRICAUX Laetitia, Colette, Constance",
-      "capital": 7500.0,
-      "ville": "Orgon",
-      "cp": "13660",
-      "rue": "8 Chemin des Martillières (Quartier Le Colombier)",
-      "date_immat": "2026-12-14",
-      "date_parution": "2026-12-17",
-      "priorite": "A",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242244",
-      "siren": "133973305"
-    },
-    {
       "nom": "STUDIO MICALIA",
       "type": "Société",
       "forme": "Société par actions simplifiée",
       "secteur": "Événementiel & loisirs",
       "activite": "l'exploitation et la gestion d'une salle de sport, de remise en forme et de préparation physique, la mise à disposition d'équipements et matériels destinés à la pratique sportive ; l'organisation, l'animation et la dispense de cours collectifs et individuels de sport, de remise en forme, de fitness, de renforcement musculaire et de disciplines assimilées ; la mise à disposition de machines et équipement de type lagree ou équipements similaires ; l'organisation de séances encadrées par des coachs et intervenants qualifiés. toutes prestations liées au bien être, à la remise en forme et à l'activité physique, dans le respect de la règlementation applicable. la vente accessoire de produits, accessoires, vêtements et articles liés à la pratique sportive.",
+      "resume": "Studio de fitness et remise en forme proposant cours collectifs, coaching et équipements Lagree.",
+      "accroche": "Vous ouvrez votre salle de sport : structurons ensemble votre comptabilité dès le départ.",
+      "score": 88,
       "dirigeants": "Président : PROVITINA Michèle, Daniele, Jeanne ; Directeur général : VIVARELLI Amandine, Marie-Charlotte ; Directeur général : PROVITINA Catherine, Anne-Marie",
       "capital": 6000.0,
       "ville": "Marseille 12e Arrondissement",
@@ -172,28 +123,14 @@ window.BOITE_FRAICHE_DATA = {
       "siren": "134093285"
     },
     {
-      "nom": "BCL22",
-      "type": "Société",
-      "forme": "Société par actions simplifiée",
-      "secteur": "Immobilier",
-      "activite": "l'acquisition d'immeubles ainsi que la mise en valeur, l'administration et l'exploitation de ces immeubles. la prise de participation par achat, souscription, apport, fusion de tous biens mobiliers et valeurs mobilières dans toutes entités juridiques, avec ou sans la personnalité morale.",
-      "dirigeants": "Président : BERLE Laurent, Eric, Louis",
-      "capital": 6000.0,
-      "ville": "Eyguières",
-      "cp": "13430",
-      "rue": "5692 Les Grignans",
-      "date_immat": "2026-12-14",
-      "date_parution": "2026-12-17",
-      "priorite": "A",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242245",
-      "siren": "133853333"
-    },
-    {
       "nom": "M&T DEVELOPPEMENT IMMOBILIER",
       "type": "Société",
       "forme": "Société par actions simplifiée",
       "secteur": "Immobilier",
       "activite": "o l'activité de marchand de biens, à savoir l'acquisition, en vue de leur revente, de tous biens et droits immobiliers, bâtis ou non bâtis, ainsi que de tous fonds de commerce, parts ou actions de sociétés immobilières o l'acquisition de terrains en vue de leur division, de leur viabilisation et de leur revente, notamment par voie de lotissement o la rénovation, la réhabilitation, l'aménagement, la transformation, la division et la mise en copropriété de tous immeubles, en vue de leur revente en totalité ou par lots o à titre accessoire, la location ou la mise à disposition temporaire des biens détenus en stock dans l'attente de leur revente ; o la prise de participations dans toutes sociétés ou groupements ayant un objet similaire ou connexe",
+      "resume": "Marchand de biens : achat, rénovation et revente de biens immobiliers et de terrains.",
+      "accroche": "Vous démarrez votre activité de marchand de biens : structurons votre comptabilité et votre fiscalité dès maintenant.",
+      "score": 88,
       "dirigeants": "Président : MINASSIAN Frederic, Varoujan ; Directeur général : TIAMANI Mehdi",
       "capital": 5000.0,
       "ville": "Marseille 10e Arrondissement",
@@ -204,22 +141,112 @@ window.BOITE_FRAICHE_DATA = {
       "priorite": "A",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242197",
       "siren": "134067032"
+    },
+    {
+      "nom": "FERRARA PLOMBERIE RENOVATION",
+      "type": "Société",
+      "forme": "Société à responsabilité limitée",
+      "secteur": "BTP & travaux",
+      "activite": "la réalisation de tous travaux de plomberie, d'installation, de réparation et d'entretien de tous équipements sanitaires",
+      "resume": "Entreprise de plomberie réalisant installations, réparations et entretien sanitaire.",
+      "accroche": "Vous lancez votre activité de plomberie : structurons votre comptabilité dès le départ.",
+      "score": 88,
+      "dirigeants": "Gérant : FERRARA Florent, Serge",
+      "capital": 1500.0,
+      "ville": "Marseille 13e Arrondissement",
+      "cp": "13013",
+      "rue": "22 Allée des Chardonnerets",
+      "date_immat": "2026-12-16",
+      "date_parution": "2026-12-20",
+      "priorite": "A",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244186",
+      "siren": "134060722"
+    },
+    {
+      "nom": "SAS MKM",
+      "type": "Société",
+      "forme": "Société par actions simplifiée",
+      "secteur": "Restauration & hôtellerie",
+      "activite": "restauration sur place et à emporter sans vente d'alcool",
+      "resume": "Restauration sur place et à emporter, sans vente d'alcool.",
+      "accroche": "Vous lancez votre restauration à Marseille : structurons votre comptabilité dès le départ.",
+      "score": 88,
+      "dirigeants": "Président : ZAOUI Guillaume ; Directeur général : E2D INVEST",
+      "capital": 1000.0,
+      "ville": "Marseille 6e Arrondissement",
+      "cp": "13006",
+      "rue": "94 Rue Dragon",
+      "date_immat": "2026-12-15",
+      "date_parution": "2026-12-18",
+      "priorite": "A",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260243197",
+      "siren": "133245555"
+    },
+    {
+      "nom": "SRA AUTOMOTIVE",
+      "type": "Société",
+      "forme": "Société par actions simplifiée",
+      "secteur": "Commerce",
+      "activite": "achat-vente de pièces détachées pour tous types de véhicules - achat-vente de tous matériels, véhicules neufs et d'occasion - nettoyage et entretien de tous types de véhicules",
+      "resume": "Achat-vente de pièces détachées, de véhicules et nettoyage de voitures.",
+      "accroche": "Vous lancez votre activité de pièces auto : structurons votre comptabilité dès le départ.",
+      "score": 82,
+      "dirigeants": "Président : COETTO Dayna, Akila, Aziza",
+      "capital": 10000.0,
+      "ville": "Gignac-la-Nerthe",
+      "cp": "13180",
+      "rue": "41 Allée de Laure",
+      "date_immat": "2026-12-16",
+      "date_parution": "2026-12-20",
+      "priorite": "A",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244226",
+      "siren": "133890483"
+    },
+    {
+      "nom": "EASYCAT",
+      "type": "Société",
+      "forme": "Société par actions simplifiée",
+      "secteur": "Industrie & artisanat",
+      "activite": "l'achat au détail, le négoce, la vente de métaux ferreux et non ferreux notamment des pots d'échappement catalytiques et de monolithes; la récupération, la valorisation de tous déchets non réglementés, la valorisation d'appareils électriques et électroniques en fin de vie.",
+      "resume": "Achat, négoce et valorisation de métaux ferreux et non ferreux, notamment pots catalytiques.",
+      "accroche": "Vous démarrez dans le négoce de métaux : structurons votre comptabilité dès aujourd'hui.",
+      "score": 82,
+      "dirigeants": "Président : CURA-CURA Jonathan, Anthony",
+      "capital": 2000.0,
+      "ville": "Marignane",
+      "cp": "13700",
+      "rue": "38-40 Avenue Henri Dunant",
+      "date_immat": "2026-12-16",
+      "date_parution": "2026-12-20",
+      "priorite": "A",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244221",
+      "siren": "134204023"
+    },
+    {
+      "nom": "X'Up",
+      "type": "Société",
+      "forme": "Société par actions simplifiée",
+      "secteur": "Conseil & digital",
+      "activite": "le conseil et l'accompagnement des entreprises en stratégie, marketing digital, communication, relation client, transformation numérique, automatisation, intelligence artificielle et analyse de données. la conception, le développement, la maintenance, l'hébergement et la commercialisation de logiciels, applications et plateformes numériques (notamment en saas ou sous licence), notamment pour les secteurs du sport, du bien-être et des services à la personne. l'accompagnement des utilisateurs, organisation d'ateliers, de conférences, de démonstrations, d'assistance et d'accompagnement à l'utilisation des solutions numériques commercialisées par la société. la mise en relation et l'apport d'affaires entre professionnels du sport, de la santé et du bien- être. le coaching sportif et la préparation physique, en présentiel ou à distance: coaching individuel ou collectif, préparation physique, réathlétisation, entraînement, tests de condition physique non médicaux, suivi de la performance, conseil en bien-être, en récupération et en prévention des blessures, pour les particuliers, sportifs, clubs, associations et entreprises ; animation de stages, ateliers et conférences, création et vente de programmes d'entraînement et de contenus numériques, organisation d'événements et de manifestations sportives.",
+      "resume": "Conseil en stratégie et marketing digital, édition de logiciels SaaS et coaching sportif.",
+      "accroche": "Vous lancez votre activité de conseil et d'édition de logiciels : structurons votre comptabilité dès le départ.",
+      "score": 82,
+      "dirigeants": "Président : ROLÉ Xavier, Fabian ; Directeur général : REYNAUD Theia, Charlotte, Sophie, Béatrice",
+      "capital": 2000.0,
+      "ville": "Cabriès",
+      "cp": "13480",
+      "rue": "4808 Route du Pont de Bouc",
+      "date_immat": "2026-12-14",
+      "date_parution": "2026-12-17",
+      "priorite": "A",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242233",
+      "siren": "134043439"
     }
   ],
   "ticker": [
     {
-      "nom": "STRATIS",
+      "nom": "SELAS PHARMACIE SAINTE ANNE",
       "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "BMD INVEST",
-      "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "SRA AUTOMOTIVE",
-      "ville": "Gignac-la-Nerthe",
       "type": "Société"
     },
     {
@@ -228,23 +255,8 @@ window.BOITE_FRAICHE_DATA = {
       "type": "Société"
     },
     {
-      "nom": "LUCIDOM",
-      "ville": "La Ciotat",
-      "type": "Société"
-    },
-    {
-      "nom": "ARCANA",
-      "ville": "Orgon",
-      "type": "Société"
-    },
-    {
       "nom": "STUDIO MICALIA",
       "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "BCL22",
-      "ville": "Eyguières",
       "type": "Société"
     },
     {
@@ -253,52 +265,7 @@ window.BOITE_FRAICHE_DATA = {
       "type": "Société"
     },
     {
-      "nom": "AVENIR IMMO 76530",
-      "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "EDICTIS SUD",
-      "ville": "Martigues",
-      "type": "Société"
-    },
-    {
-      "nom": "ADAM",
-      "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "SIGNAL MISTRAL",
-      "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "U3K CAPITAL",
-      "ville": "La Destrousse",
-      "type": "Société"
-    },
-    {
-      "nom": "X'Up",
-      "ville": "Cabriès",
-      "type": "Société"
-    },
-    {
-      "nom": "DENTEVIA",
-      "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "EASYCAT",
-      "ville": "Marignane",
-      "type": "Société"
-    },
-    {
       "nom": "FERRARA PLOMBERIE RENOVATION",
-      "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "RGS",
       "ville": "Marseille",
       "type": "Société"
     },
@@ -308,53 +275,13 @@ window.BOITE_FRAICHE_DATA = {
       "type": "Société"
     },
     {
-      "nom": "SOREPLA",
+      "nom": "SELARL ZALTA",
       "ville": "Marseille",
       "type": "Société"
     },
     {
-      "nom": "ART COLAB",
+      "nom": "SAS MKM",
       "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "Autolab",
-      "ville": "Meyreuil",
-      "type": "Société"
-    },
-    {
-      "nom": "FERIANI",
-      "ville": "Aix-en-Provence",
-      "type": "Société"
-    },
-    {
-      "nom": "MASTERCARGO",
-      "ville": "Aix-en-Provence",
-      "type": "Société"
-    },
-    {
-      "nom": "LSL HOLDING",
-      "ville": "Aix-en-Provence",
-      "type": "Société"
-    },
-    {
-      "nom": "URBIS OLEA",
-      "ville": "Aix-en-Provence",
-      "type": "Société"
-    },
-    {
-      "nom": "CLUB 64",
-      "ville": "La Ciotat",
-      "type": "Société"
-    },
-    {
-      "nom": "APLON",
-      "ville": "Marseille",
-      "type": "Société"
-    },
-    {
-      "nom": "MLT HOLDING",
-      "ville": "Aix-en-Provence",
       "type": "Société"
     },
     {
@@ -368,17 +295,62 @@ window.BOITE_FRAICHE_DATA = {
       "type": "Société"
     },
     {
-      "nom": "Roc & Roure",
-      "ville": "Roquefort-la-Bédoule",
+      "nom": "SOREPLA",
+      "ville": "Marseille",
       "type": "Société"
     },
     {
-      "nom": "DOM RAOUL",
-      "ville": "Éguilles",
+      "nom": "B.W.SUSHI",
+      "ville": "Aix-en-Provence",
       "type": "Société"
     },
     {
-      "nom": "CONCORDE 4",
+      "nom": "ANI HÔTELLERIE",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "NL LOGISTICS",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "SRA AUTOMOTIVE",
+      "ville": "Gignac-la-Nerthe",
+      "type": "Société"
+    },
+    {
+      "nom": "EDICTIS SUD",
+      "ville": "Martigues",
+      "type": "Société"
+    },
+    {
+      "nom": "EASYCAT",
+      "ville": "Marignane",
+      "type": "Société"
+    },
+    {
+      "nom": "DENTEVIA",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "X'Up",
+      "ville": "Cabriès",
+      "type": "Société"
+    },
+    {
+      "nom": "BATI MEDITERRANEE",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "SETANTO GAMES",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "MGV",
       "ville": "Marseille",
       "type": "Société"
     },
@@ -388,12 +360,67 @@ window.BOITE_FRAICHE_DATA = {
       "type": "Société"
     },
     {
-      "nom": "Fragma Club",
+      "nom": "CLUB 64",
+      "ville": "La Ciotat",
+      "type": "Société"
+    },
+    {
+      "nom": "APLON",
       "ville": "Marseille",
       "type": "Société"
     },
     {
-      "nom": "SAS MKM",
+      "nom": "Autolab",
+      "ville": "Meyreuil",
+      "type": "Société"
+    },
+    {
+      "nom": "REMUZAT PATRIMOINE",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "ECUME",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "ADAM",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "ARCANA",
+      "ville": "Orgon",
+      "type": "Société"
+    },
+    {
+      "nom": "SIGNAL MISTRAL",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "RGS",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "ORA PATRIMOINE",
+      "ville": "Trets",
+      "type": "Société"
+    },
+    {
+      "nom": "MASTER PANEL BUILDERS",
+      "ville": "Saint-Martin-de-Crau",
+      "type": "Société"
+    },
+    {
+      "nom": "CONCORDE 4",
+      "ville": "Marseille",
+      "type": "Société"
+    },
+    {
+      "nom": "Fragma Club",
       "ville": "Marseille",
       "type": "Société"
     },
@@ -403,7 +430,17 @@ window.BOITE_FRAICHE_DATA = {
       "type": "Société"
     },
     {
-      "nom": "MAISON NAVETTE",
+      "nom": "URBIS OLEA",
+      "ville": "Aix-en-Provence",
+      "type": "Société"
+    },
+    {
+      "nom": "Roc & Roure",
+      "ville": "Roquefort-la-Bédoule",
+      "type": "Société"
+    },
+    {
+      "nom": "ART COLAB",
       "ville": "Marseille",
       "type": "Société"
     }

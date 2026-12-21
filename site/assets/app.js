@@ -148,7 +148,8 @@
     sampleCount: fmtInt(DATA.sampleCount),
     displayCount: fmtInt(DATA.display.length),
     fileName: fileName,
-    generatedLine: mondayDate(DATA.weekEnd, { day: "numeric", month: "long", year: "numeric" })
+    generatedLine: mondayDate(DATA.weekEnd, { day: "numeric", month: "long", year: "numeric" }),
+    aiNote: (DATA.ai && DATA.ai.enriched ? fmtInt(DATA.ai.enriched) + " entreprises analysées par IA" : "Enrichissement IA en cours")
   };
 
   $$("[data-bf]").forEach(function (node) {
@@ -236,17 +237,29 @@
       tdCo.appendChild(el("span", "cell-sub", sub));
       tr.appendChild(tdCo);
 
-      // Activité
+      // Activité (résumé IA, sinon activité officielle)
       var tdAct = el("td", "cell-activity");
       tdAct.appendChild(el("span", "tag", r.secteur));
-      var act = el("span", "cell-act-text", r.activite || "Activité non renseignée");
-      act.setAttribute("title", r.activite || "");
+      var actText = r.resume || r.activite || "Activité non renseignée";
+      var act = el("span", "cell-act-text", actText);
+      act.setAttribute("title", r.activite || actText);
       tdAct.appendChild(act);
       tr.appendChild(tdAct);
 
+      // Accroche prête à dire (IA)
+      var tdHook = el("td", "cell-hook");
+      if (r.accroche) {
+        var hook = el("span", "cell-hook-text", "«\u00a0" + r.accroche + "\u00a0»");
+        hook.setAttribute("title", r.accroche);
+        tdHook.appendChild(hook);
+      } else {
+        tdHook.appendChild(document.createTextNode("—"));
+      }
+      tr.appendChild(tdHook);
+
       // Dirigeant
       var dir = formatDirigeant(r.dirigeants, r.type);
-      var tdDir = el("td");
+      var tdDir = el("td", "cell-dir");
       tdDir.appendChild(el("strong", "", dir.name));
       if (dir.role) tdDir.appendChild(el("span", "cell-sub", dir.role));
       tr.appendChild(tdDir);
@@ -261,12 +274,17 @@
       tdDate.appendChild(document.createTextNode(dayMonth(r.date_immat)));
       tr.appendChild(tdDate);
 
-      // Priorité
+      // Priorité + score IA
       var tdPrio = el("td");
+      var wrap = el("span", "prio-wrap");
       var prio = el("span", "prio prio-" + r.priorite, r.priorite);
-      prio.setAttribute("title", prioLabel[r.priorite] || "");
-      prio.setAttribute("aria-label", prioLabel[r.priorite] || ("Priorité " + r.priorite));
-      tdPrio.appendChild(prio);
+      var hasScore = r.score !== null && r.score !== undefined && r.score !== "";
+      var prioTitle = (prioLabel[r.priorite] || ("Priorité " + r.priorite)) + (hasScore ? " — score IA " + r.score + "/100" : "");
+      prio.setAttribute("title", prioTitle);
+      prio.setAttribute("aria-label", prioTitle);
+      wrap.appendChild(prio);
+      if (hasScore) wrap.appendChild(el("span", "prio-score", String(r.score)));
+      tdPrio.appendChild(wrap);
       tr.appendChild(tdPrio);
 
       tbody.appendChild(tr);

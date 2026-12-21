@@ -11,3 +11,8 @@ packs/
 # Railway / divers
 .railway/
 *.log
+
+# Secrets — JAMAIS dans le repo public
+.env
+.env.*
+!.env.example

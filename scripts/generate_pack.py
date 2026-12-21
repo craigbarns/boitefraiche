@@ -3,34 +3,313 @@
 Boîte Fraîche — générateur de pack hebdomadaire BODACC.
 
 Récupère les créations d'entreprises publiées au BODACC pour un département
-sur une semaine, nettoie les données, calcule un secteur et une priorité,
-puis écrit :
+sur une semaine, nettoie les données, les enrichit avec une IA (OpenRouter)
+— secteur corrigé, résumé d'activité, accroche d'appel, score de pertinence —
+calcule une priorité, puis écrit :
   - packs/pack_<dept>_<annee>-W<semaine>.csv   (pack complet, à livrer au client)
   - site/data/echantillon_boitefraiche_<dept>.csv (échantillon public, 30 lignes)
   - site/data/pack<dept>.js                    (données pour la landing page)
 
-Source : API Opendatasoft BODACC (DILA), données publiques.
+Sources :
+  - BODACC (DILA) via l'API Opendatasoft annonces-commerciales (données publiques)
+  - OpenRouter (clé OPENROUTER_API_KEY dans .env ou l'environnement) — optionnel :
+    sans clé, le script retombe sur la classification par mots-clés.
 Aucune dépendance externe : python3 stdlib uniquement.
 
 Usage :
   python3 scripts/generate_pack.py --dept 13
   python3 scripts/generate_pack.py --dept 13 --end 2026-12-20 --days 7
+  python3 scripts/generate_pack.py --dept 13 --no-ai        # sans IA
+  python3 scripts/generate_pack.py --dept 13 --ai-limit 10  # tester l'IA sur 10 lignes
 """
 from __future__ import annotations
 
 import argparse
 import csv
 import datetime as dt
+import hashlib
 import json
+import os
 import re
+import sys
+import threading
+import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://bodacc-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/annonces-commerciales/records"
 UA = {"User-Agent": "BoiteFraiche/0.1 (prototype; contact: bonjour@boitefraiche.fr)"}
+
+# ---------------------------------------------------------------------------
+# Enrichissement IA via OpenRouter
+# ---------------------------------------------------------------------------
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+AI_CACHE_FILE = ROOT / "packs" / "ai_cache.json"   # packs/ est ignoré par git
+DEFAULT_AI_MODEL = "deepseek/deepseek-v4.1-flash-1017"
+
+SECTEURS_CHOICES = [
+    "Immobilier", "BTP & travaux", "Conseil & digital", "Commerce",
+    "Restauration & hôtellerie", "Santé & bien-être", "Transport & logistique",
+    "Finance & assurances", "Formation & éducation", "Juridique",
+    "Événementiel & loisirs", "Industrie & artisanat", "Agriculture",
+    "Holding & participations", "Autre",
+]
+
+# Seuils du score IA (0-100) → priorité de contact
+AI_SCORE_A = 78   # à appeler en premier (vraies sociétés actives)
+AI_SCORE_B = 55   # secondaire (holdings, SCI, indépendants prometteurs)
+AI_PROMPT_VERSION = "v3"   # à incrémenter pour invalider le cache IA après modification du prompt
+
+AI_SYSTEM_PROMPT = """Tu es analyste B2B pour un cabinet d'expertise comptable français.
+Pour l'entreprise fournie, réponds STRICTEMENT par un seul objet JSON, sans markdown ni texte autour :
+{"secteur": "...", "resume": "...", "accroche": "...", "score": 0}
+
+Règles :
+- "secteur" : UN SEUL choix parmi : Immobilier | BTP & travaux | Conseil & digital | Commerce | Restauration & hôtellerie | Santé & bien-être | Transport & logistique | Finance & assurances | Formation & éducation | Juridique | Événementiel & loisirs | Industrie & artisanat | Agriculture | Holding & participations | Autre. Choisis le secteur de l'activité PRINCIPALE (la première citée), pas un secteur secondaire.
+  Précisions : pharmacie, officine, cabinet médical, paramédical, bien-être → Santé & bien-être. Salle de sport, fitness, coaching sportif, loisirs → Événementiel & loisirs. Expertise comptable, comptabilité, audit, assurance, courtage, banque → Finance & assurances. Marchand de biens, location meublée, promotion → Immobilier. Prise de participations / holding → Holding & participations. N'utilise "Autre" qu'en dernier recours.
+- "resume" : 1 phrase en français, 100 caractères maximum, sans jargon, qui explique ce que fait réellement l'entreprise. Si l'activité est vide, écris "Société immatriculée sans activité déclarée."
+- "accroche" : UNE seule phrase COMPLÈTE et courte (100 caractères maximum, 15 mots maximum), en vouvoiement, prête à être dite au téléphone par l'expert-comptable au dirigeant. Spécifique à l'activité et au stade de l'entreprise (elle vient d'être immatriculée), utile, sans promesse exagérée. Exemple : "Vous venez de créer votre société : mettons en place votre suivi comptable dès maintenant."
+- "score" : entier 0-100 = pertinence pour un cabinet d'expertise comptable. 85-100 = société active avec un vrai besoin comptable dès maintenant ; 70-84 = société active au profil correct ; 55-69 = SCI, holding ou structure au besoin ponctuel ; 30-54 = indépendant / micro-entrepreneur ; 0-29 = entité sans activité ou sans potentiel. ATTENTION : si l'entreprise est elle-même un cabinet d'expertise comptable, de commissariat aux comptes ou de comptabilité, c'est un CONCURRENT du client → score maximum 20.
+Réponds uniquement le JSON."""
+
+
+def load_env(path: Path | None = None) -> None:
+    """Charge .env (sans écraser les variables déjà définies dans l'environnement)."""
+    path = path or (ROOT / ".env")
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k, v = k.strip(), v.strip().strip('"').strip("'")
+        if k and not os.environ.get(k):
+            os.environ[k] = v
+
+
+def ai_cache_key(row: dict) -> str:
+    raw = "|".join([AI_PROMPT_VERSION, row.get("nom", ""), row.get("activite", ""), row.get("ville", ""),
+                    row.get("forme_juridique", "")])
+    return hashlib.sha1(raw.encode("utf-8")).hexdigest()[:20]
+
+
+def truncate_clean(text: str, maxlen: int = 160) -> str:
+    """Coupe proprement : d'abord à la dernière ponctuation forte (phrase complète),
+    sinon au dernier mot avant maxlen (ajoute … si tronqué)."""
+    text = (text or "").strip()
+    if len(text) <= maxlen:
+        return text
+    cut = text[:maxlen]
+    ends = list(re.finditer(r"[.!?](?=\s|$)", cut))
+    if ends and ends[-1].end() >= 70:
+        return cut[:ends[-1].end()].strip()
+    if " " in cut:
+        cut = cut[:cut.rfind(" ")].rstrip()
+    return cut.rstrip(",;:.") + "…"
+
+
+def load_ai_cache() -> dict:
+    try:
+        return json.loads(AI_CACHE_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save_ai_cache(cache: dict) -> None:
+    AI_CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    AI_CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def ai_prompt_for(row: dict) -> str:
+    cap = f"{int(row['capital']):,} €".replace(",", " ") if row.get("capital") else "non renseigné"
+    return (
+        "ENTREPRISE\n"
+        f"Nom : {row.get('nom', '')}\n"
+        f"Type : {row.get('type', '')} — {row.get('forme_juridique', '')}\n"
+        f"Capital : {cap}\n"
+        f"Ville : {row.get('ville', '')} ({row.get('code_postal', '')})\n"
+        f"Dirigeant(s) : {row.get('dirigeants', '')[:250]}\n"
+        f"Activité déclarée au BODACC : {(row.get('activite') or '(non renseignée)')[:1500]}"
+    )
+
+
+def openrouter_chat(messages: list[dict], *, api_key: str, model: str,
+                    max_tokens: int = 450, temperature: float = 0.2,
+                    timeout: int = 60, retries: int = 4) -> tuple[str, dict]:
+    payload = {
+        "model": model,
+        "messages": messages,
+        "temperature": temperature,
+        "max_tokens": max_tokens,
+        "response_format": {"type": "json_object"},
+        "reasoning": {"enabled": False},
+    }
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json",
+        "HTTP-Referer": "https://boitefraiche.fr",
+        "X-Title": "Boite Fraiche",
+        "User-Agent": UA["User-Agent"],
+    }
+    last_err: Exception | None = None
+    for attempt in range(1, retries + 1):
+        try:
+            req = urllib.request.Request(OPENROUTER_URL, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = json.load(resp)
+            content = ((data.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+            return content, (data.get("usage") or {})
+        except urllib.error.HTTPError as e:
+            body = ""
+            try:
+                body = e.read().decode("utf-8", "ignore")[:200]
+            except Exception:
+                pass
+            last_err = RuntimeError(f"HTTP {e.code} {body}")
+            if e.code in (400, 401, 402, 403):   # inutile de réessayer
+                break
+        except Exception as e:  # timeout, réseau, JSON…
+            last_err = e
+        time.sleep(1.2 * attempt)
+    raise RuntimeError(f"OpenRouter: {last_err}")
+
+
+def parse_ai_json(text: str) -> dict | None:
+    text = (text or "").strip()
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        return None
+    try:
+        obj = json.loads(m.group(0))
+    except Exception:
+        return None
+    return obj if isinstance(obj, dict) else None
+
+
+def sanitize_ai(obj: dict | None, fallback_secteur: str) -> dict | None:
+    if not isinstance(obj, dict):
+        return None
+    secteur = clean_text(obj.get("secteur"))
+    if secteur not in SECTEURS_CHOICES:
+        match = next((s for s in SECTEURS_CHOICES if norm(s) == norm(secteur)), None)
+        secteur = match or fallback_secteur
+    # "Autre" donné par l'IA alors que la règle mots-clés a trouvé mieux → on garde la règle
+    if secteur == "Autre" and fallback_secteur and fallback_secteur != "Autre":
+        secteur = fallback_secteur
+    resume = truncate_clean(clean_text(obj.get("resume")), 150)
+    accroche = truncate_clean(clean_text(obj.get("accroche")), 165)
+    try:
+        score = int(round(float(obj.get("score"))))
+    except Exception:
+        score = None
+    if not resume or not accroche or score is None:
+        return None
+    score = max(0, min(100, score))
+    return {"secteur": secteur, "resume": resume, "accroche": accroche, "score": score}
+
+
+COMPETITOR_MARKERS = (
+    "exercice de la profession d'expert-comptable", "cabinet d'expertise comptable",
+    "cabinet de comptabilite", "commissariat aux comptes", "expertise comptable et de commissariat",
+)
+
+
+def is_competitor(row: dict) -> bool:
+    """Vrai si l'entreprise est elle-même un cabinet comptable (concurrent du client)."""
+    a = norm(row.get("activite", ""))
+    return any(m in a for m in (norm(x) for x in COMPETITOR_MARKERS))
+
+
+def apply_ai(row: dict, ai: dict) -> None:
+    """Applique le résultat IA à la ligne (avec garde-fou concurrent)."""
+    if is_competitor(row):
+        ai = {**ai, "score": min(int(ai["score"]), 20)}
+    row.update({"secteur": ai["secteur"], "resume_ia": ai["resume"],
+                "accroche_ia": ai["accroche"], "score_ia": ai["score"]})
+
+
+def ai_enrich_rows(rows: list[dict], *, api_key: str, model: str, workers: int = 8,
+                   limit: int | None = None, force: bool = False) -> tuple[int, int, float]:
+    """Enrichit les lignes en place (secteur, resume_ia, accroche_ia, score_ia).
+    Retourne (nb enrichis via IA, nb en cache, coût total en USD)."""
+    cache = load_ai_cache()
+    todo: list[tuple[dict, str]] = []
+    nb_cache = 0
+    for row in rows:
+        key = ai_cache_key(row)
+        cached = cache.get(key)
+        if cached and not force:
+            ai = sanitize_ai(cached, row["secteur"])
+            if ai:
+                apply_ai(row, ai)
+                nb_cache += 1
+                continue
+        todo.append((row, key))
+
+    if limit is not None:
+        todo = todo[:max(0, limit)]
+
+    nb_api, nb_fail, cost = 0, 0, 0.0
+    lock = threading.Lock()
+    last_save = time.time()
+
+    def work(row: dict) -> tuple[dict, str | None, dict | None, float]:
+        content, usage = openrouter_chat(
+            [{"role": "system", "content": AI_SYSTEM_PROMPT}, {"role": "user", "content": ai_prompt_for(row)}],
+            api_key=api_key, model=model,
+        )
+        ai = sanitize_ai(parse_ai_json(content), row["secteur"])
+        cost_local = float(usage.get("cost") or 0.0)
+        if ai is None:
+            # Deuxième chance : on signale l'erreur de format au modèle et on redemande.
+            content, usage = openrouter_chat(
+                [{"role": "system", "content": AI_SYSTEM_PROMPT},
+                 {"role": "user", "content": ai_prompt_for(row)},
+                 {"role": "assistant", "content": content or "(vide)"},
+                 {"role": "user", "content": "Réponse invalide. Réponds uniquement par l'objet JSON demandé, avec les 4 clés secteur, resume, accroche, score, et une accroche complète de moins de 110 caractères."}],
+                api_key=api_key, model=model,
+            )
+            cost_local += float(usage.get("cost") or 0.0)
+            ai = sanitize_ai(parse_ai_json(content), row["secteur"])
+        return row, content, ai, cost_local
+
+    total_todo = len(todo)
+    if total_todo:
+        print(f"  IA : {total_todo} entreprises à analyser via OpenRouter ({model})…", flush=True)
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        futures = {ex.submit(work, row): (row, key) for row, key in todo}
+        done = 0
+        for fut in as_completed(futures):
+            row, key = futures[fut]
+            done += 1
+            try:
+                _, _, ai, c = fut.result()
+                cost += c
+                if ai:
+                    apply_ai(row, ai)
+                    cache[key] = {**ai, "model": model, "ts": dt.datetime.now().isoformat(timespec="seconds")}
+                    nb_api += 1
+                else:
+                    nb_fail += 1
+                    print(f"    ⚠️  IA réponse invalide après 2 essais pour {row.get('nom', '?')[:40]}", flush=True)
+            except Exception as e:
+                nb_fail += 1
+                print(f"    ⚠️  IA échec pour {row.get('nom', '?')[:40]} : {str(e)[:140]}", flush=True)
+            if done % 20 == 0 or done == total_todo:
+                print(f"    {done}/{total_todo} analysées ({nb_fail} échecs, {cost:.4f} $)", flush=True)
+            if time.time() - last_save > 5:
+                with lock:
+                    save_ai_cache(cache)
+                last_save = time.time()
+    save_ai_cache(cache)
+    return nb_api, nb_cache, cost
 
 # ---------------------------------------------------------------------------
 # Classification sectorielle (heuristique par mots-clés, suffisante pour trier)
@@ -63,7 +342,7 @@ SECTEURS: list[tuple[str, tuple[str, ...]]] = [
     ("Santé & bien-être", ("sante", "medical", "medicale", "soins", "kine", "kinesitherapie", "infirmier",
                            "psychologue", "therapeute", "bien-etre", "esthetique", "coiffure", "beaute",
                            "massage", "sophrologie", "dietetique", "opticien", "dentaire", "orthophon",
-                           "ostéopathe", "osteopathe", "naturopath")),
+                           "ostéopathe", "osteopathe", "naturopath", "pharmacie", "officine", "parapharmacie")),
     ("Transport & logistique", ("transport", "logistique", "chauffeur", "vtc", "demenagement",
                                 "livraison", "entreposage", "taxi", "fret", "coursier", "convoyage",
                                 "commissionnaire de transport", "routier de marchandises")),
@@ -260,6 +539,9 @@ def build_row(r: dict) -> dict:
         "dirigeants": dirigeants,
         "activite": activite,
         "secteur": secteur,
+        "resume_ia": "",
+        "accroche_ia": "",
+        "score_ia": None,
         "rue": rue,
         "code_postal": cp or clean_text(r.get("cp")),
         "ville": ville,
@@ -272,12 +554,40 @@ def build_row(r: dict) -> dict:
     }
 
 
+def compute_priorite(row: dict) -> str:
+    """Priorité de contact pour un cabinet comptable.
+    Avec IA : basée sur le score de pertinence (score_ia).
+    Sans IA : règles — A = société active hors SCI pure avec capital > 0,
+    B = autre société, C = entreprise individuelle."""
+    score = row.get("score_ia")
+    if score is not None:
+        if score >= AI_SCORE_A:
+            return "A"
+        if score >= AI_SCORE_B:
+            return "B"
+        return "C"
+    if row.get("type") == "Société":
+        forme = norm(row.get("forme_juridique", ""))
+        is_sci = ("civile immobiliere" in forme) or (forme == "societe civile")
+        if row.get("activite") and not is_sci and (row.get("capital") or 0) > 0:
+            return "A"
+        return "B"
+    return "C"
+
+
+def sort_rows(rows: list[dict]) -> None:
+    """Trie sur place : priorité A > B > C, puis score IA (ou capital) décroissant."""
+    rows.sort(key=lambda r: ({"A": 0, "B": 1, "C": 2}[r["priorite"]],
+                             -(r["score_ia"] if r.get("score_ia") is not None else -1),
+                             -(r["capital"] or 0)))
+
+
 # ---------------------------------------------------------------------------
 # Sorties
 # ---------------------------------------------------------------------------
-CSV_COLS = ["priorite", "nom", "type", "forme_juridique", "categorie", "secteur", "activite", "dirigeants",
-            "capital", "rue", "code_postal", "ville", "date_immatriculation", "date_debut_activite",
-            "date_parution", "siren", "url_bodacc"]
+CSV_COLS = ["priorite", "score_ia", "nom", "type", "forme_juridique", "categorie", "secteur",
+            "resume_ia", "activite", "accroche_ia", "dirigeants", "capital", "rue", "code_postal",
+            "ville", "date_immatriculation", "date_debut_activite", "date_parution", "siren", "url_bodacc"]
 
 
 def write_csv(path: Path, rows: list[dict]) -> None:
@@ -294,8 +604,14 @@ def main() -> None:
     ap.add_argument("--dept", default="13")
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--end", default="", help="Dernier jour de parution (YYYY-MM-DD). Défaut : dernière parution dispo.")
+    ap.add_argument("--no-ai", action="store_true", help="Désactive l'enrichissement IA (mots-clés uniquement).")
+    ap.add_argument("--ai-limit", type=int, default=None, help="N'enrichit par IA que les N premières entreprises (test).")
+    ap.add_argument("--force-ai", action="store_true", help="Ignore le cache IA et réinterroge OpenRouter.")
+    ap.add_argument("--ai-workers", type=int, default=8, help="Requêtes IA en parallèle (défaut : 8).")
+    ap.add_argument("--model", default="", help="Modèle OpenRouter (défaut : OPENROUTER_MODEL ou " + DEFAULT_AI_MODEL + ").")
     args = ap.parse_args()
 
+    load_env()
     dept = args.dept
     end_s = args.end or latest_publication(dept)
     end = dt.date.fromisoformat(end_s)
@@ -306,10 +622,29 @@ def main() -> None:
     total, recs = api_fetch(where)
     rows = [build_row(r) for r in recs]
 
-    # Tri : priorité A > B > C, puis capital décroissant, puis date d'immatriculation
-    rows.sort(key=lambda r: ({"A": 0, "B": 1, "C": 2}[r["priorite"]], -(r["capital"] or 0), r["date_immatriculation"]), reverse=False)
-    # (tri stable : on remet la date décroissante à l'intérieur de chaque groupe)
-    rows.sort(key=lambda r: ({"A": 0, "B": 1, "C": 2}[r["priorite"]], -(r["capital"] or 0)))
+    # ---- Enrichissement IA (OpenRouter) -----------------------------------
+    api_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    model = args.model or os.environ.get("OPENROUTER_MODEL", "").strip() or DEFAULT_AI_MODEL
+    ai_enabled = bool(api_key) and not args.no_ai
+    ai_new, ai_cached, ai_cost = 0, 0, 0.0
+    if args.no_ai:
+        print("  IA : désactivée (--no-ai) → classification par mots-clés.")
+    elif not api_key:
+        print("  ⚠️  IA : OPENROUTER_API_KEY absente (.env ou variable d'environnement) → mots-clés uniquement.")
+    else:
+        try:
+            ai_new, ai_cached, ai_cost = ai_enrich_rows(
+                rows, api_key=api_key, model=model, workers=args.ai_workers,
+                limit=args.ai_limit, force=args.force_ai,
+            )
+        except Exception as e:
+            print(f"  ⚠️  IA interrompue : {e}")
+        for r in rows:
+            r["priorite"] = compute_priorite(r)
+        n_ai = sum(1 for r in rows if r.get("score_ia") is not None)
+        print(f"  IA : {n_ai}/{len(rows)} entreprises enrichies ({ai_new} nouvelles, {ai_cached} en cache, coût {ai_cost:.4f} $)")
+
+    sort_rows(rows)
 
     iso = end.isocalendar()
     edition = iso[1]
@@ -319,15 +654,18 @@ def main() -> None:
     societes_actives = [r for r in societes if r["categorie"] == "Société avec activité"]
     independants = [r for r in rows if r["type"] == "Indépendant"]
     date_parutions = sorted({r["date_parution"] for r in rows if r["date_parution"]})
+    scores = [r["score_ia"] for r in rows if r.get("score_ia") is not None]
 
     # Stats secteurs (sociétés avec activité en priorité, sinon tout)
     from collections import Counter
     sec_counter = Counter(r["secteur"] for r in (societes_actives or rows) if r["secteur"] != "Autre")
     top_secteurs = [{"secteur": s, "n": n} for s, n in sec_counter.most_common(6)]
 
-    # Échantillon : 30 lignes = 20 sociétés prioritaires les plus récentes + 10 indépendants
+    # Échantillon : 30 lignes = 20 prioritaires + 10 indépendants (ou bas de classement)
     sample_a = [r for r in rows if r["priorite"] == "A"][:20]
-    sample_c = [r for r in rows if r["priorite"] == "C"][:10]
+    sample_c = [r for r in rows if r["priorite"] == "C" and r.get("type") == "Indépendant"][:10]
+    if len(sample_c) < 10:
+        sample_c += [r for r in rows if r["priorite"] == "C" and r not in sample_c][: 10 - len(sample_c)]
     sample = sample_a + sample_c
     if len(sample) < 30:
         extra = [r for r in rows if r not in sample][: 30 - len(sample)]
@@ -342,28 +680,26 @@ def main() -> None:
     write_csv(pack_csv, rows)
     write_csv(site_data / f"echantillon_boitefraiche_{dept}.csv", sample)
 
-    # Données pour la landing page (échantillon d'affichage : 9 sociétés récentes)
+    # Données pour la landing page (échantillon d'affichage : 9 sociétés prioritaires, secteurs variés)
+    display_pool = [r for r in rows if r["priorite"] == "A"][:24]
+    seen: set[str] = set()
     display_rows = []
-    for r in rows:
-        if r["priorite"] == "A":
-            display_rows.append(r)
+    for r in display_pool:
+        if r["secteur"] not in seen:
+            display_rows.append(r); seen.add(r["secteur"])
         if len(display_rows) >= 9:
             break
-    # On privilégie la diversité de secteurs pour la démo
-    seen: set[str] = set()
-    diverse = []
-    for r in display_rows:
-        if r["secteur"] not in seen:
-            diverse.append(r); seen.add(r["secteur"])
-    for r in display_rows:
-        if r not in diverse:
-            diverse.append(r)
-    display_rows = diverse[:9]
+    for r in display_pool:
+        if len(display_rows) >= 9:
+            break
+        if r not in display_rows:
+            display_rows.append(r)
 
     def public_row(r: dict) -> dict:
         return {
             "nom": r["nom"], "type": r["type"], "forme": r["forme_juridique"], "secteur": r["secteur"],
-            "activite": r["activite"], "dirigeants": r["dirigeants"], "capital": r["capital"],
+            "activite": r["activite"], "resume": r.get("resume_ia", ""), "accroche": r.get("accroche_ia", ""),
+            "score": r.get("score_ia"), "dirigeants": r["dirigeants"], "capital": r["capital"],
             "ville": r["ville"], "cp": r["code_postal"], "rue": r["rue"],
             "date_immat": r["date_immatriculation"], "date_parution": r["date_parution"],
             "priorite": r["priorite"], "url": r["url_bodacc"], "siren": r["siren"],
@@ -383,12 +719,22 @@ def main() -> None:
         "generatedAt": dt.datetime.now().isoformat(timespec="seconds"),
         "source": "BODACC (DILA) — API Opendatasoft annonces-commerciales",
         "sourceUrl": "https://www.data.gouv.fr/fr/datasets/bodacc/",
+        "ai": {
+            "enabled": ai_enabled,
+            "model": model if ai_enabled else "",
+            "enriched": len(scores),
+            "total": len(rows),
+            "scoreMoyen": round(sum(scores) / len(scores), 1) if scores else None,
+            "costUsd": round(ai_cost, 4),
+        },
         "stats": {
             "total": len(rows),
             "societes": len(societes),
             "societesActives": len(societes_actives),
             "independants": len(independants),
             "prioriteA": sum(1 for r in rows if r["priorite"] == "A"),
+            "prioriteB": sum(1 for r in rows if r["priorite"] == "B"),
+            "prioriteC": sum(1 for r in rows if r["priorite"] == "C"),
             "joursParution": len(date_parutions),
             "topSecteurs": top_secteurs,
         },
@@ -405,7 +751,7 @@ def main() -> None:
 
     print(f"Semaine {start} → {end} | édition n°{edition} | dept {dept}")
     print(f"  créations: {len(rows)} | sociétés: {len(societes)} (actives: {len(societes_actives)}) | indépendants: {len(independants)}")
-    print(f"  priorité A: {payload['stats']['prioriteA']} | jours de parution: {len(date_parutions)}")
+    print(f"  priorités: A={payload['stats']['prioriteA']} B={payload['stats']['prioriteB']} C={payload['stats']['prioriteC']} | jours de parution: {len(date_parutions)}")
     print(f"  top secteurs: {top_secteurs}")
     print(f"  pack complet  : {pack_csv} ({len(rows)} lignes)")
     print(f"  échantillon   : {site_data / f'echantillon_boitefraiche_{dept}.csv'} ({len(sample)} lignes)")
@@ -415,7 +761,11 @@ def main() -> None:
     print("\nÉchantillon affiché :")
     for r in payload["display"]:
         cap = f"{int(r['capital']):,}".replace(",", " ") + " €" if r["capital"] else "—"
-        print(f"  [{r['priorite']}] {r['nom']} | {r['secteur']} | {r['ville']} | {cap} | {r['date_immat']}")
+        sc = f"score {r['score']}" if r.get("score") is not None else "score —"
+        print(f"  [{r['priorite']} · {sc}] {r['nom']} | {r['secteur']} | {r['ville']} | {cap} | {r['date_immat']}")
+        if r.get("resume"):
+            print(f"      résumé  : {r['resume']}")
+            print(f"      accroche: {r['accroche']}")
 
 
 if __name__ == "__main__":
