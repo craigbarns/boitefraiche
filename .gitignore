@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Packs générés localement (fichier payant — non versionné, non déployé)
+packs/
+
+# Railway / divers
+.railway/
+*.log

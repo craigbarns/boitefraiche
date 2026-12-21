@@ -1,0 +1,31 @@
+server {
+    listen ${PORT};
+    listen [::]:${PORT};
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    gzip on;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types text/plain text/css text/xml application/javascript application/json image/svg+xml font/woff2;
+
+    # HTML : toujours revalidé (le pack change chaque lundi)
+    location = /index.html {
+        add_header Cache-Control "no-cache";
+    }
+
+    # Assets statiques
+    location /assets/ {
+        add_header Cache-Control "public, max-age=86400";
+    }
+
+    # Données du pack (JS + échantillon CSV)
+    location /data/ {
+        add_header Cache-Control "public, max-age=3600";
+    }
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}
